@@ -1,0 +1,23 @@
+.find-pair-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; margin-bottom: .7rem; }
+.find-pair-bar b { font-weight: 650; font-variant-numeric: tabular-nums; }
+.find-pair-bar .btn[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.find-pair-bar .btn[aria-pressed="true"]::before { content: ""; width: .6rem; height: .6rem; background: currentColor; }
+.find-pair-live { min-height: 3.3rem; margin: 0 0 .5rem; font-weight: 550; }
+.find-pair-result { background: var(--tint); padding: 1.1rem 1.2rem; margin-bottom: 1rem; }
+.find-pair-result p { margin-bottom: .7rem; }
+.find-pair-grid { --gap: .5rem; display: grid; gap: var(--gap); grid-template-columns: repeat(auto-fill, minmax(max(min(9rem, 50% - var(--gap)), 25% - var(--gap)), 1fr)); grid-auto-rows: 1fr; }
+.find-pair-card { display: grid; min-width: 0; min-height: 5.6rem; padding: 0; border: 0; background: var(--board); color: var(--chalk); cursor: pointer; touch-action: manipulation; }
+.find-pair-card > span { grid-area: 1 / 1; min-width: 0; }
+.find-pair-back { place-self: center; font-size: 1.5rem; font-weight: 650; }
+.find-pair-face { visibility: hidden; display: grid; align-content: center; justify-items: center; gap: .15rem; padding: .5rem .4rem; border: 3px solid var(--t3); background: #fff; color: var(--ink); font-size: .92rem; line-height: 1.3; text-align: center; hyphens: auto; overflow-wrap: break-word; }
+.find-pair-face > span { max-width: 100%; }
+.find-pair-face small { font-size: .8rem; color: var(--soft); }
+.find-pair-term .find-pair-face { border-color: var(--rose); font-weight: 650; font-size: 1.02rem; }
+.find-pair-term .find-pair-face small { font-weight: 400; }
+.find-pair-card:hover { background: #17604a; }
+.find-pair-card:not([data-state="closed"]) .find-pair-back { visibility: hidden; }
+.find-pair-card:not([data-state="closed"]) .find-pair-face { visibility: visible; }
+.find-pair-card[data-state="found"] { cursor: default; }
+.find-pair-card[data-state="found"] .find-pair-face { background: #dff3e7; border-color: var(--t4); border-style: double; border-width: 5px; }
+.find-pair-card:focus-visible { outline: 4px solid var(--t3); outline-offset: 1px; z-index: 1; }
+.find-pair-help { margin: .9rem 0 0; color: var(--soft); font-size: .92rem; }

@@ -1,0 +1,35 @@
+.word-hunt-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; margin-bottom: .7rem; }
+.word-hunt-bar b { font-weight: 650; font-variant-numeric: tabular-nums; }
+.word-hunt-bar .btn[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.word-hunt-bar .btn[aria-pressed="true"]::before { content: ""; width: .6rem; height: .6rem; background: currentColor; }
+.word-hunt-live { min-height: 3.3rem; margin: 0 0 .5rem; font-weight: 550; }
+.word-hunt-play { display: grid; grid-template-columns: minmax(0, 30rem) minmax(14rem, 1fr); gap: 1.5rem 2.5rem; align-items: start; }
+.word-hunt-grid { position: relative; display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); aspect-ratio: 1; border: 3px solid var(--ink); background: #fff; touch-action: none; user-select: none; -webkit-user-select: none; cursor: pointer; }
+.word-hunt-marks { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.word-hunt-mark, .word-hunt-pointer { stroke-width: .74; stroke-linecap: square; }
+.word-hunt-pointer { stroke: var(--ink); stroke-opacity: .28; }
+.word-hunt-cell { position: relative; min-width: 0; min-height: 0; padding: 0; border: 0; background: none; font-size: clamp(1rem, 4.6vw, 1.45rem); font-weight: 550; line-height: 1; cursor: pointer; touch-action: none; }
+.word-hunt-cell.is-found { font-weight: 700; }
+.word-hunt-cell.is-anchor { background: var(--ink); color: #fff; }
+.word-hunt-cell.is-hint { box-shadow: inset 0 0 0 3px var(--rose); }
+.word-hunt-cell:focus-visible { outline: 3px solid var(--t3); outline-offset: -2px; z-index: 1; }
+.word-hunt-side h2 { font-size: 1.1rem; margin-bottom: .6rem; }
+.word-hunt-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: .4rem 1.2rem; margin: 0 0 1.2rem; padding: 0; list-style: none; }
+.word-hunt-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .5rem; border-bottom: 1px solid var(--line); padding-bottom: .2rem; font-weight: 600; }
+.word-hunt-list .is-found { color: var(--soft); font-weight: 400; }
+.word-hunt-list .is-found span { text-decoration: line-through; }
+.word-hunt-help { margin: 1rem 0 0; color: var(--soft); font-size: .92rem; }
+.word-hunt-result { background: var(--tint); padding: 1.1rem 1.2rem; margin-bottom: 1rem; }
+.word-hunt-result p { margin-bottom: .7rem; }
+.word-hunt-result dl { display: grid; grid-template-columns: minmax(6rem, max-content) 1fr; gap: .3rem 1.2rem; margin: 0 0 1rem; }
+.word-hunt-result dt { font-weight: 600; }
+.word-hunt-result dd { margin: 0; }
+@media (max-width: 52rem) {
+  .word-hunt-play { grid-template-columns: minmax(0, 1fr); }
+  .word-hunt-grid { width: 100%; max-width: 34rem; }
+}
+@media (max-width: 30rem) {
+  .word-hunt-grid { width: auto; margin-inline: -1rem; }
+  .word-hunt-result dl { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .word-hunt-result dd { margin-bottom: .5rem; }
+}

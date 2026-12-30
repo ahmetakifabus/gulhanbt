@@ -1,0 +1,32 @@
+.countdown-setup { display: grid; gap: 1rem; margin-bottom: 1.2rem; }
+.countdown-setup .btn, .countdown-controls .btn { min-height: 3.2rem; font-size: 1.15rem; }
+.countdown-preset { min-width: 5.2rem; }
+.countdown-preset[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.countdown-preset[aria-pressed="true"]:focus-visible { outline-color: #fff; }
+.countdown-form { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; }
+.countdown-form input { width: 6rem; min-height: 3.2rem; padding: .4rem .8rem; border: 1.5px solid var(--soft); border-radius: 0; background: #fff; font-size: 1.3rem; }
+.countdown-error { margin: 0; color: var(--rose-dark); font-weight: 550; }
+.countdown-error:empty { display: none; }
+.countdown-stage { display: grid; justify-items: center; align-content: center; gap: 1.2rem; padding: 1.6rem .5rem; background: var(--board); color: var(--chalk); text-align: center; }
+.countdown-status { margin: 0; font-size: clamp(1.4rem, 3vw, 2.6rem); font-weight: 600; line-height: 1.2; }
+.countdown-digits { display: flex; justify-content: center; font-size: min(24vw, 19rem, max(26vh, 6rem)); font-weight: 700; line-height: 1; }
+.countdown-digits.is-long { font-size: min(19vw, 15.5rem, max(24vh, 5rem)); }
+.countdown-digits span { width: .72em; }
+.countdown-digits .countdown-colon { width: .34em; }
+.countdown-bar { width: min(100%, 60rem); height: 1.4rem; background: var(--board-deep); }
+.countdown-fill { height: 100%; background: var(--t6); transform-origin: left; }
+.countdown-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: .7rem; }
+.countdown-controls .btn:not(.rose) { background: var(--chalk); color: var(--ink); }
+.countdown-controls .btn:not(.rose):hover { background: #d5e9de; }
+.countdown-controls .btn:not(.rose):focus-visible { outline-color: var(--t3); }
+.countdown-stage.is-done { background: var(--t6); color: var(--ink); }
+.countdown-stage.is-done .countdown-status { font-size: clamp(2.4rem, 8vw, 6rem); font-weight: 700; }
+.countdown-stage.is-done .countdown-digits { font-size: min(16vw, 9rem); }
+.countdown-stage.is-done .countdown-bar { background: var(--ink); }
+.countdown-stage:fullscreen { padding: 2vh 3vw; gap: 3vh; }
+.countdown-stage:fullscreen .countdown-digits { font-size: min(29vw, 58vh); }
+.countdown-stage:fullscreen .countdown-digits.is-long { font-size: min(23vw, 58vh); }
+.countdown-stage:fullscreen .countdown-bar { width: 100%; }
+.countdown-stage.is-done:fullscreen .countdown-digits { font-size: min(18vw, 34vh); }
+.countdown-sound { display: inline-flex; align-items: center; gap: .8rem; min-height: 2.75rem; margin-top: 1rem; font-size: 1.1rem; cursor: pointer; }
+.countdown-sound input { width: 1.6rem; height: 1.6rem; accent-color: var(--rose); }
