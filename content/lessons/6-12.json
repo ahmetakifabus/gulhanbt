@@ -1,0 +1,134 @@
+{
+  "summary": "Etik dışı davranış ile bilişim suçunu ayırıyor, siber ortamdaki tehlikeleri tanıyoruz. Bilgiyi koruyan üç ilkeyi ve alınacak önlemleri öğreniyoruz.",
+  "goals": [
+    "Bilişim suçu türlerini örnek olaylarda tanırsın.",
+    "Gizlilik, bütünlük ve erişilebilirlik ilkelerini birbirinden ayırırsın.",
+    "Bir güvenlik sorununda hangi adımları izleyeceğini söylersin."
+  ],
+  "sections": [
+    {
+      "heading": "Kaba davranıştan suça",
+      "body": [
+        "Dijital ortamda yanlış olan her davranış suç değildir. Grup sohbetinde art arda gereksiz mesaj atmak kabalıktır. Başkasının hesabına izinsiz girmek ise yasaların yasakladığı bir davranıştır.",
+        "**Bilişim suçu**, bilgisayar, telefon ya da ağ kullanılarak veya bunlara karşı işlenen suçtur.",
+        {
+          "table": {
+            "head": ["Tür", "Örnek olay"],
+            "rows": [
+              ["İzinsiz giriş", "Başkasının oyun ya da e-posta hesabına şifresini tahmin edip girmek"],
+              ["Kişisel veriyi izinsiz yayma", "Birinin adresini ve telefonunu bir gruba yazmak"],
+              ["Veriyi bozma ya da silme", "Sınıf bilgisayarındaki projeleri kasıtlı silmek"],
+              ["Çevrim içi dolandırıcılık", "Sahte satış sitesiyle para toplamak"],
+              ["Kimlik sahteciliği", "Başkasının adı ve fotoğrafıyla hesap açıp onun gibi davranmak"],
+              ["Yazılım korsanlığı", "Ücretli programı izinsiz kopyalayıp dağıtmak"]
+            ]
+          }
+        },
+        "“Şaka yaptım” demek zararı ortadan kaldırmaz. Hesaba girip hiçbir şeye dokunmamak da izinsiz giriştir. Şifreyi sana arkadaşın vermiş olsa bile onun istemediği bir işi yapamazsın."
+      ]
+    },
+    {
+      "heading": "Siber zorbalık karşısında",
+      "body": [
+        "**Siber zorbalık**, birini dijital araçlarla bilerek ve çoğu zaman tekrar tekrar incitmektir. Alay etmek, tehdit etmek, izinsiz fotoğraf yaymak, gruptan kasıtlı dışlamak buna örnektir. Mesaj gece bile gelebildiği için kişi kendini evinde de rahat hissetmeyebilir. İçine kapanma, uyku sorunu ve okula gitmek istememe görülebilir.",
+        {
+          "steps": [
+            "Cevap verme, kavgayı büyütme.",
+            "Mesajları silmeden ekran görüntüsünü al.",
+            "Kişiyi engelle ve platformun şikâyet bölümünden bildir.",
+            "Ailene, öğretmenine ya da rehber öğretmenine anlat."
+          ]
+        },
+        "Tanıksan mesajı yayma ve gülme işareti bırakma. Zarar gören arkadaşına yanında olduğunu söyle, bir yetişkine haber ver. Zorbalığa uğramak kişinin suçu değildir."
+      ]
+    },
+    {
+      "heading": "Zararlı yazılımlar ve kimlik avı",
+      "body": [
+        {
+          "table": {
+            "head": ["Tehlike", "Nasıl davranır?"],
+            "rows": [
+              ["Virüs", "Başka dosyalara bulaşır, dosya çalıştırılınca yayılır"],
+              ["Solucan", "Ağ üzerinden kendi kendine kopyalanıp yayılır"],
+              ["Truva atı", "Yararlı bir program gibi görünür, içinde zararlı kod taşır"],
+              ["Fidye yazılımı", "Dosyaları şifreleyip açmak için para ister"],
+              ["Kimlik avı (oltalama)", "Sahte ileti ya da siteyle şifre ve kart bilgisi ister"]
+            ]
+          }
+        },
+        "Truva atının adı, Çanakkale'deki Truva'yı anlatan destandan gelir. Armağan sanılan tahta atın içinde askerler saklıydı. “Bedava oyun hilesi” diye indirilen bir dosya da böyle olabilir."
+      ]
+    },
+    {
+      "heading": "Bilgi güvenliğinin üç ilkesi",
+      "body": [
+        {
+          "table": {
+            "head": ["İlke", "Sorusu", "Bozulduğu örnek"],
+            "rows": [
+              ["Gizlilik", "Bilgiyi yalnız yetkili kişiler mi görüyor?", "Birinin mesajlarını başkasının okuması"],
+              ["Bütünlük", "Bilgi doğru ve değiştirilmemiş mi?", "Not listesindeki bir notun gizlice değiştirilmesi"],
+              ["Erişilebilirlik", "Yetkili kişi gerektiğinde ulaşabiliyor mu?", "Fidye yazılımı yüzünden dosyanın açılmaması"]
+            ]
+          }
+        },
+        "Bir olay birden fazla ilkeyi bozabilir. Hesabını ele geçiren kişi mesajlarını okursa gizlilik, onları değiştirirse bütünlük, şifreni değiştirip seni dışarıda bırakırsa erişilebilirlik bozulur."
+      ]
+    },
+    {
+      "heading": "Önlem katmanları",
+      "body": [
+        "Tek bir önlem her tehlikeyi durdurmaz. Bu yüzden önlemler üst üste konur.",
+        {
+          "list": [
+            "**İki aşamalı doğrulama:** Şifren çalınsa bile ikinci bir onay istenir.",
+            "**Parola yöneticisi:** Her hesap için farklı ve uzun şifreleri güvenle saklar. Ailenle birlikte kurulur.",
+            "**Güncelleme:** Programlardaki bilinen açıkları kapatır.",
+            "**Antivirüs ve güvenlik duvarı:** Biri zararlı dosyaları arar, öteki ağdan gelen ve giden bağlantıları denetler.",
+            "**Yedek:** Dosyalar bozulursa kopyasından geri dönersin. Yedeği başka bir yerde tut.",
+            "**Ortak Wi-Fi'de dikkat:** Kafe gibi yerlerde alışveriş ve önemli hesap girişi yapma."
+          ]
+        },
+        "Adres `https` ile başlıyorsa sitenle aranda giden veri şifrelenir. Bu, sitenin dürüst olduğunu göstermez. Sahte siteler de `https` kullanabilir, bu yüzden alan adını harf harf oku.",
+        { "note": "İnternette suç olabilecek bir içerik görürsen yayma. Bir yetişkinle birlikte platforma, BTK'nin ihbar merkezine ya da polise bildirin. Tehlike varsa 112 aranır." }
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Bilişim suçu", "meaning": "Bilişim araçlarıyla ya da onlara karşı işlenen ve yasaların yasakladığı davranış." },
+    { "term": "Gizlilik", "meaning": "Bilgiyi yalnızca yetkili kişilerin görebilmesi." },
+    { "term": "Bütünlük", "meaning": "Bilginin doğru kalması ve izinsiz değiştirilmemesi." },
+    { "term": "Erişilebilirlik", "meaning": "Yetkili kişinin bilgiye gerektiğinde ulaşabilmesi." },
+    { "term": "Kimlik avı", "meaning": "Güvenilir biri gibi davranıp şifre ya da kart bilgisi alma girişimi." },
+    { "term": "Güvenlik duvarı", "meaning": "Ağ bağlantılarını kurallara göre geçiren ya da engelleyen koruma." }
+  ],
+  "activity": {
+    "title": "Olay masası",
+    "duration": "35 dakika",
+    "materials": ["olay kartları için kâğıt", "kalem"],
+    "steps": [
+      "Dört kişilik gruplar kurun. Öğretmen her gruba tahtadaki olaylardan birini versin: (1) “Kargonuz bekliyor” iletisindeki bağlantı kart bilgisi istiyor. (2) Bir öğrenci arkadaşının açık kalmış hesabından mesaj atıyor. (3) Bilinmeyen eki açan birinin dosyaları açılmıyor. (4) Bir grupta birinin fotoğrafıyla alay ediliyor.",
+      "Olayı bir kâğıda yazın. Altına şu dört satırı açın: tehlike ya da suç türü, bozulan ilke, hemen yapılacak iş, bir daha olmaması için önlem.",
+      "Satırları doldurun. Gizlilik, bütünlük ve erişilebilirlikten hangisinin bozulduğunu gerekçesiyle söyleyin. Birden fazla olabilir.",
+      "Kâğıdı yandaki grupla değiştirin. Eksik gördüğünüz bir önlemi farklı renkle ekleyin.",
+      "Her grup olayını iki dakikada anlatsın. Gerçek kişilerden ve yaşanmış özel olaylardan söz etmeyin. Seni üzen bir olay varsa dersten sonra öğretmeninle konuş.",
+      "Sınıf olarak en çok işe yarayan beş önlemi seçip laboratuvarın panosuna yazın."
+    ]
+  },
+  "worksheet": [
+    "Bilişim suçu olan ve olmayan iki yanlış davranış yaz. Aralarındaki farkı açıkla.",
+    "Bir arkadaşın ödevini açtığında içindeki cümlelerin değiştirildiğini görüyor. Hangi ilke bozulmuştur, neden?",
+    "“Sitede kilit işareti vardı, demek ki güvenliydi” diyen birine ne söylersin?",
+    "Hesabının ele geçirildiğini düşünüyorsun. Sırayla yapacağın dört işi yaz.",
+    "Siber zorbalığa tanık olan biri ne yapmalı, ne yapmamalı? İkişer madde yaz."
+  ],
+  "quiz": [
+    { "question": "Fidye yazılımı bulaşan bir bilgisayarda kullanıcı kendi dosyalarını açamıyor. Önce hangi ilkenin bozulduğu görülür?", "options": ["Çözünürlük", "Erişilebilirlik", "Uyumluluk", "Yazdırılabilirlik"], "answer": 1, "why": "Yetkili kişi gerektiğinde kendi dosyasına ulaşamıyorsa erişilebilirlik bozulmuştur." },
+    { "question": "“Bedava hile programı” diye indirilen dosya gizlice şifreleri çalıyor. Bu hangi zararlı yazılım türüdür?", "options": ["Truva atı", "Güvenlik duvarı", "Tarayıcı çerezi", "Yedekleme aracı"], "answer": 0, "why": "Yararlı görünüp içinde zararlı kod taşıyan yazılıma Truva atı denir." },
+    { "question": "Bir öğrenci arkadaşının şifresini tahmin edip hesabına giriyor ama hiçbir şeyi değiştirmiyor. Bu davranış nasıl değerlendirilir?", "options": ["Zarar vermediği için doğrudur", "Arkadaşlar arasında serbesttir", "İzinsiz giriştir, suç olabilir", "Yalnızca yazım hatasıdır"], "answer": 2, "why": "Başkasının hesabına izinsiz girmek, içeride bir şey değiştirilmese de hakkın ihlalidir." },
+    { "question": "Adresi `https` ile başlayan bir site hakkında hangisi doğrudur?", "options": ["Sahibinin dürüstlüğü denetlenmiştir", "İçindeki her bilgi doğrudur", "Kesinlikle bir devlet sitesidir", "Bağlantısı şifrelidir, yine de sahte olabilir"], "answer": 3, "why": "https yalnızca bağlantıyı şifreler, sitenin kime ait olduğuna ayrıca bakmak gerekir." },
+    { "question": "Hesabında iki aşamalı doğrulama açık olan birinin şifresi çalındı. Bu önlem neye yarar?", "options": ["İkinci onay olmadan girişi zorlaştırır", "Çalınan şifreyi kendiliğinden siler", "Bilgisayarı virüslerden temizler", "İnternet hızını artırır"], "answer": 0, "why": "Şifre tek başına yetmez, telefona gelen kod gibi ikinci bir onay daha istenir." },
+    { "question": "Sınıf grubunda bir öğrencinin fotoğrafıyla alay ediliyor. Tanık olan birinin en doğru davranışı hangisidir?", "options": ["Fotoğrafı başka gruplara da göndermek", "Gülen yüz bırakıp sessiz kalmak", "Yaymayıp bir yetişkine bildirmek", "Alay edenlere hakaret etmek"], "answer": 2, "why": "Yaymamak zararı büyütmez, bir yetişkine bildirmek zarar görenin destek almasını sağlar." }
+  ]
+}

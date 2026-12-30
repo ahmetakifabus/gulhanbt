@@ -1,0 +1,198 @@
+{
+  "summary": "Sık kullandığın blokları tek bir ad altında toplayabilirsin. Kendi bloğunu yapıyor, ona sayı göndererek farklı sonuçlar alıyoruz.",
+  "goals": [
+    "Fonksiyonun ne olduğunu ve neden kullanıldığını açıklarsın.",
+    "Bloklarım bölümünde kendi bloğunu tanımlar ve çağırırsın.",
+    "Fonksiyonlu ve fonksiyonsuz kodu karşılaştırırsın."
+  ],
+  "sections": [
+    {
+      "heading": "Bir ad, birçok adım",
+      "body": [
+        "Öğretmenin nöbetçiye \"tahtayı hazırla\" dediğinde nöbetçi dört iş yapar: tahtayı siler, kalemleri dizer, tarihi yazar, silgiyi yerine koyar. Kimse her sabah dört işi tek tek saymaz. Bu işlerin ortak bir adı vardır.",
+        "Programlamada da böyle yapılır. Belirli bir işi yapan blokları bir ad altında toplarsın. Buna **fonksiyon** denir. Çamaşır makinesinin program düğmesi de buna benzer: Tek düğmeye basarsın, içeride yıkama, durulama ve sıkma sırayla yapılır.",
+        {
+          "list": [
+            "**Tanımlamak**: Fonksiyonun içinde hangi adımların olduğunu belirtmek.",
+            "**Çağırmak**: Fonksiyonun adını kullanıp o adımları çalıştırmak."
+          ]
+        },
+        "Tanımlamak tek başına bir şey çalıştırmaz. Tarif defterine yazılan kek, sen onu yapmadıkça pişmez."
+      ]
+    },
+    {
+      "heading": "Kendi bloğunu yap",
+      "body": [
+        "Bir kuklaya zıplama hareketi ekleyelim:",
+        {
+          "steps": [
+            "Blok paletinde `Bloklarım` grubunu aç ve `Bir Blok Oluştur` düğmesine bas.",
+            "Bloğun adını yaz: `zıpla`. `Tamam` düğmesine bas.",
+            "Kod alanında `zıpla i tanımla` şapka bloğu belirir. Hareketleri onun altına tak.",
+            "Paletteki yeni `zıpla` bloğunu istediğin yerde kullan."
+          ]
+        },
+        {
+          "blocks": [
+            {"kind": "own", "text": "zıpla i tanımla"},
+            {"kind": "control", "text": "10 defa tekrarla"},
+            {"kind": "motion", "text": "y konumunu 8 değiştir", "depth": 1},
+            {"kind": "control", "text": "10 defa tekrarla"},
+            {"kind": "motion", "text": "y konumunu -8 değiştir", "depth": 1}
+          ]
+        },
+        "Şimdi aynı hareketi iki ayrı yerde çağırabiliriz:",
+        {
+          "blocks": [{"kind": "event", "text": "[boşluk] tuşuna basılınca"}, {"kind": "own", "text": "zıpla"}]
+        },
+        {
+          "blocks": [
+            {"kind": "event", "text": "[kazandın] haberini aldığımda"},
+            {"kind": "control", "text": "3 defa tekrarla"},
+            {"kind": "own", "text": "zıpla", "depth": 1}
+          ]
+        },
+        "Kukla 10 x 8 = 80 birim çıkar ve aynı kadar iner. Daha yükseğe zıplasın istersen yalnızca tanımı değiştirirsin, onu çağıran her yer kendiliğinden güncellenir."
+      ]
+    },
+    {
+      "heading": "Bloğa bilgi göndermek",
+      "body": [
+        "Kare çizen bir blok yaptın, ama bazen küçük, bazen büyük kare istiyorsun. Her boy için ayrı blok yapmak yerine bloğa bir **girdi** eklenir. Bir Blok Oluştur penceresinde `Bir girdi ekle` (sayı veya metin) seçilir ve girdiye `uzunluk` adı verilir.",
+        {
+          "blocks": [
+            {"kind": "own", "text": "kare çiz (uzunluk) i tanımla"},
+            {"kind": "operator", "text": "kalemi bastır"},
+            {"kind": "control", "text": "4 defa tekrarla"},
+            {"kind": "motion", "text": "(uzunluk) adım git", "depth": 1},
+            {"kind": "motion", "text": "sağa 90 derece dön", "depth": 1},
+            {"kind": "operator", "text": "kalemi kaldır"}
+          ]
+        },
+        "Tanımdaki `uzunluk` bloğunu sürükleyip `adım git` bloğunun içine bırakırsın. Sonra farklı sayılarla çağırırsın:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "operator", "text": "tümünü sil"},
+            {"kind": "operator", "text": "kalemi kaldır"},
+            {"kind": "motion", "text": "x: -100 y: 100 konumuna git"},
+            {"kind": "motion", "text": "90 yönüne dön"},
+            {"kind": "own", "text": "kare çiz 40"},
+            {"kind": "own", "text": "kare çiz 80"},
+            {"kind": "own", "text": "kare çiz 120"}
+          ]
+        },
+        "Sol üst köşeleri aynı olan, iç içe üç kare çizilir. Kalem blokları için Kalem eklentisi ekli olmalıdır."
+      ]
+    },
+    {
+      "heading": "Fonksiyon ne kazandırır?",
+      "body": [
+        {
+          "table": {
+            "head": ["", "Fonksiyon yok", "Fonksiyon var"],
+            "rows": [
+              ["Üç kare çizmek", "Kalem ve döngü blokları üç kez dizilir", "Bir tanım ve üç çağrı yeter"],
+              ["Bir hatayı düzeltmek", "Üç yerde ayrı ayrı düzeltilir", "Yalnızca tanım düzeltilir"],
+              [
+                "Kodu okumak",
+                "Ne yaptığını bulmak için bloklara tek tek bakılır",
+                "`kare çiz` adı işi söyler"
+              ]
+            ]
+          }
+        },
+        "Her şeyi fonksiyona çevirmek gerekmez. Tek yerde kullanılan iki blokluk bir iş için yeni blok yapmak kodu uzatır. İyi bir ölçü şudur: Aynı diziyi ikinci kez kopyalıyorsan bir fonksiyon zamanı gelmiştir.",
+        {
+          "note": "Scratch'te yaptığın blok yalnızca onu oluşturduğun kuklada görünür. Başka kuklada da gerekiyorsa tanımı sürükleyip kukla listesindeki o kuklanın üstüne bırakabilirsin."
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Fonksiyon", "meaning": "Belirli bir işi yapan adımların bir ad altında toplanmış hâli."},
+    {"term": "Tanımlama", "meaning": "Fonksiyonun hangi adımlardan oluştuğunu belirtme."},
+    {"term": "Çağırma", "meaning": "Tanımlanmış bir fonksiyonu adını kullanarak çalıştırma."},
+    {
+      "term": "Girdi",
+      "meaning": "Fonksiyona dışarıdan verilen ve sonucu değiştiren değer. Parametre de denir."
+    },
+    {
+      "term": "Yeniden kullanma",
+      "meaning": "Bir kez yazılan kodu farklı yerlerde tekrar yazmadan çalıştırma."
+    }
+  ],
+  "activity": {
+    "title": "Dans okulu",
+    "duration": "40 dakika",
+    "materials": ["Scratch 3 kurulu bilgisayar", "kâğıt", "kalem"],
+    "steps": [
+      "Önce bilgisayarsız: Dörder kişilik gruplarda dört hareketlik bir figür uydurun ve ona ad verin. Grup lideri yalnızca figürün adını söylesin, herkes hareketi yapsın.",
+      "Figürün adımlarını kâğıda \"tanım\" başlığıyla yazın.",
+      "Scratch'te bir kukla seç. `sağa salla` ve `zıpla` adında iki blok tanımla. Her birinin sonunda kukla başladığı yere dönsün.",
+      "Bu blokları kullanarak en az altı çağrılı bir dans yaz. Aralara döngü ekle.",
+      "`zıpla` bloğuna `yükseklik` girdisi ekle. Tanımdaki 8 ve -8 yerine `yükseklik / 10` ve `0 - (yükseklik / 10)` kullan. Farklı sayılarla dene.",
+      "Dansı fonksiyon kullanmadan yazsaydın kaç blok gerekirdi? İki sayıyı karşılaştırıp iki cümlelik bir rapor yaz."
+    ]
+  },
+  "worksheet": [
+    "Fonksiyon kavramını kendi cümlenle tanımla. Okuldan bir örnek ver.",
+    "Tanımlamak ile çağırmak arasındaki farkı açıkla.",
+    "`zıpla` bloğunu tanımladın, bayrağa bastın ve hiçbir şey olmadı. Neyi unutmuş olabilirsin?",
+    "Üçgen çizen ve kenar uzunluğunu girdi olarak alan bir bloğun tanımını yaz.",
+    "Aynı 6 blokluk dizi projede 4 yerde kullanılıyor. Fonksiyona çevirmenin iki yararını yaz."
+  ],
+  "quiz": [
+    {
+      "question": "Scratch'te `selam ver` adlı bir blok tanımladın ama program çalışınca kukla selam vermiyor. En olası neden nedir?",
+      "options": [
+        "Bloğun adı iki kelimeden oluşmuştur.",
+        "Blok hiçbir yerde çağrılmamıştır.",
+        "Bloğun içinde konuşma bloğu vardır.",
+        "Projede tek kukla bulunmaktadır."
+      ],
+      "answer": 1,
+      "why": "Tanım yalnızca adımları belirtir. Adımların çalışması için blok çağrılmalıdır."
+    },
+    {
+      "question": "Bir projede aynı 5 blokluk hareket dört ayrı yerde kopyalanmış. En iyi düzenleme hangisidir?",
+      "options": [
+        "Hareketi beşinci kez kopyalamak",
+        "Kopyaların renklerini değiştirmek",
+        "Hareketi bir fonksiyon yapıp çağırmak",
+        "Her kopya için yeni proje açmak"
+      ],
+      "answer": 2,
+      "why": "Fonksiyonla hareket bir kez yazılır. Değişiklik gerekince yalnızca tanım düzeltilir."
+    },
+    {
+      "question": "`kare çiz (uzunluk)` bloğundaki uzunluk ne işe yarar?",
+      "options": [
+        "Her çağrıda karenin boyunu belirler",
+        "Çizilen karelerin sayısını tutar",
+        "Kuklanın görünüşünü değiştirir",
+        "Kalemin rengini saklar"
+      ],
+      "answer": 0,
+      "why": "Uzunluk bir girdidir. Aynı fonksiyon farklı girdilerle farklı boyda kareler çizer."
+    },
+    {
+      "question": "`zıpla` bloğu projede 7 yerde çağrılıyor. Zıplama biraz daha yüksek olsun istiyorsun. Kaç yeri değiştirirsin?",
+      "options": ["7", "8", "14", "1"],
+      "answer": 3,
+      "why": "Yalnızca tanımı değiştirmek yeter. Bütün çağrılar yeni tanımı kullanır."
+    },
+    {
+      "question": "Bir fonksiyon 10 kez y'yi 5 artırıyor, sonra 10 kez y'yi 5 azaltıyor. y: -40 noktasındaki kukla bu fonksiyon bitince nerede olur?",
+      "options": ["y: 10", "y: -40", "y: 0", "y: -90"],
+      "answer": 1,
+      "why": "50 birim çıkar ve 50 birim iner, yani başladığı yüksekliğe döner."
+    },
+    {
+      "question": "Aşağıdakilerden hangisi iyi bir fonksiyon adıdır?",
+      "options": ["blok1", "asdf", "puan göster", "yeni yeni"],
+      "answer": 2,
+      "why": "Ad, fonksiyonun yaptığı işi anlatmalıdır. Böylece kod okununca ne olduğu anlaşılır."
+    }
+  ]
+}

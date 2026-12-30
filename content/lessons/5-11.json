@@ -1,0 +1,141 @@
+{
+  "summary": "Baştan sona düzenli bir belge hazırlıyoruz: başlıklar, liste, tablo, resim, sayfa numarası ve kaynakça. Sonunda belgeyi ölçütlere göre kendimiz değerlendiriyoruz.",
+  "goals": [
+    "Bir belgeyi yazmadan önce bölümlerini planlarsın.",
+    "Belgeye başlık, liste, tablo, resim, üst bilgi ve sayfa numarası eklersin.",
+    "Paylaşım amacına uygun dosya türünü seçer, belgeni ölçütlere göre düzeltirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Belgeyi planla",
+      "body": [
+        "Dilekçe, davetiye, rapor ve okul gazetesi birbirine benzemez. Belgenin düzenini **amacı ve okuyucusu** belirler.",
+        {
+          "table": {
+            "head": ["Belge", "Okuyan", "Öne çıkan özellik"],
+            "rows": [
+              ["Dilekçe", "Okul müdürlüğü", "Kısa, resmî dil, tarih ve imza"],
+              ["Davetiye", "Veliler", "Yer ve saat hemen görünür"],
+              ["Araştırma raporu", "Öğretmen ve sınıf", "Başlıklar, tablo, kaynakça"],
+              ["Okul gazetesi", "Bütün okul", "Sütun, resim, kısa haber"]
+            ]
+          }
+        },
+        "Rapor için basit bir iskelet yeter: konu başlığı, giriş, iki ya da üç alt başlık, sonuç, kaynakça. Bunları önce belgeye alt alta yaz, sonra içlerini doldur."
+      ]
+    },
+    {
+      "heading": "Başlıkları biçemle ver",
+      "body": [
+        "Her başlığı tek tek büyütüp kalınlaştırmak yerine **biçem** kullan. Biçem, yazı tipi, punto ve boşluk gibi ayarların hazır paketidir. Writer'da araç çubuğundaki listeden `Başlık 1`, `Başlık 2` gibi biçemleri seçersin.",
+        {
+          "list": [
+            "Aynı düzeydeki bütün başlıklar aynı görünür.",
+            "Biçemi bir kez değiştirirsen ona bağlı bütün başlıklar değişir.",
+            "Program başlıkları tanır, istersen içindekiler tablosunu kendisi hazırlar."
+          ]
+        },
+        "Konu başlığına `Başlık 1`, bölümlere `Başlık 2` ver. Metnin geri kalanına başlık biçemi uygulama."
+      ]
+    },
+    {
+      "heading": "Liste, tablo ve resim",
+      "body": [
+        "Bilgiyi doğru kalıba koyarsan okuyucu daha az yorulur.",
+        {
+          "table": {
+            "head": ["Bilgi türü", "Uygun kalıp", "Writer'da yeri"],
+            "rows": [
+              ["Sırası önemli adımlar", "Numaralı liste", "Araç çubuğundaki liste düğmeleri"],
+              ["Sırası önemsiz maddeler", "Madde imli liste", "Araç çubuğundaki liste düğmeleri"],
+              ["Karşılaştırma", "Tablo", "Tablo > Tablo Ekle"],
+              ["Anlatması zor görünüş", "Resim", "Ekle > Resim"]
+            ]
+          }
+        },
+        "Tablo eklerken önce sütun ve satır sayısını düşün. Üç hayvanı iki özellik yönünden karşılaştıracaksan 3 sütun gerekir: hayvanın adı ve iki özellik. Satır sayısı da başlıkla birlikte 4 olur.",
+        "Resmi köşesinden sürükleyerek boyutlandırırsan en ve boy oranını korumak kolaylaşır. Yazının resmin yanından mı, altından mı akacağını sağ tık menüsündeki Metin Dağılımı seçenekleri belirler. Her resmin altına ne olduğunu ve kaynağını yaz."
+      ]
+    },
+    {
+      "heading": "Sayfa düzeni",
+      "body": [
+        "Birden çok sayfalı belgede okuyucu kaybolmamalıdır.",
+        {
+          "list": [
+            "**Üst bilgi**, her sayfanın üstünde yinelenen yazıdır. Belgenin adını koymak için uygundur.",
+            "**Alt bilgi**, her sayfanın altında yinelenir. Sayfa numarası çoğunlukla buraya konur.",
+            "**Kenar boşluğu**, yazı ile kâğıdın kenarı arasındaki boş alandır. Çok daraltırsan yazıcı kenarları basamayabilir.",
+            "**Sayfa yönü**, dikey ya da yatay olabilir. Geniş tablolar yatay sayfaya rahat sığar."
+          ]
+        },
+        "Bu ayarlar Biçim > Sayfa Biçemi penceresindedir. Üst ve alt bilgiyi Ekle menüsünden de açabilirsin. Sayfa numarasını elle “1, 2, 3” diye yazma. İmleç alt bilgideyken Ekle menüsünden sayfa numarası ekle, program her sayfaya doğru sayıyı yazar."
+      ]
+    },
+    {
+      "heading": "Son kontrol ve paylaşma",
+      "body": [
+        "Belgeyi teslim etmeden önce şu listeye bak:",
+        {
+          "steps": [
+            "Yüksek sesle oku. Takıldığın cümleyi kısalt.",
+            "Altı kırmızı çizilen kelimeleri kontrol et.",
+            "Başlıkların biçemi ve hizası aynı mı, bak.",
+            "Resim ve alıntıların kaynağını, kaynakça bölümüne yaz.",
+            "Yazdırma ön izlemesini aç. Tek satırı sonraki sayfaya kalmış bir bölüm varsa düzelt."
+          ]
+        },
+        {
+          "table": {
+            "head": ["Amaç", "Dosya türü"],
+            "rows": [
+              ["Sonra yeniden düzenlemek", "`.odt`"],
+              ["Word kullanan bir arkadaşla çalışmak", "`.docx`"],
+              ["Görünüşü bozulmadan teslim etmek", "`.pdf`"],
+              ["Yalnızca yazıyı saklamak", "`.txt`, biçim ve resimler kaybolur"]
+            ]
+          }
+        },
+        { "note": "PDF verirken `.odt` dosyanı silme. Düzeltme istenirse ona ihtiyacın olacak." }
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Biçem (stil)", "meaning": "Yazıya tek seferde uygulanan hazır biçim ayarları paketi." },
+    { "term": "Üst bilgi", "meaning": "Her sayfanın üstünde yinelenen alan." },
+    { "term": "Alt bilgi", "meaning": "Her sayfanın altında yinelenen, çoğu zaman sayfa numarası konan alan." },
+    { "term": "Kenar boşluğu", "meaning": "Yazı alanı ile kâğıdın kenarı arasındaki boşluk." },
+    { "term": "Kaynakça", "meaning": "Yararlanılan kitap, sayfa ve görsellerin listesi." }
+  ],
+  "activity": {
+    "title": "İki sayfalık bilgi belgesi",
+    "duration": "45 dakika",
+    "materials": ["bilgisayar", "LibreOffice Writer", "ders kitabı ya da öğretmenin verdiği kaynak metin"],
+    "steps": [
+      "Bir konu seç: tasarruf, geri dönüşüm, bir icat ya da yaklaşan belirli gün ve haftalardan biri.",
+      "Boş belgeyi konu ve tarih içeren bir adla `.odt` olarak kaydet.",
+      "İskeleti yaz: konu başlığı, giriş, iki alt başlık, sonuç, kaynakça. Başlıklara biçem uygula.",
+      "Kaynağı oku, kapat ve bölümleri kendi cümlelerinle doldur.",
+      "Bir numaralı ya da madde imli liste, bir de en az üç satırlı tablo ekle.",
+      "Kendi çizdiğin ya da izinli bir resmi ekle, altına kaynağını yaz.",
+      "Üst bilgiye belgenin adını, alt bilgiye sayfa numarasını koy.",
+      "Son kontrol listesini uygula ve belgeyi PDF olarak da dışa aktar.",
+      "Yanındaki arkadaşınla belgeleri değiş. Başlık, tablo, dil ve kaynak için 1 ile 4 arasında puan ver, bir öneri yaz."
+    ]
+  },
+  "worksheet": [
+    "Araştırma raporunun bölümlerini sırasıyla yaz.",
+    "Biçem kullanmanın elle biçimlendirmeye göre iki yararını açıkla.",
+    "Üç gezegeni büyüklük ve renk yönünden karşılaştıran bir tablo çiz. Kaç satır, kaç sütun oldu?",
+    "Yemek tarifi için numaralı liste mi, madde imli liste mi uygundur? Neden?",
+    "Belgeni hem öğretmenine teslim edecek hem sonra geliştireceksin. Hangi iki dosya türünde saklarsın?"
+  ],
+  "quiz": [
+    { "question": "Her sayfanın altında kendiliğinden artan sayfa numarası istiyorsun. Ne yapmalısın?", "options": ["Her sayfaya sayıyı elle yazmalısın.", "Alt bilgiye sayfa numarası eklemelisin.", "Sayfaları ayrı belgelere bölmelisin.", "Başlıkların puntosunu artırmalısın."], "answer": 1, "why": "Alt bilgi her sayfada yinelenir, sayfa numarası alanı da doğru sayıyı kendisi yazar." },
+    { "question": "Belgenin görünüşü bozulmadan öğretmenine ulaşsın istiyorsun. Hangi dosya türü en uygundur?", "options": ["`.txt`", "`.mp3`", "`.zip`", "`.pdf`"], "answer": 3, "why": "PDF, yazı tipi ve sayfa düzenini koruyarak farklı cihazlarda aynı görünür." },
+    { "question": "Üç şehri nüfus ve iklim yönünden karşılaştıracaksın. En uygun kalıp hangisidir?", "options": ["Tablo", "Uzun bir paragraf", "Numaralı liste", "Üst bilgi"], "answer": 0, "why": "Tabloda satır ve sütunlar, aynı özelliği yan yana görmeyi kolaylaştırır." },
+    { "question": "Bir raporda on bölüm başlığı var ve hepsinin rengi değişecek. İşi en çok ne kolaylaştırır?", "options": ["Başlıkları silip yeniden yazmak", "Belgeyi yatay sayfaya çevirmek", "Başlıklarda biçem kullanılmış olması", "Başlıkları resim olarak eklemek"], "answer": 2, "why": "Biçem bir kez değiştirilince ona bağlı bütün başlıklar birlikte değişir." },
+    { "question": "Kek yapımını anlatan adımlar için hangi liste uygundur?", "options": ["Numaralı liste", "Madde imli liste", "Alfabetik liste", "Rastgele liste"], "answer": 0, "why": "Tarifte adımların sırası önemlidir. Numaralar bu sırayı gösterir." },
+    { "question": "Bir öğrenci raporuna internetten aldığı bilgiyi yazdı. Belgede ne bulunmalıdır?", "options": ["Bilginin kopyalandığı saat", "Kullanılan klavyenin türü", "İnternet bağlantısının hızı", "Bilginin alındığı kaynak"], "answer": 3, "why": "Kaynakça, bilginin nereden geldiğini gösterir ve emeği geçen kişinin hakkını korur." }
+  ]
+}

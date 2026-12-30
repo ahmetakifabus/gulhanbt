@@ -1,0 +1,130 @@
+{
+  "summary": "Teknoloji hem işimizi kolaylaştırır hem de yanlış kullanılınca bizi yorar. İki yanını birlikte görüyor, bedenini ve zihnini koruyan alışkanlıkları öğreniyoruz.",
+  "goals": [
+    "Bir teknolojinin olumlu ve olumsuz yönlerini birlikte sayarsın.",
+    "Bilgisayar başında bedenini koruyan oturuşu ve güvenlik önlemlerini uygularsın.",
+    "Kendi ekran alışkanlıklarını inceler, dengeli bir plan kurarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Aynı teknolojinin iki yanı",
+      "body": [
+        "Bir teknoloji kendi başına iyi ya da kötü değildir. Sonucu belirleyen, onu **ne için, ne kadar ve nasıl** kullandığındır.",
+        {
+          "table": {
+            "head": ["Teknoloji", "Kolaylaştırdığı", "Dikkat edilecek yanı"],
+            "rows": [
+              ["Telefon ve tablet", "Ailene hemen ulaşırsın.", "Sık gelen bildirimler dikkatini dağıtır."],
+              ["Video siteleri", "Zor bir konuyu izleyerek öğrenirsin.", "Bir video biter bitmez yenisi başlar, zamanı fark etmezsin."],
+              ["Çevrim içi oyunlar", "Arkadaşlarınla birlikte eğlenirsin.", "Bırakmak zorlaşırsa ders, uyku ve spor geri kalır."],
+              ["Sosyal medya", "İnsanlar haber ve fikir paylaşır.", "Yanlış bilgi hızla yayılır, özel bilgiler açığa çıkabilir."],
+              ["Bulut", "Dosyana her yerden ulaşırsın.", "Şifren ele geçerse dosyaların da görülebilir."]
+            ]
+          }
+        },
+        "Etkiler yalnızca seni ilgilendirmez, **toplumu** da değiştirir. İnternetten randevu almak sırayı kısaltır. Buna karşılık interneti ya da cihazı olmayan bir komşun bu kolaylıktan yararlanamaz."
+      ]
+    },
+    {
+      "heading": "Bedenini koruyan oturuş",
+      "body": [
+        "**Ergonomi**, eşyaların ve çalışma düzeninin insan bedenine uygun hâle getirilmesidir. Sandalyeni ayarlamak da ergonomidir, ekranı doğru uzaklığa koymak da.",
+        {
+          "list": [
+            "Sırtını sandalyeye yasla, omuzlarını gevşek bırak.",
+            "Ayakların yere tam bassın. Yetişmiyorsa altına bir destek koy.",
+            "Ekran yaklaşık bir kol boyu uzakta olsun. Üst kenarı göz hizanda ya da biraz altında dursun.",
+            "Bileklerin bükülmesin, dirseklerin bedenine yakın kalsın.",
+            "Ekrana pencere ışığı vurmasın. Karanlık odada parlak ekrana bakma."
+          ]
+        },
+        "Ekrana bakarken daha az göz kırparız, bu yüzden göz kurur ve yorulur. Göz uzmanlarının önerdiği kolay bir kural var: **20-20-20**. Her 20 dakikada bir, yaklaşık 6 metre (20 feet) uzağa, 20 saniye bak.",
+        { "note": "Yanlış oturuşun zararı hemen görünmez. Bugün boynun tutulur, alışkanlık olursa sırt ağrısı yüzünden spor yapmak bile zorlaşır." }
+      ]
+    },
+    {
+      "heading": "Zihnini ve uykunu koru",
+      "body": [
+        "Ders çalışırken telefon titrediğinde yalnızca birkaç saniye bakarsın, ama kaldığın yeri yeniden bulman daha uzun sürer. Gün boyu gelen uyarılardan bunalmaya **bildirim yorgunluğu** denir. Çözümü basittir: Çalışırken bildirimleri kapat, telefonu başka odaya bırak.",
+        "Yatmadan hemen önce ekrana bakmak uykuya dalmayı zorlaştırabilir. Uykudan önceki son bir saati ekransız geçirmek iyi bir alışkanlıktır.",
+        "**Dijital bağımlılık**, kişinin ekranı bırakmakta zorlanması ve bunun günlük hayatını bozmasıdır. Şu işaretler uyarıdır:",
+        {
+          "list": [
+            "Ekran elinden alınınca çok öfkelenmek",
+            "Oyun yüzünden yemek, uyku ya da ödevi atlamak",
+            "Ne kadar süre baktığını gizlemek",
+            "Eskiden sevdiğin uğraşlardan uzaklaşmak"
+          ]
+        },
+        "Bu işaretleri kendinde ya da bir arkadaşında görürsen ailenle, öğretmeninle veya okulun rehberlik servisiyle konuş. Belli bir süre ekransız kalmaya **dijital detoks** denir. Bir pazar gününü telefonsuz geçirmek iyi bir başlangıçtır.",
+        "İnternette kırıcı mesaj almak da ruh sağlığını etkiler. Böyle bir mesaja cevap yazma, sakla ve güvendiğin bir yetişkine göster."
+      ]
+    },
+    {
+      "heading": "Cihaz başında fiziksel güvenlik",
+      "body": [
+        "Bilişim araçları elektrikle çalışır, ısınır ve kabloları vardır. Önlemler tehlikenin türüne göre üçe ayrılabilir:",
+        {
+          "table": {
+            "head": ["Tehlike", "Önlem"],
+            "rows": [
+              ["Elektrik", "Islak elle fişe dokunma. Yıpranmış kabloyu kullanma, bir yetişkine göster. Kasayı kendin açma."],
+              ["Isı", "Dizüstü bilgisayarı yatağın ya da yastığın üstünde çalıştırma, hava delikleri kapanır. Telefonu yastık altında şarj etme."],
+              ["Düşme ve çarpma", "Kabloları geçiş yoluna bırakma. Yürürken ekrana bakma."]
+            ]
+          }
+        },
+        "Kulaklık için de bir önlem gerekir: Sesi, yanındaki kişi seslendiğinde duyabileceğin kadar aç. Laboratuvarda bilgisayarın yanına su ve yiyecek koyma."
+      ]
+    },
+    {
+      "heading": "Ekran süreni planla",
+      "body": [
+        "Uygun ekran süresi yaşa ve yapılan işe göre değişir. Bir saat belgesel hazırlamak ile bir saat art arda kısa video izlemek aynı şey değildir. Ailenle birlikte şu yolu izle:",
+        {
+          "steps": [
+            "Üç gün boyunca ekranda geçirdiğin süreyi ve ne yaptığını yaz.",
+            "Süreleri üç gruba ayır: öğrenme, iletişim, eğlence.",
+            "Uyku, ders, spor ve aileyle geçen zamanı önce yerleştir. Ekrana kalan zamandan pay ver.",
+            "Bitiş saatini baştan belirle ve alarm kur."
+          ]
+        }
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Ergonomi", "meaning": "Eşyaların ve çalışma düzeninin insan bedenine uygun hâle getirilmesi." },
+    { "term": "Ekran süresi", "meaning": "Bir günde telefon, tablet, bilgisayar ve televizyon karşısında geçen toplam zaman." },
+    { "term": "Dijital bağımlılık", "meaning": "Ekranı bırakmakta zorlanma ve bunun uyku, ders ya da ilişkileri bozması." },
+    { "term": "Bildirim yorgunluğu", "meaning": "Sık gelen uyarıların dikkati bölmesi ve kişiyi bunaltması." },
+    { "term": "Dijital detoks", "meaning": "Belirli bir süre bilerek ekrandan uzak kalmak." }
+  ],
+  "activity": {
+    "title": "Oturuş müfettişleri",
+    "duration": "30 dakika",
+    "materials": ["kâğıt", "kalem", "laboratuvardaki sandalye ve bilgisayarlar"],
+    "steps": [
+      "İkişerli eş olun. Kâğıda beş maddelik bir kontrol listesi yazın: sırt, ayaklar, ekran uzaklığı, bilekler, ışık.",
+      "Eşlerden biri iki dakika boyunca her zamanki gibi bilgisayar kullansın. Öteki, listedeki maddeleri artı ve eksi ile işaretlesin.",
+      "Eksi alan maddeleri birlikte düzeltin, sonra rolleri değişin.",
+      "Laboratuvarı gözünüzle tarayın. Elektrik, ısı ve düşme tehlikesi için birer örnek arayın. Kablolara dokunmayın, gördüğünüzü öğretmene söyleyin.",
+      "Kâğıdın arkasına yarın için saat saat bir plan çizin. Uyku, ders, oyun ve ekran zamanını farklı desenlerle tarayın.",
+      "Planında değiştirdiğin bir alışkanlığı eşine anlat."
+    ]
+  },
+  "worksheet": [
+    "Kullandığın bir uygulamayı ya da cihazı seç. İki olumlu, iki olumsuz yönünü yaz.",
+    "Yatağında, ışığı kapalı odada, tableti yüzüne yakın tutan bir çocuk düşün. Üç hatayı bul, her birinin doğrusunu yaz.",
+    "20-20-20 kuralını kendi cümlelerinle anlat. Bu kural neyi korur?",
+    "Bir arkadaşın oyun yüzünden geceleri az uyuyor. Ona ne söylersin, kimden yardım almasını önerirsin?",
+    "Ders çalışırken dikkatini dağıtan iki şeyi yaz. Her biri için bir önlem bul."
+  ],
+  "quiz": [
+    { "question": "Can ders çalışırken telefonuna sürekli bildirim geliyor ve kaldığı yeri unutuyor. En uygun çözüm hangisidir?", "options": ["Gelen her bildirime hemen cevap yazmak", "Telefonun ekran ışığını artırmak", "Telefonu sessize alıp uzağa koymak", "Dersi yatmadan hemen önceye bırakmak"], "answer": 2, "why": "Dikkati bölen kaynak ortadan kalkınca çalışmaya ara vermeden devam edilebilir." },
+    { "question": "Dizüstü bilgisayarı yorganın üstünde çalıştırmak neden sakıncalıdır?", "options": ["Hava delikleri kapanır, cihaz ısınır.", "Klavyenin dili kendiliğinden değişir.", "Ekranın çözünürlüğü kalıcı olarak düşer.", "Dosyalar başka bir klasöre taşınır."], "answer": 0, "why": "Cihaz, hava deliklerinden soğur. Yumuşak yüzey bu delikleri kapatınca ısı dışarı çıkamaz." },
+    { "question": "20-20-20 kuralı en çok neyi korumaya yarar?", "options": ["Şifreleri", "Pil ömrünü", "Kulakları", "Gözleri"], "answer": 3, "why": "Belirli aralıklarla uzağa bakmak, yakına odaklanmaktan yorulan gözleri dinlendirir." },
+    { "question": "Hangisi ergonomik bir çalışma düzenidir?", "options": ["Ekrana burnu değecek kadar yaklaşmak", "Ayakları yere basıp sırtı yaslamak", "Klavyeyi dizlerin üstüne eğik koymak", "Karanlık odada en parlak ekranı kullanmak"], "answer": 1, "why": "Ayakların ve sırtın desteklenmesi boyun, bel ve bacaklara binen yükü azaltır." },
+    { "question": "Hangisi dijital bağımlılık için bir uyarı işaretidir?", "options": ["Ödev için ansiklopedi sitesi okumak", "Oyunu kararlaştırılan saatte kapatmak", "Oyun yüzünden yemeği ve uykuyu atlamak", "Hafta sonu dedesiyle görüntülü konuşmak"], "answer": 2, "why": "Ekran, yemek ve uyku gibi temel ihtiyaçların yerini almaya başladıysa denge bozulmuştur." },
+    { "question": "Hastane randevularının internetten alınması bir mahallede sırayı kısalttı, ama interneti olmayan yaşlılar zorlandı. Bu durum neyi gösterir?", "options": ["Teknolojinin toplumda iki yönlü etkisi olabilir.", "Teknoloji yalnızca çocukları etkiler.", "Randevu sistemi bir bilişim teknolojisi değildir.", "İnternet kullanmak sağlığa zararlıdır."], "answer": 0, "why": "Aynı uygulama bir grubun işini kolaylaştırırken başka bir grubu dışarıda bırakabilir." }
+  ]
+}

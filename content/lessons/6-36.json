@@ -1,0 +1,208 @@
+{
+  "summary": "Ürün tamam. Şimdi onu tanıtıyor, denemede gördüklerimizi dürüstçe anlatıyor ve diğer grupların ürünlerine yapıcı geri bildirim veriyoruz.",
+  "goals": [
+    "Ürününü problem, çözüm, deneme ve sonuç sırasıyla anlatırsın.",
+    "Ürünün sınırlarını ve sonuçlarını dürüstçe söylersin.",
+    "Başka grupların ürünlerini ölçütlere göre değerlendirirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Beş dakikalık sunumun planı",
+      "body": [
+        "İyi bir sunum her şeyi anlatmaz, en önemli olanı seçer. Beş dakikayı şöyle bölebilirsiniz:",
+        {
+          "table": {
+            "head": ["Süre", "Bölüm", "Ne söylenir?"],
+            "rows": [
+              ["30 saniye", "Problem", "Kimin, hangi sorunu var?"],
+              ["1 dakika", "Çözüm", "Ürün ne alıyor, neye karar veriyor, ne söylüyor?"],
+              ["1,5 dakika", "Canlı deneme", "Üç kart: iki bilinen, bir bilinmeyen"],
+              ["1 dakika", "Sonuçlar", "Kaç denemede kaç doğru, neyi düzelttik?"],
+              ["1 dakika", "Sınırlar ve sonraki adım", "Neyi yapamıyor, ne eklerdik?"]
+            ]
+          }
+        },
+        "Bilinmeyen kartı da göstermek cesaret ister, ama izleyene ürünün \"tanımıyorum\" diyebildiğini kanıtlar. Herkes en az bir bölümü anlatsın."
+      ]
+    },
+    {
+      "heading": "Scratch ile tanıtım ekranı",
+      "body": [
+        "Tanıtım resimlerini Scratch projenin içinde dekor olarak hazırlayabilirsin. Dekorlara `Problem`, `Çözüm` ve `Sonuçlar` adını ver. Sahnenin kodu üç kısa diziden oluşur:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "[1] tuşuna basılınca"},
+            {"kind": "looks", "text": "[Problem] dekoruna geç"}
+          ]
+        },
+        {
+          "blocks": [
+            {"kind": "event", "text": "[2] tuşuna basılınca"},
+            {"kind": "looks", "text": "[Çözüm] dekoruna geç"}
+          ]
+        },
+        {
+          "blocks": [
+            {"kind": "event", "text": "[3] tuşuna basılınca"},
+            {"kind": "looks", "text": "[Sonuçlar] dekoruna geç"}
+          ]
+        },
+        "Bu tanıtımı ayrı bir projede tutmak daha güvenlidir. B yolundaki ürün de klavyeden sayı istediği için aynı projede tuşlar karışabilir. Sahnenin üstündeki düğmeyle tam ekrana geç, yazıların arka sıradan okunup okunmadığını dene.",
+        "Bir **yedek plan** hazırla. İnternet ya da kamera çalışmazsa önceden alınmış ekran görüntülerini göster ya da B yolundaki sürümü çalıştır."
+      ]
+    },
+    {
+      "heading": "Dürüst anlatım",
+      "body": [
+        "Ürünü olduğundan iyi göstermek, kullananı yanıltır. Sonucu, nasıl elde edildiğiyle birlikte söyle.",
+        {
+          "table": {
+            "head": ["Böyle deme", "Böyle söyle"],
+            "rows": [
+              ["\"Her işareti tanıyor.\"", "\"Üç işareti tanıyor, ötekilerde bilmediğini söylüyor.\""],
+              [
+                "\"Yüzde 80 doğru.\"",
+                "\"Kendi çizdiğimiz kartlarla 15 denemenin 12'sinde doğru sonuç verdi.\""
+              ],
+              [
+                "\"Yapay zekâ yaptık.\"",
+                "\"B yolunda yapay zekâ yok, kararları bizim yazdığımız kurallar veriyor.\""
+              ],
+              ["\"Trafikte de kullanılır.\"", "\"Yalnızca sınıfta kart öğrenmek için tasarladık.\""]
+            ]
+          }
+        },
+        "Hazır görsel, ses ya da model kullandıysan kaynağını yaz. Yardım aldığın kişileri ve araçları da belirt."
+      ]
+    },
+    {
+      "heading": "Birbirimizin ürününe bakalım",
+      "body": [
+        "Sunumları izlerken her ölçüte 1 ile 3 arasında puan ver ve yanına bir neden yaz.",
+        {
+          "table": {
+            "head": ["Ölçüt", "1", "2", "3"],
+            "rows": [
+              [
+                "Doğru çalışma",
+                "Çoğu denemede yanlış",
+                "Bazı durumlarda yanlış",
+                "Yazılan ölçütü karşılıyor"
+              ],
+              [
+                "Hata kontrolü",
+                "Yanlış girişte bozuluyor",
+                "Uyarıyor ama devam edemiyor",
+                "Uyarıp yeniden soruyor"
+              ],
+              [
+                "Kullanıcı deneyimi",
+                "Yardımsız kullanılamıyor",
+                "Kısa bir açıklama gerekiyor",
+                "Kendi başına anlaşılıyor"
+              ],
+              ["Dürüst sunum", "Sınırlar söylenmedi", "Sınırlar kısaca geçildi", "Sınırlar ve sonuçlar açık"]
+            ]
+          }
+        },
+        "Soru sorarken merakını göster: \"En çok hangi iki kart karıştı?\" ya da \"Bir hafta daha olsa neyi değiştirirdiniz?\"",
+        {
+          "note": "Okulunda robotik kart varsa öğretmenin ürünü fiziksel bir çıktıya bağlamayı gösterebilir. Örneğin program \"dur\" sonucunu verince kırmızı ışık yanar. Karar bölümü aynı kalır, yalnızca çıktı değişir."
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Sunum", "meaning": "Bir çalışmayı belirli bir sırayla izleyicilere anlatma."},
+    {"term": "Canlı deneme", "meaning": "Ürünü izleyicilerin önünde gerçekten çalıştırma. Demo da denir."},
+    {"term": "Yedek plan", "meaning": "Bir şey çalışmazsa kullanılacak önceden hazırlanmış yol."},
+    {"term": "Sınır", "meaning": "Ürünün yapamadığı ya da güvenilir olmadığı durum."},
+    {
+      "term": "Dereceli puanlama",
+      "meaning": "Her ölçüt için puanların ne anlama geldiğini açıklayan tablo. Rubrik de denir."
+    }
+  ],
+  "activity": {
+    "title": "Ürün tanıtım günü",
+    "duration": "70 dakika, iki ders boyunca",
+    "materials": ["ürün dosyası", "işaret kartları", "değerlendirme tablosu", "saat ya da geri sayım aracı"],
+    "steps": [
+      "İlk 15 dakikada sunum görevlerini paylaşın ve bir kez süre tutarak prova yapın.",
+      "Projeyi sunum bilgisayarında önceden açın ve bir kart deneyin. Yedek planınızın dosyasını da hazır bulundurun.",
+      "Her grup en çok beş dakika sunum yapsın. Süre çoksa sınıfı ikiye bölüp sunumları aynı anda iki köşede yapabilirsiniz.",
+      "İzleyenler dört ölçüte puan versin, bir soru ve bir öneri yazsın. Kâğıtlara puan verenin adı yazılmasın.",
+      "Sunumlar bitince grup olarak notları okuyun. En çok tekrar eden öneriyi bulun.",
+      "Bireysel olarak üç cümle yazın: Bu projede en iyi yaptığım iş, zorlandığım yer, bir dahaki projede farklı yapacağım şey."
+    ]
+  },
+  "worksheet": [
+    "Ürününün problemini ve çözümünü birer cümleyle yaz.",
+    "\"Programımız hiç hata yapmaz\" cümlesini dürüst bir sonuca çevir.",
+    "Sunumda internet kesilirse ne yapacaksın? İki adımlı bir yedek plan yaz.",
+    "İzlediğin bir ürün için bir güçlü yan, bir soru ve bir öneri yaz.",
+    "Ürününe bir hafta daha çalışsan ilk olarak neyi geliştirirdin, neden?"
+  ],
+  "quiz": [
+    {
+      "question": "Bir grup modelini 15 kartla denedi ve 12'sinde doğru sonuç aldı. Sonucu en dürüst anlatan cümle hangisidir?",
+      "options": [
+        "Modelimiz neredeyse hiçbir zaman yanılmıyor.",
+        "Ürünümüz bütün işaretleri tanıyabiliyor.",
+        "Yanlış sonuçlar oldu ama onları saymadık.",
+        "15 kart denemesinin 12'sinde doğru sonuç aldık."
+      ],
+      "answer": 3,
+      "why": "Deneme sayısını ve doğru sayısını birlikte söylemek, dinleyenin sonucu doğru değerlendirmesini sağlar."
+    },
+    {
+      "question": "Sunum sırasında internet kesilirse en iyi hazırlık hangisidir?",
+      "options": [
+        "Sunumu yapmaktan vazgeçmek",
+        "Önceden alınmış ekran görüntüleri",
+        "İzleyicilerden internet istemek",
+        "Aynı düğmeye tekrar tekrar basmak"
+      ],
+      "answer": 1,
+      "why": "Yedek plan, ürünün çalıştığını bağlantı olmadan da göstermeyi sağlar."
+    },
+    {
+      "question": "Canlı denemede ürünün tanımadığı bir kart da göstermek ne işe yarar?",
+      "options": [
+        "Ürünün sınırını ve verdiği tepkiyi gösterir.",
+        "Sunumun daha kısa sürede bitmesini sağlar.",
+        "Modelin o kartı hemen öğrenmesini sağlar.",
+        "Doğruluk oranını kendiliğinden artırır."
+      ],
+      "answer": 0,
+      "why": "İyi bir ürün bilmediği durumda uydurmaz. Bunu görmek izleyenin güvenini doğru yere oturtur."
+    },
+    {
+      "question": "Kuralları elle yazılmış, kullanıcıya soru soran bir ürünü sunuyorsun. Hangi cümle doğrudur?",
+      "options": [
+        "Yapay zekâ modeli kendi kendine öğreniyor.",
+        "Kamera işareti bizim yerimize tanıyor.",
+        "Kararları bizim yazdığımız koşullar veriyor.",
+        "Program örneklerden kural çıkarıyor."
+      ],
+      "answer": 2,
+      "why": "Bu üründe model ve eğitim yoktur, bu yüzden yapay zekâ kullanıldığını söylemek yanıltıcı olur."
+    },
+    {
+      "question": "Bir arkadaşının sunumunda yazılar küçük kalmış. Hangi geri bildirim en yararlıdır?",
+      "options": [
+        "Sunumun hiç hoşuma gitmedi, yeniden yap.",
+        "Bence sen sunum yapmasan daha iyi olur.",
+        "Çok güzeldi, söyleyecek başka bir şeyim yok.",
+        "Arka sıradan okunmadı, yazıları büyütebilirsin."
+      ],
+      "answer": 3,
+      "why": "Yararlı geri bildirim gözlemi açıkça söyler ve uygulanabilir bir öneri verir."
+    },
+    {
+      "question": "Tanınan işarete göre robotik karttaki ışığın yanması ürünün hangi bölümünü değiştirir?",
+      "options": ["Problem", "Çıktı", "Eğitim verisi", "Kullanıcı"],
+      "answer": 1,
+      "why": "Karar aynı kalır, sonucun kullanıcıya bildirilme biçimi değişir. Bu da ürünün çıktısıdır."
+    }
+  ]
+}

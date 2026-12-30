@@ -1,0 +1,125 @@
+{
+  "summary": "Bilgisayar bilgiyi nereden alır, nereye verir, nerede saklar? Giriş, çıkış ve depolama birimlerini tanıyor, dosya büyüklüklerini ölçüyoruz.",
+  "goals": [
+    "Bir donanımın giriş, çıkış ya da her iki görevi yaptığını ayırırsın.",
+    "Depolama birimlerini hız, taşınabilirlik ve kullanım amacına göre karşılaştırırsın.",
+    "Bayt, kilobayt, megabayt ve gigabaytı küçükten büyüğe sıralarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Bilgi hangi yöne gidiyor?",
+      "body": [
+        "Bir donanımın görevini bulmak için bilginin yönüne bak. Bilgi senden bilgisayara gidiyorsa **giriş birimi**, bilgisayardan sana geliyorsa **çıkış birimi** çalışıyordur.",
+        {
+          "table": {
+            "head": ["Görev", "Birimler", "Ne yapar?"],
+            "rows": [
+              ["Giriş", "Klavye, fare, mikrofon, kamera, tarayıcı", "Yazı, hareket, ses ve görüntüyü bilgisayara verir."],
+              ["Çıkış", "Ekran, hoparlör, yazıcı, projeksiyon", "Bilgisayardaki sonucu görmeni ya da duymanı sağlar."],
+              ["Giriş ve çıkış", "Dokunmatik ekran, etkileşimli tahta, mikrofonlu kulaklık", "İki yönde de bilgi taşır."]
+            ]
+          }
+        },
+        "Bankamatik iyi bir örnektir. Tuşlarıyla şifre girilir, ekranında bakiye görünür, yazıcısı fiş verir. Tek bir makinede giriş ve çıkış birimleri bir aradadır.",
+        "Bu parçaların çoğu kasanın dışındadır, onlara **dış donanım** denir. İşlemci, RAM ve anakart gibi kasanın içindekiler ise **iç donanımdır**."
+      ]
+    },
+    {
+      "heading": "Klavye ve farede işe yarayan tuşlar",
+      "body": [
+        "En çok kullandığın iki giriş birimi klavye ile faredir. Klavyedeki bazı tuşlar harf yazmaz, özel görev yapar.",
+        {
+          "table": {
+            "head": ["Tuş", "Görevi"],
+            "rows": [
+              ["`Shift`", "Basılı tutulurken harfi büyük yazar, tuşun üstteki işaretini çıkarır."],
+              ["`Caps Lock`", "Açıkken bütün harfler büyük yazılır."],
+              ["`Enter`", "Yeni satıra geçer ya da seçimi onaylar."],
+              ["`Backspace`", "İmlecin solundaki karakteri siler."],
+              ["`Delete`", "İmlecin sağındaki karakteri siler."],
+              ["`Esc`", "Açık menüyü ya da tam ekran görünümünü kapatır."],
+              ["`Ctrl`", "Başka tuşlarla birlikte kısayol oluşturur. `Ctrl` + `Z` son işlemi geri alır."],
+              ["`AltGr`", "Tuşların üçüncü işaretini yazar. Türkçe Q klavyede `AltGr` + `Q` ile @ çıkar."]
+            ]
+          }
+        },
+        "Farede sol tuş seçer, çift tıklama açar, sağ tuş o nesneyle ilgili menüyü gösterir. Ortadaki tekerlek sayfayı kaydırır."
+      ]
+    },
+    {
+      "heading": "Depolama birimleri",
+      "body": [
+        "**Depolama birimi**, dosyaları bilgisayar kapandıktan sonra da saklar. Her birinin güçlü olduğu yer farklıdır.",
+        {
+          "table": {
+            "head": ["Birim", "Nasıl çalışır?", "Nerede uygundur?"],
+            "rows": [
+              ["Sabit disk (HDD)", "İçinde dönen manyetik diskler vardır.", "Çok sayıda dosyayı uygun fiyata saklamak"],
+              ["SSD", "Hareketli parçası yoktur, HDD'den hızlıdır.", "İşletim sistemi ve programlar"],
+              ["USB bellek", "Küçüktür, takıp çıkarılır.", "Ödevi evden okula taşımak"],
+              ["Hafıza kartı", "Çok küçüktür, cihazın içine takılır.", "Fotoğraf makinesi ve bazı telefonlar"],
+              ["Bulut depolama", "Dosya internetteki bilgisayarlarda durur.", "Aynı dosyaya farklı cihazlardan ulaşmak"]
+            ]
+          }
+        },
+        "USB bellek kolay kaybolur, sabit disk düşerse bozulabilir, buluta internetsiz ulaşamazsın. Bu yüzden önemli bir dosyanın **iki ayrı yerde** kopyası bulunmalıdır. Buna **yedekleme** denir.",
+        { "note": "USB belleği çekip çıkarmadan önce ekrandan “çıkar” seçeneğini kullan. Yazma işi bitmeden çekersen dosyan bozulabilir." }
+      ]
+    },
+    {
+      "heading": "Dosyanın büyüklüğünü ölçmek",
+      "body": [
+        "Uzunluğu metreyle, ağırlığı kilogramla ölçeriz. Dijital verinin ölçüsü ise bit ve bayttır. **Bit** en küçük birimdir, yalnızca 0 ya da 1 olabilir. Sekiz bit bir araya gelince bir **bayt** (byte) oluşur. Bir bayt, kabaca bir harf kadar yer tutar.",
+        {
+          "table": {
+            "head": ["Birim", "Yaklaşık değeri", "Bu kadar yer tutabilen bir şey"],
+            "rows": [
+              ["Kilobayt (KB)", "1000 bayt", "Kısa bir düz metin"],
+              ["Megabayt (MB)", "1000 kilobayt", "Bir telefon fotoğrafı (birkaç MB)"],
+              ["Gigabayt (GB)", "1000 megabayt", "Uzun bir film (birkaç GB)"],
+              ["Terabayt (TB)", "1000 gigabayt", "Büyük bir sabit disk"]
+            ]
+          }
+        },
+        "Bilgisayarlar ikilik sayılarla çalıştığı için bu basamaklar bazı yerlerde 1000 yerine 1024 alınır. İki sayı yakındır, sıralama değişmez.",
+        "Küçük bir hesap yapalım: 8 GB'lık boş bir USB belleğe, her biri 4 MB olan kaç fotoğraf sığar? 8 GB yaklaşık 8000 MB eder. 8000 ÷ 4 = 2000, yani yaklaşık **2000 fotoğraf**."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Giriş birimi", "meaning": "Bilgisayara bilgi veren donanım." },
+    { "term": "Çıkış birimi", "meaning": "Bilgisayardaki sonucu kullanıcıya ulaştıran donanım." },
+    { "term": "Depolama birimi", "meaning": "Dosyaları bilgisayar kapalıyken de saklayan donanım." },
+    { "term": "Bit", "meaning": "0 ya da 1 değerini alan en küçük veri birimi." },
+    { "term": "Bayt (byte)", "meaning": "Sekiz bitten oluşan veri birimi." },
+    { "term": "Yedekleme", "meaning": "Bir dosyanın kopyasını başka bir yerde de saklamak." }
+  ],
+  "activity": {
+    "title": "Girişte deve, çıkışta cüce",
+    "duration": "25 dakika",
+    "materials": ["20 küçük kâğıt", "kalem", "kronometre"],
+    "steps": [
+      "Her kâğıda bir donanım adı yazın. Giriş, çıkış ve ikisini birden yapan birimlerden örnekler bulunsun.",
+      "Herkes ayağa kalksın. Bir öğrenci kâğıtları sırayla okusun.",
+      "Giriş birimi duyunca dik durun, çıkış birimi duyunca çömelin. İkisini de yapıyorsa kollarınızı iki yana açın.",
+      "Yanlış yapan oyundan çıkmasın, birimin görevini bir cümleyle söyleyip devam etsin.",
+      "On beş dakika sonra yerinize geçin. İkişerli olarak kâğıtlardan üçünü seçip bilginin yönünü okla çizin: sen, birim, bilgisayar.",
+      "Son olarak birlikte hesaplayın: 16 GB'lık bir belleğe her biri 8 MB olan kaç şarkı sığar?"
+    ]
+  },
+  "worksheet": [
+    "Klavye, yazıcı, dokunmatik ekran, mikrofon, hoparlör ve kamerayı giriş, çıkış, giriş ve çıkış diye grupla.",
+    "Bir marketteki kasada gördüğün bir giriş ve bir çıkış birimini yaz.",
+    "Sunumunu evden okula götüreceksin. Hangi depolama birimini seçersin, yedeğini nerede tutarsın?",
+    "KB, TB, bayt, GB ve MB'yi küçükten büyüğe sırala.",
+    "4 GB boş yerin var. Her biri 10 MB olan kaç video klip sığar? İşlemini göster."
+  ],
+  "quiz": [
+    { "question": "Aşağıdakilerden hangisi yalnızca giriş birimidir?", "options": ["Yazıcı", "Hoparlör", "Mikrofon", "Projeksiyon"], "answer": 2, "why": "Mikrofon sesi bilgisayara verir. Ötekiler bilgisayardaki sonucu dışarıya aktarır." },
+    { "question": "Etkileşimli tahta neden hem giriş hem çıkış birimidir?", "options": ["Görüntü gösterir ve dokunmayı algılar.", "Hem duvara asılır hem elektrikle çalışır.", "Hem büyük hem de ağır bir cihazdır.", "Hem okulda hem evde bulunabilir."], "answer": 0, "why": "Görüntü göstermesi çıkış, parmağının dokunuşunu bilgisayara iletmesi giriş görevidir." },
+    { "question": "Hangisi küçükten büyüğe doğru sıralanmıştır?", "options": ["GB, MB, KB, bayt", "KB, bayt, MB, GB", "MB, KB, GB, bayt", "Bayt, KB, MB, GB"], "answer": 3, "why": "Her birim bir öncekinin yaklaşık bin katıdır: bayt, kilobayt, megabayt, gigabayt." },
+    { "question": "SSD'nin sabit diske (HDD) göre üstün yanı hangisidir?", "options": ["İçinde dönen diskler olması", "Dosyaları daha hızlı okuyup yazması", "Yalnızca internetle çalışması", "Elektrik kesilince içinin boşalması"], "answer": 1, "why": "SSD'de hareketli parça yoktur, bu yüzden veriye HDD'den daha çabuk ulaşır." },
+    { "question": "2 GB boş yeri olan bir belleğe her biri 5 MB olan yaklaşık kaç fotoğraf sığar?", "options": ["40", "10", "400", "4000"], "answer": 2, "why": "2 GB yaklaşık 2000 MB eder. 2000 ÷ 5 = 400 bulunur." },
+    { "question": "Mert proje dosyasını yalnızca USB bellekte tuttu ve belleği kaybetti. Bu kaybı ne önlerdi?", "options": ["Dosyanın bir kopyasını başka yerde tutmak", "Belleğin adını her gün değiştirmek", "Dosyayı hep aynı bellekten açmak", "Dosyayı aynı belleğe iki kez kaydetmek"], "answer": 0, "why": "İkinci bir kopya, yani yedek olsaydı bellek kaybolsa da dosya elde kalırdı." }
+  ]
+}

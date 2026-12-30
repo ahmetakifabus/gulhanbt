@@ -1,0 +1,115 @@
+{
+  "summary": "Videonun art arda gelen karelerden oluştuğunu görüyor, OpenShot'ı tanıyoruz. Sonra çekeceğimiz video için sahne planı hazırlıyoruz.",
+  "goals": [
+    "Kare, kare hızı ve çözünürlük kavramlarını açıklarsın.",
+    "OpenShot'ta dosya içe aktarır, klipleri zaman çizelgesine yerleştirir ve kesersin.",
+    "Bir mesajı anlatan kısa video için sahne planı çizersin."
+  ],
+  "sections": [
+    {
+      "heading": "Video aslında art arda fotoğraftır",
+      "body": [
+        "Bir defterin köşesine her sayfada biraz farklı bir top çiz ve sayfaları hızlıca çevir. Top hareket ediyor gibi görünür. Video da böyle çalışır.",
+        {
+          "list": [
+            "**Kare:** Videoyu oluşturan her bir resim.",
+            "**Kare hızı (FPS):** Bir saniyede gösterilen kare sayısı. 25 kare hızındaki 10 saniyelik videoda 250 kare bulunur.",
+            "**Çözünürlük:** Bir karedeki piksel sayısı. 1920 x 1080 yazımı, karenin eninde 1920, boyunda 1080 piksel olduğunu anlatır."
+          ]
+        },
+        "Kare sayısı ve çözünürlük arttıkça görüntü akıcı ve ayrıntılı olur, ama dosya da büyür. Eski bir bilgisayarda çok büyük videoları düzenlemek yavaşlar."
+      ]
+    },
+    {
+      "heading": "OpenShot ekranı",
+      "body": [
+        "**OpenShot**, Pardus'ta da kullanılabilen ücretsiz bir video düzenleme programıdır. Adlar sürüme göre biraz değişebilir.",
+        {
+          "table": {
+            "head": ["Bölüm", "Görevi"],
+            "rows": [
+              ["Proje dosyaları", "İçe aktarılan video, resim ve sesleri listeler"],
+              ["Video ön izlemesi", "O anda bulunduğun kareyi gösterir"],
+              ["Zaman çizelgesi", "Kliplerin soldan sağa, oynama sırasıyla dizildiği alandır"],
+              ["İz", "Zaman çizelgesindeki katmandır, üstteki iz alttakini kapatır"],
+              ["Geçişler", "Bir sahneden ötekine yumuşak geçiş sağlar"],
+              ["Efektler", "Renk ve parlaklık gibi görüntü ayarlarını değiştirir"]
+            ]
+          }
+        },
+        "Üstteki iz alttakini kapattığı için başlık yazısı üst ize, görüntü alt ize konur. Müzik ayrı bir izde durur."
+      ]
+    },
+    {
+      "heading": "İlk denemeler",
+      "body": [
+        {
+          "steps": [
+            "`Dosya` menüsünden `Dosyaları içe aktar` komutunu seç, resim ya da video ekle.",
+            "Dosyayı proje dosyalarından tutup zaman çizelgesindeki bir ize sürükle.",
+            "Klibi kısaltmak için kenarından tutup içeri doğru sürükle.",
+            "Ortadan bölmek için oynatma çizgisini istediğin yere getir, klibe sağ tıkla ve `Dilimle` seçeneğini kullan. Jilet aracı da aynı işi yapar.",
+            "Aynı izde iki klibi biraz üst üste getir. OpenShot araya bir geçiş ekler.",
+            "`Başlık` menüsünden bir başlık oluştur ve üstteki ize yerleştir."
+          ]
+        },
+        "Resim eklediğinde ekranda birkaç saniye kalır. Süresini kenarından sürükleyerek uzatabilirsin. Bu yüzden kamera olmadan, yalnız resimlerle de video hazırlanır.",
+        "Yapay zekâ destekli bazı video araçları altyazıyı ya da geçişleri kendisi ekler. Bu zaman kazandırır, fakat yanlış yazılmış bir altyazıyı bulup düzeltmek yine sana kalır."
+      ]
+    },
+    {
+      "heading": "Sahne planı çizmek",
+      "body": [
+        "Videoya başlamadan önce **ne söyleyeceğini tek cümleyle** yaz. Örnek mesaj: “Musluğu kapatırsan bir kova su kurtulur.” Bu cümleyi söyleyemiyorsan izleyici de anlamaz.",
+        "Sonra sahneleri kutulara çiz. Buna **sahne planı** (storyboard) denir. Çizimin güzel olması gerekmez.",
+        {
+          "table": {
+            "head": ["Sahne", "Görüntü", "Ses ya da yazı", "Süre"],
+            "rows": [
+              ["1", "Açık kalmış musluk çizimi", "Su sesi", "4 sn"],
+              ["2", "Hızla dolan kova", "“Dişini fırçalarken su akıyor.”", "6 sn"],
+              ["3", "Kapanan musluk", "Su sesi kesilir", "4 sn"],
+              ["4", "Yarısı boş kova ve bir çiçek", "“Musluğu kapat, suyu koru.”", "6 sn"]
+            ]
+          }
+        },
+        "Planı şu sorularla denetle: Mesaj tek mi? Sahneler birbirini izliyor mu? Ses ile görüntü aynı şeyi mi anlatıyor? Çıkarsam eksikliği hissedilmeyecek bir sahne var mı?"
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Kare", "meaning": "Videoyu oluşturan tek bir durağan resim." },
+    { "term": "Kare hızı (FPS)", "meaning": "Bir saniyede gösterilen kare sayısı." },
+    { "term": "Çözünürlük", "meaning": "Görüntünün enindeki ve boyundaki piksel sayısı." },
+    { "term": "Zaman çizelgesi", "meaning": "Kliplerin, yazıların ve seslerin sırayla yerleştirildiği düzenleme alanı." },
+    { "term": "Sahne planı", "meaning": "Her sahnenin görüntüsünü, sesini ve süresini gösteren çizimli plan." }
+  ],
+  "activity": {
+    "title": "20 saniyelik sahne planı",
+    "duration": "45 dakika",
+    "materials": ["A4 kâğıt", "kalem", "bilgisayar", "OpenShot", "öğretmenin hazırladığı üç resim"],
+    "steps": [
+      "Öğretmenin verdiği üç resmi OpenShot'a aktar ve her birini zaman çizelgesinde üç saniye göster.",
+      "İki resmin arasına geçiş ekle, üst ize bir başlık yerleştir ve ön izle. Denemeni kaydetmen gerekmez.",
+      "Üç ya da dört kişilik gruplar kurun. Bir konu seçin: gıda israfı, enerji tasarrufu, şifre güvenliği, sokak hayvanlarına su, kültürel mirasımız.",
+      "Mesajınızı tek cümleyle kâğıdın üstüne yazın. Yanına videoyu kimin izleyeceğini ekleyin.",
+      "Kâğıdı altı kutuya bölün. Her kutuya görüntüyü çizin, altına ses ya da yazıyı ve süreyi yazın. Toplam 20 ile 40 saniye arasında olsun.",
+      "Görüntüler için çizim, eşya, oyuncak ya da manzara kullanmayı planlayın. İnsan yüzü gerekmesin.",
+      "Planı başka bir gruba yalnız resimleri göstererek anlattırın. Mesajı bulamazlarsa bir sahneyi değiştirin. Planı gelecek haftaya saklayın."
+    ]
+  },
+  "worksheet": [
+    "Kare hızı 30 olan 5 saniyelik bir videoda kaç kare vardır? İşlemi göster.",
+    "Başlık yazısı görüntünün arkasında kalmış. Neyi değiştirmelisin?",
+    "Video çözünürlüğünü artırmanın bir iyi, bir kötü yanını yaz.",
+    "“Çantanı akşamdan hazırla” mesajı için üç sahnelik bir plan çiz. Süreleri belirt."
+  ],
+  "quiz": [
+    { "question": "Kare hızı 25 olan 4 saniyelik bir videoda kaç kare bulunur?", "options": ["29", "50", "100", "254"], "answer": 2, "why": "Saniyede 25 kare gösterilir, 25 ile 4 çarpılınca 100 kare eder." },
+    { "question": "OpenShot'ta yazının görüntünün üstünde görünmesi için ne yapılmalıdır?", "options": ["Yazı görüntüden daha üstteki ize konmalı", "Yazı müzik dosyasının içine eklenmeli", "Görüntü zaman çizelgesinden silinmeli", "Videonun kare hızı düşürülmeli"], "answer": 0, "why": "Üstteki iz alttakini kapatır, bu yüzden başlıklar üst izde durur." },
+    { "question": "Aynı videonun çözünürlüğü yükseltilirse genellikle ne olur?", "options": ["Dosya küçülür, görüntü bozulur", "Video sessizleşir", "Videonun süresi kısalır", "Görüntü ayrıntılanır, dosya büyür"], "answer": 3, "why": "Daha çok piksel daha çok ayrıntı demektir, saklanacak veri de artar." },
+    { "question": "Kamerası olmayan bir öğrenci su tasarrufunu anlatan bir video hazırlamak istiyor. Ne yapabilir?", "options": ["Kamera bulana kadar hiçbir şey yapamaz", "Kendi çizimlerini sırayla dizip yazı ekleyebilir", "Beğendiği bir filmi kendi adıyla kaydedebilir", "Yalnızca proje dosyasının adını değiştirebilir"], "answer": 1, "why": "Video karelerden oluşur, resimler de sırayla gösterilerek anlatım yapılabilir." },
+    { "question": "Video çekmeden önce sahne planı hazırlamanın en önemli yararı nedir?", "options": ["Bilgisayarın hafızasını artırması", "Videoyu kendiliğinden internete yüklemesi", "Çekilecek sahneleri önceden belirlemesi", "Müziğin telif iznini sağlaması"], "answer": 2, "why": "Plan eksik ya da gereksiz sahneleri çekimden önce gösterir, zaman kazandırır." },
+    { "question": "Zaman çizelgesinde klipler soldan sağa neye göre dizilir?", "options": ["Oynama sırasına göre", "Dosya boyutuna göre", "Alfabetik sıraya göre", "Renk tonuna göre"], "answer": 0, "why": "Soldaki klip önce, sağdaki klip sonra oynar." }
+  ]
+}

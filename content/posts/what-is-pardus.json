@@ -1,0 +1,29 @@
+{
+  "title": "Okuldaki bilgisayar neden farklı görünüyor? Pardus'u tanıyalım",
+  "date": "2026-12-30",
+  "summary": "Pardus, TÜBİTAK ULAKBİM'in geliştirdiği Linux tabanlı bir işletim sistemi. Evdeki Windows'tan farkı ne, aradığın programın karşılığı hangisi?",
+  "sections": [
+    { "body": [
+      "Bilgisayarı açtığında karşına çıkan masaüstü, menü ve pencereler **işletim sisteminin** işidir. Evdeki bilgisayarında çoğunlukla Windows vardır. Okulda ise Pardus görebilirsin.",
+      "Pardus, Debian adlı Linux dağıtımını temel alır ve TÜBİTAK ULAKBİM tarafından geliştirilir. **Özgür yazılımdır**: herkes indirebilir, kullanabilir, kaynak kodunu inceleyebilir."
+    ] },
+    { "heading": "Evdeki program burada nerede?", "body": [
+      { "table": { "head": ["Ne yapacaksın?", "Pardus'ta kullanabileceğin program"], "rows": [
+        ["Yazı yazmak", "LibreOffice Writer"],
+        ["Tablo ve hesap yapmak", "LibreOffice Calc"],
+        ["Sunum hazırlamak", "LibreOffice Impress"],
+        ["Fotoğraf düzenlemek", "GIMP"],
+        ["Ses kaydetmek", "Audacity"],
+        ["İnternete girmek", "Firefox"]
+      ] } },
+      "Programların hepsi bilgisayarında kurulu gelmeyebilir. Pardus'ta yeni program, **Pardus Yazılım Merkezi**'nden kurulur. Okul bilgisayarında bunu öğretmenin yapar."
+    ] },
+    { "heading": "Dosyam öbür bilgisayarda açılır mı?", "body": [
+      "Çoğunlukla açılır. LibreOffice, Word ve PowerPoint dosyalarını okuyup kaydedebilir. Yalnız yazı tipi ya da yerleşim biraz kayabilir.",
+      { "list": [
+        "Dosya üzerinde çalışmaya devam edeceksen `.odt` ya da `.docx` olarak kaydet.",
+        "İşin bittiyse ve kimse değiştirmeyecekse PDF olarak dışa aktar. PDF her bilgisayarda aynı görünür."
+      ] }
+    ] }
+  ]
+}

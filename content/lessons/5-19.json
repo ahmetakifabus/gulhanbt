@@ -1,0 +1,120 @@
+{
+  "summary": "Yapay zekâ hangi alanlarda, ne işe yarıyor? Uygulamaları buluyor, yapay zekâ kullanmayanlardan ayırıyor ve alt dallarına göre grupluyoruz.",
+  "goals": [
+    "Sağlık, ulaşım, eğitim gibi alanlardan yapay zekâ uygulamalarına örnek verirsin.",
+    "Yapay zekâ kullanan bir uygulamayı, yalnızca hazır kuralları izleyen bir programdan ayırırsın.",
+    "Uygulamaları görüntü, dil, ses ve hareket gibi alt dallara göre gruplarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Alan alan yapay zekâ",
+      "body": [
+        "Yapay zekâ tek bir program değildir. Farklı işler için farklı uygulamalar geliştirilir. Aşağıdaki örneklerin hepsinde bilgisayar çok sayıda örnekten yararlanarak bir **tahmin** ya da **öneri** üretir.",
+        {
+          "table": {
+            "head": ["Alan", "Örnek uygulama", "Ne yapar?"],
+            "rows": [
+              ["Sağlık", "Görüntü inceleme yazılımı", "Röntgende şüpheli bir bölge görürse doktora gösterir"],
+              ["Ulaşım", "Sürücü destek sistemi", "Kameradan şeritleri ve yayaları tanır, sürücüyü uyarır"],
+              ["Eğitim", "Alıştırma uygulaması", "Yaptığın hatalara göre sana uygun soru seçer"],
+              ["Eğlence", "Film ve müzik önerisi", "Daha önce seçtiklerine benzeyenleri önerir"],
+              ["Tarım", "Bitki izleme sistemi", "Yaprak fotoğrafından hastalık belirtisi arar"],
+              ["İletişim", "Çeviri uygulaması", "Bir dilde yazılanı başka bir dile çevirir"]
+            ]
+          }
+        },
+        "Bu uygulamalar insanın yerine son sözü söylemez. Röntgendeki işarete bakıp hastalığa karar veren kişi yine doktordur.",
+        { "note": "Bir uygulamayı tanımak için iki şey sor: Ona ne veriliyor? O ne üretiyor? Yaprak uygulamasına fotoğraf verilir, o da olası hastalığın adını üretir." }
+      ]
+    },
+    {
+      "heading": "Her akıllı görünen şey yapay zekâ değildir",
+      "body": [
+        "Alarm saati her sabah 07.00'de çalar. Bunun için bir şey öğrenmesi gerekmez, çünkü kuralı insan yazmıştır: saat 07.00 olunca çal. Hesap makinesi de böyle çalışır.",
+        "Yapay zekâ ise kuralı tek tek yazmanın çok zor olduğu işlerde kullanılır. Bir kediyi tarif eden kuralı yazmayı dene. Kulağı sivri desen tilkiye de uyar, tüylü desen tavşana da. Bu yüzden bilgisayara çok sayıda kedi fotoğrafı gösterilir.",
+        {
+          "table": {
+            "head": ["Uygulama", "Yapay zekâ var mı?", "Neden?"],
+            "rows": [
+              ["Hesap makinesi", "Yok", "Her işlemin kuralı baştan bellidir"],
+              ["Yaklaşınca açılan market kapısı", "Yok", "Algılayıcı hareket görünce kapı açılır, öğrenme yoktur"],
+              ["Fotoğrafları içindeki nesneye göre bulan galeri", "Var", "Nesneleri örneklerden öğrendiği bilgiyle tanır"],
+              ["Sesini yazıya çeviren klavye", "Var", "Sesleri kelimelerle eşleştirmeyi örneklerden öğrenmiştir"]
+            ]
+          }
+        },
+        "Bir ürünün adında “akıllı” yazması yeterli kanıt değildir. Akıllı denilen bir priz, yalnızca telefondan açılıp kapanıyor olabilir."
+      ]
+    },
+    {
+      "heading": "Yapay zekânın alt dalları",
+      "body": [
+        "Uygulamaları alanına göre gruplayabildiğimiz gibi, kullandıkları yönteme göre de gruplayabiliriz. Bu gruplara yapay zekânın **alt dalları** denir.",
+        {
+          "table": {
+            "head": ["Alt dal", "Uğraştığı iş", "Örnek"],
+            "rows": [
+              ["Makine öğrenmesi", "Verilerdeki örneklerden öğrenip tahmin yapmak", "Film önerisi, istenmeyen e-postayı ayırma"],
+              ["Bilgisayarlı görü", "Fotoğraf ve videodakileri tanımak", "Yaprak hastalığını bulma, plaka okuma"],
+              ["Doğal dil işleme", "İnsanların yazdığı ve konuştuğu dille çalışmak", "Çeviri, sohbet robotu"],
+              ["Konuşma tanıma", "Sesi yazıya çevirmek", "Sesle mesaj yazma"],
+              ["Robotik", "Çevresini algılayıp hareket eden makineler yapmak", "Depoda paket taşıyan robot"]
+            ]
+          }
+        },
+        "Makine öğrenmesi diğer dalların da içinde kullanılır. Örneğin bilgisayarlı görü uygulamaları nesneleri çoğunlukla makine öğrenmesiyle tanır. **Derin öğrenme** ise makine öğrenmesinin bir türüdür ve çok büyük miktarda veriyle çalışır.",
+        "Robotikteki her makine yapay zekâ kullanmaz. Hep aynı hareketi tekrarlayan bir fabrika kolu, kendisine yazılan komutları izliyor olabilir."
+      ]
+    },
+    {
+      "heading": "Bir uygulama, birkaç dal",
+      "body": [
+        "Gerçek uygulamalar çoğu zaman birden fazla dalı birlikte kullanır. Sesli asistana “Yarın hava nasıl olacak?” dediğini düşün:",
+        {
+          "steps": [
+            "Konuşma tanıma, sesini yazıya çevirir.",
+            "Doğal dil işleme, yazıdan ne istediğini çıkarır: yarının hava durumu.",
+            "Program hava durumu bilgisini bir kaynaktan alır.",
+            "Cevap cümlesi sese dönüştürülür ve sana okunur."
+          ]
+        },
+        "Üçüncü adım, sıradan bir bilgi alma işidir. Yani yapay zekâ kullanan bir uygulamanın her parçası yapay zekâ olmak zorunda değildir."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Alt dal", "meaning": "Yapay zekânın belli bir iş türüyle uğraşan bölümü. Bilgisayarlı görü bunlardan biridir." },
+    { "term": "Makine öğrenmesi", "meaning": "Bilgisayarın örnek verilerden öğrenip yeni durumlar için tahmin yapması." },
+    { "term": "Bilgisayarlı görü", "meaning": "Bilgisayarın fotoğraf ve videodaki nesneleri tanıması." },
+    { "term": "Doğal dil işleme", "meaning": "Bilgisayarın insanların kullandığı dildeki yazı ve sözlerle çalışması." },
+    { "term": "Konuşma tanıma", "meaning": "Söylenen sözlerin yazıya çevrilmesi." }
+  ],
+  "activity": {
+    "title": "Uygulama kartlarını grupla",
+    "duration": "30 dakika",
+    "materials": ["küçük kâğıtlar", "kalem", "büyük boy kâğıt"],
+    "steps": [
+      "Beş kişilik gruplar kurun. Her grup bir alan seçsin: sağlık, ulaşım, eğitim, ev, eğlence ya da tarım.",
+      "Alanınızla ilgili sekiz uygulama düşünün ve her birini ayrı bir kâğıda yazın. En az ikisi yapay zekâ kullanmayan bir araç olsun, örneğin alarm ya da tartı.",
+      "Her kartın arkasına uygulamaya ne verildiğini ve uygulamanın ne ürettiğini yazın.",
+      "Kartlarınızı başka bir grupla değiştirin. Gelen kartları önce “yapay zekâ var” ve “yok” diye ikiye ayırın.",
+      "“Var” dediklerinizi büyük kâğıtta alt dallara yerleştirin. İki dala birden uyan kartı iki başlığın arasına koyun.",
+      "Kartların sahibi olan grupla karşılaştırın. Ayrı düştüğünüz bir kartı sınıfa anlatın ve nedenlerinizi söyleyin."
+    ]
+  },
+  "worksheet": [
+    "Evinde ya da okulunda gördüğün iki yapay zekâ uygulamasını yaz. Her birine ne verildiğini ve ne ürettiğini belirt.",
+    "Çamaşır makinesi 40 dakika sonra kendiliğinden duruyor. Bu tek başına yapay zekâ sayılır mı? Nedenini açıkla.",
+    "Bir uygulama, kuş sesini dinleyip kuşun türünü tahmin ediyor. Bu uygulamayı neden yapay zekâ örneği sayarsın?",
+    "Yabancı dildeki bir tabelanın fotoğrafını çekip Türkçesini gösteren uygulama hangi iki alt dalı kullanır? Her birinin görevini yaz.",
+    "Tarımda kullanılabilecek yeni bir yapay zekâ uygulaması düşün. Adını, işini ve alt dalını yaz."
+  ],
+  "quiz": [
+    { "question": "Aşağıdakilerden hangisi yapay zekâ kullanan bir uygulamaya örnektir?", "options": ["Saat 07.00'de çalan alarm", "Dört işlem yapan hesap makinesi", "Yaprak fotoğrafından hastalık tahmini", "Düğmesine basınca yanan masa lambası"], "answer": 2, "why": "Bu program hastalığı örnek fotoğraflardan öğrendiği bilgiyle tahmin eder, diğerleri hazır bir kuralı izler." },
+    { "question": "Fotoğraftaki nesneleri tanıma işi yapay zekânın hangi alt dalına girer?", "options": ["Bilgisayarlı görü", "Konuşma tanıma", "Doğal dil işleme", "Kelime işlemci"], "answer": 0, "why": "Bilgisayarlı görü, fotoğraf ve videoların içindekileri tanımayla uğraşır." },
+    { "question": "Bir çeviri uygulaması Türkçe yazılan cümleyi İngilizceye çeviriyor. En çok hangi alt daldan yararlanır?", "options": ["Robotik", "Bilgisayarlı görü", "Konuşma tanıma", "Doğal dil işleme"], "answer": 3, "why": "Yazılı dille çalışmak doğal dil işlemenin konusudur. Ses ya da görüntü kullanılmadığı için diğer dallar öne çıkmaz." },
+    { "question": "Market kapısı, önünde hareket algılayınca açılıyor. Bu kapı için hangisi söylenebilir?", "options": ["Müşterileri yüzünden tanır.", "Yazılmış basit bir kuralı izler.", "Örneklerden öğrenerek karar verir.", "İnsanların dilini anlamaya çalışır."], "answer": 1, "why": "“Hareket varsa aç” kuralı baştan bellidir, kapının bir şey öğrenmesi gerekmez." },
+    { "question": "Kediyi fotoğraftan tanımak için neden kural yazmak yerine çok sayıda örnek kullanılır?", "options": ["Bilgisayarlar yazılı kuralları izleyemediği için", "Yazılan her kural fotoğrafların silinmesine yol açtığı için", "Örnek fotoğraflar bilgisayarda hiç yer kaplamadığı için", "Her kediye uyan kesin bir kural yazmak çok zor olduğu için"], "answer": 3, "why": "Kediler birbirinden farklı görünür ve tarifleri başka hayvanlara da uyabilir, bu yüzden bilgisayar örneklerden öğrenir." },
+    { "question": "Sesle mesaj yazarken söylediklerin ekranda yazıya dönüşüyor. Bu işi yapan alt dal hangisidir?", "options": ["Bilgisayarlı görü", "Konuşma tanıma", "Robotik", "Görsel düzenleme"], "answer": 1, "why": "Konuşma tanıma, söylenen sözleri yazıya çevirir." }
+  ]
+}

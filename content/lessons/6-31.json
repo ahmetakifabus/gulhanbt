@@ -1,0 +1,203 @@
+{
+  "summary": "Fidan Nöbeti baştan sona oynanıyor. Şimdi onu test ediyor, bulduğumuz sorunu düzeltiyor ve ölçütlere göre değerlendiriyoruz.",
+  "goals": [
+    "Oyunun için deneme listesi hazırlar ve sonuçları yazarsın.",
+    "Test sonucuna göre kodu ya da oyunun zorluğunu düzeltirsin.",
+    "Kendi oyununu ve başka bir grubun oyununu ölçütlerle değerlendirirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Oynamak ile test etmek aynı şey değil",
+      "body": [
+        "Oynarken kazanmaya çalışırsın. Test ederken **bozmaya** çalışırsın. Hiç hareket etmezsen ne olur, iki tuşa birden basarsan ne olur, oyun bitince yeniden başlatırsan ne olur?",
+        "Test, önceden yazılmış bir listeyle yapılır. Her satırda ne yapılacağı ve ne beklendiği bellidir. Fidan Nöbeti'nin listesinden beş satır:",
+        {
+          "table": {
+            "head": ["Yapılan", "Beklenen", "Sonuç"],
+            "rows": [
+              ["Bayrağa basmak", "Giriş ekranı ve düğme görünür", "Doğru"],
+              ["Bir damla yakalamak", "Su tam 1 artar", "Doğru"],
+              ["Üç yaprağa değmek", "Oyun hemen biter, Kaybettin görünür", "Gecikmeli"],
+              ["10 damla toplamak", "Oyun hemen biter, Kazandın görünür", "Gecikmeli"],
+              ["Hiç dokunmadan beklemek", "45 saniye sonra Kaybettin görünür", "Doğru"]
+            ]
+          }
+        },
+        "\"Gecikmeli\" yazan iki satır bize bir ipucu veriyor."
+      ]
+    },
+    {
+      "heading": "Bulunan sorunu düzelt",
+      "body": [
+        "Sahnenin kodunda koşul, `1 saniye bekle` bloğunun da olduğu döngünün başında denetleniyordu. Su, saniyenin ortasında 10 olursa program beklemeyi bitirmeden bunu fark etmez. O sırada bir yaprak daha düşebilir.",
+        "Çözüm, bitişi beklemek ile saniyeleri saymayı iki ayrı diziye bölmektir. Sahnenin `oyun başladı` dizisini sil, yerine şu ikisini koy. Birincisi bitişi gözler:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "[oyun başladı] haberini aldığımda"},
+            {"kind": "looks", "text": "[Bahçe] dekoruna geç"},
+            {"kind": "control", "text": "((su > 9) veya ((can < 1) veya (süre < 1))) olana kadar bekle"},
+            {"kind": "event", "text": "[oyun bitti] haberini sal"}
+          ]
+        },
+        "İkincisi yalnızca süreyi sayar:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "[oyun başladı] haberini aldığımda"},
+            {"kind": "control", "text": "((su > 9) veya ((can < 1) veya (süre < 1))) olana kadar tekrarla"},
+            {"kind": "control", "text": "1 saniye bekle", "depth": 1},
+            {"kind": "data", "text": "[süre] i -1 kadar değiştir", "depth": 1}
+          ]
+        },
+        "İki dizi aynı haberle birlikte başlar. Artık koşul doğru olur olmaz oyun biter. Düzeltmeden sonra listedeki **bütün** satırlar yeniden denenir, çünkü bir düzeltme başka bir şeyi bozabilir.",
+        "Test sırasında bir istek de çıktı: Oyuncular yeniden oynamak için bayrağı arıyor. Başla düğmesine küçük bir dizi eklemek yeter:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "[oyun bitti] haberini aldığımda"},
+            {"kind": "control", "text": "2 saniye bekle"},
+            {"kind": "looks", "text": "göster"}
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Zorluğu ayarla",
+      "body": [
+        "Hatasız bir oyun yine de sıkıcı ya da aşırı zor olabilir. Bunu anlamak için oyunu daha önce görmemiş üç kişi oynasın. Sen karışma, yalnızca izle ve yaz.",
+        {
+          "table": {
+            "head": ["Gözlem", "Değiştirilebilecek sayı"],
+            "rows": [
+              ["Kimse kazanamıyor", "Damlanın hızı -5 yerine -4 ya da süre 45 yerine 60"],
+              ["Herkes ilk denemede kazanıyor", "Yaprağın hızı -4 yerine -6"],
+              ["Kova damlalara yetişemiyor", "Kovanın hızı 8 yerine 10"]
+            ]
+          }
+        },
+        {
+          "note": "Her denemede tek bir sayıyı değiştir ve notunu al. Yoksa oyunu neyin kolaylaştırdığını bilemezsin."
+        }
+      ]
+    },
+    {
+      "heading": "Ölçütlerle değerlendir",
+      "body": [
+        "Değerlendirme, \"güzel olmuş\" demekten fazlasıdır. **Ölçüt**, neye bakacağını önceden söyleyen cümledir.",
+        {
+          "table": {
+            "head": ["Ölçüt", "Kendine sor"],
+            "rows": [
+              ["Doğru çalışma", "Kazanma ve kaybetme yolları sorunsuz mu?"],
+              ["Anlaşılırlık", "Oyuncu yardım almadan başlayabiliyor mu?"],
+              ["Kod düzeni", "Kukla, değişken ve haber adları işini anlatıyor mu?"],
+              ["Uygun bloklar", "Koşul, döngü, değişken ve fonksiyon yerinde kullanılmış mı?"],
+              ["Plana uyum", "Olmazsa olmaz listesindeki her şey var mı?"]
+            ]
+          }
+        },
+        "Başka bir gruba geri bildirim verirken kişiyi değil oyunu konuş. Önce çalışan bir yanı, sonra gördüğün sorunu, en sonda bir öneriyi söyle: \"Kova çok akıcı hareket ediyor. Damla dekorda zor seçiliyor. Kenarını koyulaştırabilirsiniz.\"",
+        "Sonuçları kısa bir **değerlendirme raporuna** yazın: ne yaptık, ne test ettik, neyi düzelttik, bir hafta daha olsa ne eklerdik."
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Test", "meaning": "Programın beklenen sonucu verip vermediğini planlı biçimde deneme."},
+    {"term": "Ölçüt", "meaning": "Değerlendirirken neye bakılacağını önceden belirten ifade."},
+    {"term": "Oyun dengesi", "meaning": "Oyunun ne çok kolay ne çok zor olması."},
+    {
+      "term": "Geri bildirim",
+      "meaning": "Bir çalışmanın iyi yanlarını ve geliştirilecek yerlerini anlatan görüş."
+    },
+    {
+      "term": "Değerlendirme raporu",
+      "meaning": "Yapılan işin, testlerin ve düzeltmelerin kısa yazılı özeti."
+    }
+  ],
+  "activity": {
+    "title": "Oyun festivali",
+    "duration": "40 dakika",
+    "materials": ["proje dosyanız", "test tablosu için kâğıt", "kalem"],
+    "steps": [
+      "Kendi oyununuz için en az altı satırlık bir test listesi yazın. Satırlardan ikisi oyunu bozmaya çalışsın.",
+      "Listeyi uygulayın. Hatalı çıkan bir satırı düzeltin ve listenin tamamını yeniden deneyin.",
+      "Bilgisayarların yarısı oyunu açık bıraksın, öteki yarısı gezsin. Sekiz dakika sonra yer değiştirin.",
+      "Oyunu yapan grup konuşmasın, oyuncunun nerede takıldığını not etsin.",
+      "Her oyuncu beş ölçüte 1 ile 3 arasında puan versin ve bir öneri cümlesi yazsın. Oyunun altına ad yazmasına gerek yok.",
+      "Notlara bakıp tek bir iyileştirme yapın. Raporunuzu öğretmeninizin gösterdiği yerde, sınıf panosunda ya da ders platformunda paylaşın."
+    ]
+  },
+  "worksheet": [
+    "Oynamak ile test etmek arasındaki farkı bir örnekle açıkla.",
+    "Kendi oyunun için üç satırlık test tablosu yaz: yapılan, beklenen, sonuç.",
+    "Fidan Nöbeti'nde oyun neden gecikmeli bitiyordu? Kendi cümlenle anlat.",
+    "Bir oyunu kimse kazanamıyor. Değiştirebileceğin iki sayı yaz. Neden ikisini aynı anda değiştirmemelisin?",
+    "\"Oyununuz kötü olmuş\" cümlesini işe yarayan bir geri bildirime çevir."
+  ],
+  "quiz": [
+    {
+      "question": "Hangisi oyunu test etmeye iyi bir örnektir?",
+      "options": [
+        "En yüksek puanı almak için saatlerce oynamak",
+        "Süre bitince ne olduğunu listeye yazıp denemek",
+        "Oyunun kapağını daha renkli hâle getirmek",
+        "Oyunu arkadaşlarına anlatıp övmek"
+      ],
+      "answer": 1,
+      "why": "Test, belirli bir durumu bilerek oluşturup sonucu beklenenle karşılaştırmaktır."
+    },
+    {
+      "question": "Bir döngü her turda 1 saniye bekliyor ve bitiş koşulunu yalnızca tur başında denetliyor. Can turun ortasında biterse ne olur?",
+      "options": [
+        "Oyun bir saniyeye kadar geç biter.",
+        "Oyun hiç bitmez, sonsuza kadar sürer.",
+        "Oyun can bitmeden önce durur.",
+        "Can kendiliğinden yeniden 3 olur."
+      ],
+      "answer": 0,
+      "why": "Koşul ancak bekleme bitip döngünün başına dönülünce fark edilir."
+    },
+    {
+      "question": "Bir hatayı düzelttin. Bundan sonra yapılacak en doğru iş hangisidir?",
+      "options": [
+        "Yalnızca projeyi kapatmak",
+        "Test listesini silmek",
+        "Yeni bir oyuna başlamak",
+        "Bütün testleri yeniden yapmak"
+      ],
+      "answer": 3,
+      "why": "Düzeltme başka bir bölümü bozmuş olabilir. Bunu ancak bütün testleri yineleyerek anlarsın."
+    },
+    {
+      "question": "Hangisi en yararlı geri bildirimdir?",
+      "options": [
+        "Oyununuz hiç güzel olmamış.",
+        "Her şey harika, değiştirecek bir şey yok.",
+        "Yazılar küçük kalmış, büyütürseniz okunur.",
+        "Bence bizim oyunumuz daha iyi."
+      ],
+      "answer": 2,
+      "why": "Yararlı geri bildirim sorunu açıkça söyler ve bir çözüm önerir."
+    },
+    {
+      "question": "Yeni oyuncular oyunu hiç kazanamıyor. Düşme hızını azalttın, kazanmaya başladılar. Neden yalnızca bir sayıyı değiştirmek iyi oldu?",
+      "options": [
+        "Scratch aynı anda bir değişken kullanabilir.",
+        "Etkinin nedenini kesin olarak görmüş oldun.",
+        "Birden çok sayı değişirse proje silinir.",
+        "Oyuncular değişikliği fark etmez."
+      ],
+      "answer": 1,
+      "why": "Tek değişiklik yapınca sonucun ondan kaynaklandığını bilirsin."
+    },
+    {
+      "question": "Bir oyunun anlaşılırlığını ölçmenin en iyi yolu hangisidir?",
+      "options": [
+        "Oyunu yapan gruba oyunun kolay olup olmadığını sormak",
+        "Koddaki blokların sayısını tek tek hesaplamak",
+        "Dekorda kullanılan renkleri saymak",
+        "Oyunu bilmeyen birini yardım etmeden izlemek"
+      ],
+      "answer": 3,
+      "why": "Oyunu yapanlar kuralları zaten bilir. Yeni bir oyuncunun takıldığı yer, anlaşılmayan yerdir."
+    }
+  ]
+}

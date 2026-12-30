@@ -1,0 +1,124 @@
+{
+  "summary": "Sahne planını gerçek bir videoya dönüştürüyoruz. Görüntüleri hazırlıyor, OpenShot'ta birleştiriyor, dışa aktarıyor ve değerlendiriyoruz.",
+  "goals": [
+    "Sahne planına uygun görüntü ve ses dosyalarını düzenli bir klasörde toplarsın.",
+    "Klipleri kesip birleştirir; başlık, geçiş ve müzik eklersin.",
+    "Videoyu uygun türde dışa aktarır, ölçütlere göre değerlendirirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Önce klasör, sonra görüntü",
+      "body": [
+        "Video projesinde çok sayıda dosya olur. OpenShot'ın proje dosyası videoların kendisini içine almaz, yalnızca **nerede durduklarını** hatırlar. Bir resmi başka yere taşırsan program onu bulamaz.",
+        {
+          "steps": [
+            "`su-videosu` gibi bir proje klasörü aç.",
+            "İçine `goruntu`, `ses` ve `sonuc` adlı üç klasör ekle.",
+            "Bütün dosyaları önce bu klasörlere koy, sonra programa aktar.",
+            "Dosyalara sahne sırasıyla ad ver: `01-musluk.png`, `02-kova.png`."
+          ]
+        },
+        "Projeyi başka bilgisayara taşıyacaksan yalnız proje dosyasını değil, klasörün tamamını kopyala."
+      ]
+    },
+    {
+      "heading": "Görüntü hazırlamanın yolları",
+      "body": [
+        {
+          "list": [
+            "**Çizim:** Sahneleri LibreOffice Impress ya da GIMP ile çizip .png olarak dışa aktar.",
+            "**Eşya ile çekim:** Öğretmenin izin verdiği bir cihazla oyuncakları, eşyaları ya da kâğıttan figürleri çek.",
+            "**Kare kare canlandırma (stop motion):** Eşyayı çok az oynat, fotoğraf çek, yeniden oynat. Fotoğrafları kısa sürelerle dizince eşya hareket eder.",
+            "**Hazır görüntü:** Lisansı kullanıma izin veren kaynaklardan öğretmeninle birlikte seç."
+          ]
+        },
+        "Çekimde cihazı yatay tut ve sabitle. Işık arkandan ya da yandan gelsin. Pencereyi arkasına alan nesne karanlık çıkar.",
+        { "note": "Bir kişinin görüntüsü onun iznine bağlıdır. Sınıf arkadaşın bile olsa sormadan çekme, izinsiz paylaşma. Bu çalışmada yüz göstermeden de her şeyi anlatabilirsin." }
+      ]
+    },
+    {
+      "heading": "Kurgu masasında",
+      "body": [
+        {
+          "steps": [
+            "Görüntüleri sahne sırasıyla aynı ize diz.",
+            "Her klibi planındaki süreye göre kısalt. Baştaki ve sondaki titrek bölümleri kes.",
+            "Geçişleri az kullan. Yalnız zaman ya da yer değişirken geçiş ekle, diğer yerlerde düz kesme yeter.",
+            "Başlığı ve kısa yazıları üst ize koy. Bir yazı, iki kez rahat okunacak kadar ekranda kalsın.",
+            "Müziği alttaki ayrı bir ize yerleştir. Klibin özelliklerinden ses düzeyini düşür.",
+            "Sona jenerik ekle: grubun adı, kullanılan müzik ve görüntülerin kaynağı."
+          ]
+        },
+        "Baştan sona sesli, sonra bir kez de sessiz izle. Sessizken de konu anlaşılıyorsa görüntüler işini yapıyor demektir."
+      ]
+    },
+    {
+      "heading": "Dışa aktarma ve dosya türleri",
+      "body": [
+        "Kurgu bitince önce projeyi kaydet, sonra `Dosya` menüsünden `Videoyu Dışa Aktar` komutunu seç. Program bütün izleri tek videoda birleştirir. Bu iş bilgisayara göre birkaç dakika sürebilir, o sırada pencereyi kapatma.",
+        {
+          "table": {
+            "head": ["Uzantı", "Özelliği"],
+            "rows": [
+              [".mp4", "Hemen her cihazda açılır, paylaşmak için iyi seçimdir"],
+              [".avi", "Eski bir türdür, dosyaları çoğunlukla büyük olur"],
+              [".mov", "Daha çok Apple cihazlarında ve kameralarda görülür"],
+              [".mkv", "Birden fazla ses ve altyazı tutabilir, her cihaz açmayabilir"]
+            ]
+          }
+        },
+        "Dosyanın boyutunu yalnız uzantısı değil; süresi, çözünürlüğü ve sıkıştırma ayarı belirler. Dosya çok büyükse çözünürlüğü bir basamak düşürmeyi dene."
+      ]
+    },
+    {
+      "heading": "Gerçek görünen sahte videolar",
+      "body": [
+        "Yapay zekâ ile bir kişinin yüzü başka bir videoya yerleştirilebilir ya da hiç yaşanmamış bir olay gösterilebilir. Görüntünün gerçekçi olması onun doğru olduğunu kanıtlamaz.",
+        {
+          "list": [
+            "Videoyu ilk kim yayımlamış? Resmî ya da tanınan bir kaynak mı?",
+            "Aynı olayı güvenilir başka kaynaklar da veriyor mu?",
+            "Dudak hareketi, ışık, eller ya da arka plan tuhaf görünüyor mu?"
+          ]
+        },
+        "Bu ipuçları her zaman yetmez, çünkü araçlar gelişiyor. Emin değilsen paylaşma. Yapay zekâ ile ürettiğin bir sahne kullandıysan bunu jenerikte belirt."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Klip", "meaning": "Zaman çizelgesine yerleştirilen video, resim ya da ses parçası." },
+    { "term": "Geçiş", "meaning": "Bir sahneden diğerine geçerken kullanılan görsel etki." },
+    { "term": "Jenerik", "meaning": "Videoyu hazırlayanları ve kullanılan kaynakları gösteren bölüm." },
+    { "term": "Kare kare canlandırma", "meaning": "Az az oynatılan nesnenin fotoğraflarını dizerek hareket oluşturma." },
+    { "term": "Montaj", "meaning": "Görüntü ve sesleri kesip sıralayarak bütün hâline getirme." }
+  ],
+  "activity": {
+    "title": "Planı videoya dönüştür",
+    "duration": "55 dakika",
+    "materials": ["geçen haftanın sahne planı", "bilgisayar", "OpenShot", "LibreOffice Impress ya da GIMP", "varsa öğretmenin izin verdiği kamera"],
+    "steps": [
+      "Proje klasörünü ve içindeki üç klasörü oluşturun. Görevleri paylaşın: görüntü, yazı ve ses, kurgu.",
+      "Sahneleri çizin ya da eşyalarla çekin. Dosyaları sahne numarasıyla adlandırıp `goruntu` klasörüne koyun.",
+      "OpenShot'ta dosyaları içe aktarın, sahne sırasıyla dizin, sürelerini plana göre ayarlayın.",
+      "Başlık, en fazla iki geçiş ve jenerik ekleyin. Ses için 7. haftada yaptığınız türden kendi kayıtlarınızı kullanabilirsiniz.",
+      "Projeyi kaydedin, videoyu .mp4 olarak `sonuc` klasörüne aktarın. Örnek ad: `grup2_2026-11-09_su-tasarrufu.mp4`.",
+      "Videoları sınıfta izleyin. Şu beş ölçüte 1 ile 4 arası puan verin: mesajın açıklığı, sahne sırası, ses ve görüntü uyumu, yazıların okunurluğu, izin ve kaynak.",
+      "Aldığınız önerilerden birini seçin, videoda düzeltin ve yeniden dışa aktarın."
+    ]
+  },
+  "worksheet": [
+    "Proje dosyasını tek başına belleğe atan bir öğrenci evde videoyu açamıyor. Nedenini açıkla.",
+    "Geçişleri her sahnede kullanmak neden iyi bir fikir olmayabilir?",
+    "Videonun jeneriğinde hangi bilgiler bulunmalı? Gerçek adını yazmadan bir örnek hazırla.",
+    "İnternette gördüğün şaşırtıcı bir videonun gerçek olup olmadığını anlamak için yapacağın üç kontrolü yaz.",
+    "Kendi videonu beş ölçüte göre puanla. En düşük puanı alan ölçüt için ne yapacağını yaz."
+  ],
+  "quiz": [
+    { "question": "OpenShot projesinde kullandığın bir resmi başka klasöre taşıdın. Projeyi açınca ne olabilir?", "options": ["Program resmi eski yerinde bulamaz", "Resim kendiliğinden daha net olur", "Video dosyası iki kat uzar", "Resim müziğe dönüşür"], "answer": 0, "why": "Proje dosyası resmin kendisini değil bulunduğu yeri saklar, yer değişince bağlantı kopar." },
+    { "question": "Hazırladığın videoyu farklı telefon ve bilgisayarlarda izletmek için hangi uzantı en uygunudur?", "options": [".ods", ".png", ".mkv", ".mp4"], "answer": 3, "why": ".mp4 çok yaygın desteklenir. .mkv her cihazda açılmayabilir, diğer ikisi video dosyası değildir." },
+    { "question": "Kare kare canlandırmada oyuncak arabanın hareket ediyor görünmesi nasıl sağlanır?", "options": ["Arabanın tek fotoğrafı uzun süre gösterilir", "Araba az az oynatılıp her seferinde fotoğrafı çekilir", "Arabanın sesi videoya eklenir", "Fotoğrafın çözünürlüğü düşürülür"], "answer": 1, "why": "Birbirinden az farklı fotoğraflar hızla art arda gösterilince göz bunu hareket olarak algılar." },
+    { "question": "Bir arkadaşının görüntüsünü video projende kullanmak istiyorsun. Doğru sıra hangisidir?", "options": ["Önce çekmek, beğenmezse silmek", "Önce paylaşmak, sonra haber vermek", "Önce izin istemek, izin verirse kullanmak", "Önce yüzünü değiştirmek, sonra izinsiz kullanmak"], "answer": 2, "why": "Görüntü kişisel bir bilgidir, izin çekimden önce alınır ve yalnız anlatılan amaç için geçerlidir." },
+    { "question": "Videodaki bir yazı izleyicilerin yarısı okuyamadan kayboluyor. En doğru düzeltme hangisidir?", "options": ["Yazının ekranda kalma süresini uzatmak", "Yazıyı daha küçük yapmak", "Yazıyı görüntünün altındaki ize almak", "Müziğin sesini yükseltmek"], "answer": 0, "why": "Sorun okuma süresinin yetmemesidir, klibin süresi uzatılınca yazı rahat okunur." },
+    { "question": "Çok gerçekçi görünen şaşırtıcı bir video izledin. Paylaşmadan önce en doğru davranış hangisidir?", "options": ["Görüntü netse doğru kabul etmek", "Beğeni sayısına bakıp karar vermek", "Güvenilir kaynaklarda aynı olayı aramak", "Videoyu kısaltıp yeniden yüklemek"], "answer": 2, "why": "Videolar yapay zekâ ile üretilebilir, doğruluk ancak başka güvenilir kaynaklarla karşılaştırarak anlaşılır." }
+  ]
+}

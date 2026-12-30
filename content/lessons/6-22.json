@@ -1,0 +1,188 @@
+{
+  "summary": "Oyunun puanı, kalan süresi ve can sayısı bir yerde saklanmalı. Değişkenleri kullanarak puan tutan ve süresi biten bir oyun kuruyoruz.",
+  "goals": [
+    "Bir oyunda hangi bilgiler için değişken gerektiğini belirlersin.",
+    "Değişkeni ayarlamak ile değiştirmek arasındaki farkı kullanırsın.",
+    "Puan sayan ve geriye sayan bir kod kurarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Değişken neyi saklar?",
+      "body": [
+        "**Değişken**, adı olan ve içinde bir değer duran kutu gibidir. Program çalışırken değer değişebilir, kutunun adı aynı kalır. Bir futbol maçında skor tabelası da böyledir: Tabelanın yeri değişmez, sayı değişir.",
+        "Scratch'te değişken oluşturmak için:",
+        {
+          "steps": [
+            "Blok paletinde `Değişkenler` grubunu aç.",
+            "`Bir Değişken Oluştur` düğmesine bas ve içeriği anlatan bir ad yaz: `puan`, `süre`, `can`.",
+            "`Tüm kuklalar için` ya da `Sadece bu kukla için` seçeneğini işaretle."
+          ]
+        },
+        "Puan gibi ortak bilgiler için **tüm kuklalar** seçilir. Bir kuklanın yalnızca kendi kullandığı bilgi, örneğin kendi hızı, **sadece bu kukla** için olabilir.",
+        "Değişkenin yanındaki kutucuk işaretliyse değer sahnede görünür."
+      ]
+    },
+    {
+      "heading": "Yap ve değiştir",
+      "body": [
+        "Değişken bloklarında en sık karıştırılan iki blok şunlardır:",
+        {
+          "list": [
+            "`[puan] değişkenini 0 yap` eski değeri siler, yerine 0 yazar.",
+            "`[puan] i 1 kadar değiştir` eski değerin üstüne 1 ekler. Eksi sayı yazarsan azaltır."
+          ]
+        },
+        {
+          "table": {
+            "head": ["Çalışan blok", "Bloktan sonra puan"],
+            "rows": [
+              ["`[puan] değişkenini 0 yap`", "0"],
+              ["`[puan] i 1 kadar değiştir`", "1"],
+              ["`[puan] i 5 kadar değiştir`", "6"],
+              ["`[puan] değişkenini 3 yap`", "3"],
+              ["`[puan] i -1 kadar değiştir`", "2"]
+            ]
+          }
+        },
+        {
+          "note": "Kodda ne olduğunu anlamadığında böyle bir tablo çiz. Her bloktan sonra değeri yaz. Buna iz sürme denir."
+        }
+      ]
+    },
+    {
+      "heading": "Balon patlatma oyununda puan",
+      "body": [
+        "Bir balon kuklası ekle. Üstüne her tıklandığında puan 1 artsın ve balon başka yere gitsin:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "data", "text": "[puan] değişkenini 0 yap"},
+            {"kind": "looks", "text": "göster"}
+          ]
+        },
+        {
+          "blocks": [
+            {"kind": "event", "text": "bu kuklaya tıklandığında"},
+            {"kind": "data", "text": "[puan] i 1 kadar değiştir"},
+            {
+              "kind": "motion",
+              "text": "x: (-200 ile 200 arasında rastgele bir sayı seç) y: (-140 ile 140 arasında rastgele bir sayı seç) konumuna git"
+            }
+          ]
+        },
+        "Rastgele sayı blokları `Operatörler` grubundadır. Aralık sahnenin kenarlarından biraz küçük tutuldu, böylece balon her zaman görünür kalır.",
+        "Puanı sıfırlayan blok yalnızca **bir yerde** olsun. Aynı değişkeni iki kukla birden sıfırlarsa hangisinin önce çalıştığını takip etmek zorlaşır."
+      ]
+    },
+    {
+      "heading": "Geri sayım",
+      "body": [
+        "Süreyi sahne tutsun. 30'dan başlayıp her saniye 1 azaltır, sıfıra gelince haber verir:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "data", "text": "[süre] değişkenini 30 yap"},
+            {"kind": "control", "text": "(süre = 0) olana kadar tekrarla"},
+            {"kind": "control", "text": "1 saniye bekle", "depth": 1},
+            {"kind": "data", "text": "[süre] i -1 kadar değiştir", "depth": 1},
+            {"kind": "event", "text": "[süre bitti] haberini sal"}
+          ]
+        },
+        "Balon bu haberi alınca gizlenir. Gizli kuklaya tıklanamadığı için puan da artık artmaz:",
+        {
+          "blocks": [{"kind": "event", "text": "[süre bitti] haberini aldığımda"}, {"kind": "looks", "text": "gizle"}]
+        },
+        "Bir sunucu kuklası da sonucu söyleyebilir. `birleştir` bloğu yazı ile değişkeni yan yana getirir:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "[süre bitti] haberini aldığımda"},
+            {"kind": "looks", "text": "3 saniye boyunca ([Puanın: ] i ve (puan) ile birleştir) de"}
+          ]
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Değişken", "meaning": "Program çalışırken değişebilen bir değeri saklayan, adı olan yer."},
+    {"term": "Değer", "meaning": "Değişkenin içinde o anda duran sayı ya da yazı."},
+    {"term": "İz sürme", "meaning": "Her bloktan sonra değişkenin değerini yazarak kodu takip etme."},
+    {
+      "term": "Rastgele sayı",
+      "meaning": "Verilen iki sayı arasından bilgisayarın her seferinde yeniden seçtiği sayı."
+    },
+    {"term": "Geri sayım", "meaning": "Bir değerin düzenli aralıklarla azaltılıp sıfıra getirilmesi."}
+  ],
+  "activity": {
+    "title": "Otuz saniyede kaç balon?",
+    "duration": "40 dakika",
+    "materials": ["Scratch 3 kurulu bilgisayar", "kâğıt", "kalem"],
+    "steps": [
+      "Balon oyununu kur: puan, geri sayım ve `süre bitti` haberi çalışsın.",
+      "Oyunu üç kez oyna ve puanlarını kâğıda yaz.",
+      "Balonun boyutunu yüzde 100'den yüzde 50'ye düşür ve üç kez daha oyna. Puanın nasıl değişti?",
+      "İkinci bir balon ekle. Buna tıklayınca puan 2 azalsın. Hangi bloğu değiştirmen gerekiyor?",
+      "Yanındaki arkadaşınla yer değiştirin. Birbirinizin oyununu oynayın, puanın her oyunda sıfırdan başladığını kontrol edin.",
+      "Zamanın kalırsa `rekor` adlı bir değişken ekle. Süre bitince puan rekordan büyükse rekoru puana eşitle."
+    ]
+  },
+  "worksheet": [
+    "Bir yarış oyununda saklanması gereken üç bilgi yaz ve her birine değişken adı ver.",
+    "`[can] değişkenini 3 yap` ile `[can] i 3 kadar değiştir` ne zaman farklı sonuç verir?",
+    "İz sür: puan 4 yapılıyor, 6 artırılıyor, 3 azaltılıyor, sonra 1 yapılıyor. Her adımdaki değeri yaz.",
+    "Puan her yeni oyunda eski değerinden devam ediyor. Eksik blok hangisidir, nereye konur?",
+    "Geri sayım kodunda `1 saniye bekle` bloğunu çıkarırsan ne olur?"
+  ],
+  "quiz": [
+    {
+      "question": "Puan 0 iken sırasıyla şu bloklar çalışıyor: 5 kadar değiştir, 2 yap, 3 kadar değiştir. Puan kaç olur?",
+      "options": ["10", "8", "5", "3"],
+      "answer": 2,
+      "why": "Önce 5 olur, sonra yap bloğu onu 2'ye çevirir, son olarak 3 eklenir: 2 + 3 = 5."
+    },
+    {
+      "question": "Bir oyunda her yeni başlangıçta can sayısı 3 olmalı. Bayrağın altına hangi blok konur?",
+      "options": [
+        "[can] i 3 kadar değiştir",
+        "[can] değişkenini 3 yap",
+        "[can] değişkenini gizle",
+        "[can] i -3 kadar değiştir"
+      ],
+      "answer": 1,
+      "why": "Yap bloğu eski oyundan kalan değere bakmadan canı 3 yapar."
+    },
+    {
+      "question": "Puanı iki ayrı kukla, top ve sepet, değiştirecek. Değişken oluşturulurken hangisi seçilir?",
+      "options": ["Sadece bu kukla için", "Değişkeni gizle", "Yeni bir liste oluştur", "Tüm kuklalar için"],
+      "answer": 3,
+      "why": "Tüm kuklalar için seçilen değişkeni projedeki her kukla okuyup değiştirebilir."
+    },
+    {
+      "question": "Geri sayımda her saniye sürenin 1 azalması için hangi blok kullanılır?",
+      "options": [
+        "[süre] i -1 kadar değiştir",
+        "[süre] değişkenini -1 yap",
+        "[süre] i 1 kadar değiştir",
+        "[süre] değişkenini 1 yap"
+      ],
+      "answer": 0,
+      "why": "Azaltmak için eldeki değere eksi sayı eklenir. Yap bloğu ise süreyi doğrudan -1 yapardı."
+    },
+    {
+      "question": "Aşağıdakilerden hangisi değişkende saklanmaya en uygun bilgidir?",
+      "options": ["Sahnenin genişliği", "Haftanın gün sayısı", "Oyuncunun kalan canı", "Yeşil bayrağın rengi"],
+      "answer": 2,
+      "why": "Kalan can oyun sırasında değişir. Diğerleri oyun boyunca aynı kalır."
+    },
+    {
+      "question": "Bir oyunda balon 1 ile 10 arasında rastgele bir x konumuna gidiyor ve hep sahnenin ortasında kalıyor. Balonun bütün sahneye yayılması için ne yapılır?",
+      "options": [
+        "Balonun boyutu iki katına çıkarılır.",
+        "Rastgele sayının aralığı genişletilir.",
+        "Puan değişkeni sıfırlanır.",
+        "Sürenin başlangıcı artırılır."
+      ],
+      "answer": 1,
+      "why": "Sahnede x -240 ile 240 arasındadır. 1 ile 10 arası yalnızca ortadaki dar bir şerittir."
+    }
+  ]
+}

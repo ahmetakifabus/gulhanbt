@@ -1,0 +1,128 @@
+{
+  "summary": "Scratch ile tanışıyoruz. Ekranın bölümlerini öğreniyor, blokları birleştirip ilk programımızı çalıştırıyoruz.",
+  "goals": [
+    "Scratch ekranındaki sahneyi, kuklaları, blok kategorilerini ve kod alanını tanırsın.",
+    "Blokları sıraya dizip bir olayla çalışan kısa bir program kurarsın.",
+    "Projeni bilgisayara kaydeder, beklediğin gibi çalışmayan diziyi düzeltirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Algoritmadan programa",
+      "body": [
+        "Bilgisayara verilen tek bir emre **komut** denir. Komutların bir işi yapacak biçimde dizilmesiyle **program** oluşur. Yani program, bilgisayarın anlayacağı dille yazılmış algoritmadır.",
+        "**Scratch**, komutların renkli bloklarla verildiği ücretsiz bir programlama ortamıdır. Kod yazmak yerine blokları sürükleyip yapboz gibi birleştirirsin. Bu yönteme **blok tabanlı programlama** denir.",
+        {
+          "table": {
+            "head": ["Ekran bölümü", "Ne işe yarar?"],
+            "rows": [
+              ["Sahne", "Programın sonucunun göründüğü yer"],
+              ["Kukla", "Sahnede hareket eden, konuşan karakter ya da nesne"],
+              ["Blok kategorileri", "Komutların türüne göre gruplandığı sol bölüm"],
+              ["Kod alanı", "Blokları bırakıp birleştirdiğin orta bölüm"],
+              ["Yeşil bayrak ve durdurma düğmesi", "Programı başlatır ve durdurur"]
+            ]
+          }
+        },
+        "Renkler yardımcı olur: `Hareket` blokları mavi, `Görünüm` blokları mor, `Olaylar` sarı, `Kontrol` turuncudur."
+      ]
+    },
+    {
+      "heading": "İlk program: selam verip yürüyen kedi",
+      "body": [
+        "Bir dizinin ne zaman başlayacağını **olay** bloğu söyler. En çok kullanılan olay yeşil bayrağa tıklamaktır. Kediyi seç ve şu diziyi kur:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "motion", "text": "x: 0 y: 0 konumuna git" },
+            { "kind": "looks", "text": "2 saniye boyunca “Merhaba!” de" },
+            { "kind": "motion", "text": "100 adım git" },
+            { "kind": "control", "text": "1 saniye bekle" },
+            { "kind": "motion", "text": "-100 adım git" }
+          ]
+        },
+        "Kedi sahnenin ortasına gelir, iki saniye selam verir, sağa gider, bir saniye durur ve geri döner. Bloklar yukarıdan aşağıya, sırayla çalışır.",
+        "`1 saniye bekle` bloğunu çıkarıp dene. Kedi yerinden kıpırdamamış gibi görünür. Aslında gider ve döner, ama bilgisayar iki hareketi göz yakalayamadan art arda yapar.",
+        { "note": "Sahnenin ortası x: 0, y: 0 noktasıdır. x sağa doğru, y yukarı doğru büyür. Programın başına konum bloğu koyarsan kukla her seferinde aynı yerden başlar." }
+      ]
+    },
+    {
+      "heading": "Klavyeyle yönet",
+      "body": [
+        "Bir kuklanın birden fazla dizisi olabilir. Her dizi kendi olayını bekler. Şu üç diziyi aynı kukla için ayrı ayrı kur:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "motion", "text": "dönüş stilini sol-sağ yap" }
+          ]
+        },
+        {
+          "blocks": [
+            { "kind": "event", "text": "sağ ok tuşuna basılınca" },
+            { "kind": "motion", "text": "90 yönüne dön" },
+            { "kind": "motion", "text": "10 adım git" }
+          ]
+        },
+        {
+          "blocks": [
+            { "kind": "event", "text": "sol ok tuşuna basılınca" },
+            { "kind": "motion", "text": "-90 yönüne dön" },
+            { "kind": "motion", "text": "10 adım git" }
+          ]
+        },
+        "Scratch'te 90 yönü sağı, -90 yönü solu gösterir. Dönüş stilini `sol-sağ` yapmazsan kedi sola giderken baş aşağı durur."
+      ]
+    },
+    {
+      "heading": "Kaydet ve takılınca bak",
+      "body": [
+        "Çalışmanı kaybetmemek için `Dosya` menüsünden `Bilgisayarına kaydet` seçeneğini kullan. Dosyanın uzantısı `.sb3` olur. Yarım kalan projeyi aynı menüdeki `Bilgisayarından yükle` ile açarsın.",
+        "Program beklediğin gibi çalışmıyorsa sırayla şunlara bak:",
+        {
+          "list": [
+            "Dizinin başında olay bloğu var mı?",
+            "Bloklar birbirine gerçekten yapışmış mı, arada boşluk kalmış mı?",
+            "Doğru kukla seçiliyken mi blok ekledin?",
+            "Sayılar doğru mu, eksi işareti unutulmuş mu?"
+          ]
+        },
+        "Bir bloğu silmek için onu soldaki blokların üstüne geri sürüklemen yeterlidir."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Komut", "meaning": "Bilgisayara verilen tek bir emir. Scratch'te her komut bir bloktur." },
+    { "term": "Kukla", "meaning": "Scratch'te sahnede yer alan ve kod verilebilen karakter ya da nesne." },
+    { "term": "Dizi", "meaning": "Birbirine takılıp sırayla çalışan bloklar." },
+    { "term": "Olay", "meaning": "Bir diziyi başlatan durum, örneğin bayrağa tıklamak ya da tuşa basmak." },
+    { "term": "Blok tabanlı programlama", "meaning": "Komutların hazır blokları birleştirerek verildiği programlama yolu." }
+  ],
+  "activity": {
+    "title": "İki kuklalı kısa sahne",
+    "duration": "40 dakika",
+    "materials": ["Scratch yüklü bilgisayar"],
+    "steps": [
+      "Scratch'i aç. Dil Türkçe değilse üst menüden Türkçe seç.",
+      "`Bir Dekor Seç` düğmesiyle bir arka plan ekle. `Bir Kukla Seç` düğmesiyle ikinci kuklayı ekle ve kuklaları sahnenin iki yanına sürükle.",
+      "Birinci kuklaya şu diziyi kur: `yeşil bayrağa tıklandığında`, `2 saniye boyunca “Teneffüste ne yapalım?” de`.",
+      "İkinci kuklaya geç ve şu diziyi kur: `yeşil bayrağa tıklandığında`, `2 saniye bekle`, `2 saniye boyunca “Top oynayalım!” de`.",
+      "Bayrağa tıkla. İkinci kukla, birincisi susunca konuşmalı. Bekleme bloğunu çıkarınca ne olduğunu gör, sonra geri koy.",
+      "Birinci kuklaya bir cevap ekle: önce `2 saniye bekle`, sonra `2 saniye boyunca “Harika!” de`. Konuşmaların sırasını kontrol et.",
+      "Bir kuklaya hareket ekle ve projeni `Bilgisayarına kaydet` ile kaydet. Dosya adına kendi soyadını yazma, grup adını kullan."
+    ]
+  },
+  "worksheet": [
+    "Sahne, kukla ve kod alanının görevlerini birer cümleyle yaz.",
+    "İlk programdaki `1 saniye bekle` bloğu çıkarılınca kedi neden hareketsiz gibi görünür?",
+    "Kuklanın sahnenin ortasından başlayıp 50 adım gitmesi ve “Geldim” demesi için blokları sırayla yaz.",
+    "Yeşil bayrağa tıklıyorsun ama hiçbir şey olmuyor. Kontrol edeceğin üç şeyi yaz.",
+    "Yukarı ok tuşuna basılınca kuklanın yukarı çıkması için hangi konum değeri değişmeli, x mi y mi? Nedenini yaz."
+  ],
+  "quiz": [
+    { "question": "Scratch'te bir dizinin ne zaman çalışmaya başlayacağını hangi tür blok belirler?", "options": ["Görünüm bloğu", "Olay bloğu", "Hareket bloğu", "Ses bloğu"], "answer": 1, "why": "Olay bloğu, bayrağa tıklama ya da tuşa basma gibi bir durumu bekler ve diziyi başlatır." },
+    { "question": "Dizi şöyle: bayrağa tıklandığında, 50 adım git, -50 adım git. Kukla neden yerinde duruyor gibi görünür?", "options": ["İki hareket bekleme olmadan hemen art arda yapıldığı için", "Eksi sayılar Scratch'te kullanılamadığı için", "Bayrak yalnızca konuşma bloklarını çalıştırdığı için", "Kuklalar 100 adımdan az gidemediği için"], "answer": 0, "why": "Kukla gidip döner, ama araya bekleme konmadığı için göz bu hareketi yakalayamaz." },
+    { "question": "Scratch sahnesinde x: 0, y: 0 noktası nerededir?", "options": ["Sol alt köşede", "Sağ üst köşede", "Üst kenarın ortasında", "Sahnenin tam ortasında"], "answer": 3, "why": "Sahnenin merkezinde iki değer de sıfırdır, sağa gidince x, yukarı çıkınca y büyür." },
+    { "question": "Birinci kukla bayrakla birlikte 2 saniye konuşuyor. İkinci kuklanın ondan sonra konuşması için dizisine ne eklenir?", "options": ["Konuşmadan sonra 2 saniye bekle", "Konuşmadan önce 100 adım git", "Konuşmadan önce 2 saniye bekle", "İkinci bir yeşil bayrak"], "answer": 2, "why": "İki dizi aynı anda başlar, ikinci kukla konuşmadan önce beklerse sıra ona gelir." },
+    { "question": "Blokları ekledin ama kod yanlışlıkla köpek yerine kedide çalıştı. En olası neden hangisidir?", "options": ["Bilgisayarın sesi kapalıydı.", "Bloklar eklenirken kedi seçiliydi.", "Sahnede dekor yoktu.", "Proje kaydedilmemişti."], "answer": 1, "why": "Bloklar o anda seçili olan kuklanın kod alanına eklenir." },
+    { "question": "Program ile algoritma arasındaki ilişkiyi hangisi doğru anlatır?", "options": ["Program, algoritmanın bilgisayarın anlayacağı dille yazılmış hâlidir.", "Algoritma yalnızca oyunlarda, program yalnızca okulda kullanılır.", "Program bittikten sonra bilgisayar algoritmayı kendisi yazar.", "Algoritma bir donanım parçası, program ise bir kablodur."], "answer": 0, "why": "Önce çözüm adımları düşünülür, sonra bu adımlar komutlara çevrilerek program yapılır." }
+  ]
+}

@@ -1,0 +1,43 @@
+#app { scroll-margin-top: .5rem; }
+.mouse-track-hud { display: flex; flex-wrap: wrap; gap: .3rem 1.6rem; }
+.mouse-track-hud b { font-weight: 650; font-variant-numeric: tabular-nums; }
+.mouse-track-live { min-height: 3.3rem; margin: .4rem 0; font-weight: 550; }
+.mouse-track-area { position: relative; min-height: 26rem; background: var(--tint); border: 3px solid var(--ink); }
+.mouse-track-area.is-playing { user-select: none; -webkit-user-select: none; overflow: hidden; }
+.mouse-track-panel { max-width: 40rem; padding: 1.5rem 1.4rem; }
+.mouse-track-panel p { margin: .7rem 0 1rem; }
+.mouse-track-panel .btn.quiet { background: #fff; }
+.mouse-track-warn { background: #fff3cf; padding: .7rem .9rem; border-left: .5rem solid var(--t6); }
+.mouse-track-target { position: absolute; padding: 0; border: 0; background: var(--rose); color: #fff; font-size: 1.2rem; font-weight: 650; cursor: pointer; touch-action: manipulation; }
+.mouse-track-target:hover { background: var(--rose-dark); }
+.mouse-track-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.4rem, 1fr)); gap: .8rem; padding: 1rem; }
+.mouse-track-item { display: grid; justify-items: center; align-content: center; gap: .3rem; min-width: 0; min-height: 6rem; padding: .5rem .3rem; border: 2px solid var(--line); background: #fff; font-size: .95rem; line-height: 1.25; text-align: center; overflow-wrap: anywhere; cursor: pointer; touch-action: manipulation; }
+.mouse-track-item:hover { border-color: var(--ink); }
+.mouse-track-item[data-done] { border-color: var(--t4); background: #dff3e7; cursor: default; }
+.mouse-track-icon { width: 3.4rem; pointer-events: none; }
+.mouse-track-file { cursor: grab; touch-action: none; position: relative; }
+.mouse-track-file.is-held { cursor: grabbing; z-index: 3; border-color: var(--ink); }
+.mouse-track-file[data-done] { visibility: hidden; }
+.mouse-track-folders { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; padding: 0 1rem 1rem; }
+.mouse-track-folder { display: grid; justify-items: center; align-content: center; min-height: 7.5rem; border: 3px dashed var(--soft); background: #fff; font-weight: 600; font-size: .95rem; overflow-wrap: anywhere; text-align: center; }
+.mouse-track-folder.is-over { border: 5px solid var(--ink); background: #fff3cf; }
+.mouse-track-task { margin: 0; padding: .8rem 1rem; background: var(--ink); color: #fff; font-weight: 550; }
+.mouse-track-menu { position: absolute; z-index: 4; display: grid; min-width: 11rem; background: #fff; border: 2px solid var(--ink); }
+.mouse-track-menu button { min-height: 2.75rem; padding: .4rem 1rem; border: 0; background: none; text-align: left; cursor: pointer; }
+.mouse-track-menu button:hover, .mouse-track-menu button:focus-visible { background: var(--ink); color: #fff; }
+.mouse-track-menu button:focus-visible { outline-offset: -4px; outline-color: #fff; }
+.mouse-track-tower { display: grid; gap: 2px; max-width: 24rem; margin: 1rem auto; padding-inline: 1rem; }
+.mouse-track-floor { display: grid; grid-template-columns: 5rem 1fr; align-items: center; min-height: 1.85rem; padding-inline: .7rem; background: #fff; line-height: 1.2; }
+.mouse-track-floor b { font-weight: 650; }
+.mouse-track-floor.is-goal { background: #fff3cf; box-shadow: inset 0 0 0 3px var(--t6); }
+.mouse-track-floor.is-here { background: var(--rose); color: #fff; }
+.mouse-track-floor.is-here.is-goal { background: var(--t4); }
+.mouse-track-times { max-width: 24rem; margin: 0 0 1.2rem; padding: 0; list-style: none; }
+.mouse-track-times li { display: flex; justify-content: space-between; gap: 1rem; padding: .35rem 0; border-bottom: 1px solid var(--line); }
+.mouse-track-times b { font-weight: 650; }
+.mouse-track-foot { margin-top: .8rem; min-height: 2.75rem; }
+@media (max-width: 44rem) {
+  .mouse-track-items { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; padding: .6rem; }
+  .mouse-track-folders { gap: .5rem; padding: 0 .6rem .6rem; }
+  .mouse-track-item, .mouse-track-folder { font-size: .85rem; }
+}

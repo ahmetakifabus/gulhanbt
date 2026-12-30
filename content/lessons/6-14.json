@@ -1,0 +1,132 @@
+{
+  "summary": "Yapay zekânın girdilerini tanıyoruz. İyi verinin özelliklerini öğreniyor, kişisel bilgi toplamadan küçük bir veri kümesi hazırlayıp denetliyoruz.",
+  "goals": [
+    "Yapay zekâ girdilerini metin, görüntü, ses ve sayı olarak ayırırsın.",
+    "Bir veri kümesinde yanlış etiket, tekrar ve dengesizlik gibi sorunları bulursun.",
+    "Kendi verini planlı toplar, doğrular ve tabloya kaydedersin."
+  ],
+  "sections": [
+    {
+      "heading": "Yapay zekânın iki tür girdisi",
+      "body": [
+        "**Girdi**, bir sisteme verilen veridir. Yapay zekâda girdiyle iki ayrı zamanda karşılaşırız.",
+        {
+          "table": {
+            "head": ["Ne zaman?", "Girdi", "Örnek"],
+            "rows": [
+              ["Öğrenirken", "Eğitim verisi", "Üzerinde “gül”, “papatya” yazan binlerce çiçek fotoğrafı"],
+              ["Kullanılırken", "Senin verdiğin yeni veri", "Bahçede çektiğin çiçek fotoğrafı"]
+            ]
+          }
+        },
+        "Eğitim sırasında sistem örneklerdeki ortak düzeni bulur. Kullanırken bu düzeni yeni girdiye uygular ve bir **çıktı** üretir: “Bu büyük olasılıkla papatya.” Girdi kötüyse çıktı da kötü olur."
+      ]
+    },
+    {
+      "heading": "Veri türleri",
+      "body": [
+        {
+          "table": {
+            "head": ["Tür", "Nereden gelir?", "Kullanıldığı iş"],
+            "rows": [
+              ["Metin", "Yazılar, sorular, cümleler", "Çeviri, soru cevaplama"],
+              ["Görüntü", "Kamera, tarayıcı, çizim", "Bitki ya da trafik işareti tanıma"],
+              ["Ses", "Mikrofon", "Konuşmayı yazıya çevirme"],
+              ["Sayı", "Algılayıcı, sayaç, tablo", "Hava sıcaklığı tahmini"]
+            ]
+          }
+        },
+        "**Etiket**, verinin ne olduğunu söyleyen addır. Bir fotoğrafın yanına “kedi” yazmak onu etiketlemektir. Etiket yanlışsa sistem yanlışı öğrenir. Bazı sistemler etiketsiz verideki benzerlikleri de bulabilir, ama tanıma işlerinin çoğunda etiketli örnek kullanılır."
+      ]
+    },
+    {
+      "heading": "İyi verinin özellikleri",
+      "body": [
+        {
+          "list": [
+            "**Doğru:** Etiket ile içerik birbirini tutar.",
+            "**Yeterli:** Üç fotoğrafla kediyi öğrenmek zordur, çok örnek gerekir.",
+            "**Çeşitli:** Farklı renk, ışık, açı ve büyüklük içerir.",
+            "**Dengeli:** Bir gruptan 90, ötekinden 10 örnek varsa sistem kalabalık olanı daha sık söyleyebilir.",
+            "**Güncel:** On yıl önceki otobüs saatleriyle bugünün yolculuğu planlanamaz.",
+            "**İzinli:** Kişisel bilgi ya da telifli içerik izinsiz toplanmaz."
+          ]
+        },
+        "Çok veri tek başına yetmez. Hepsi beyaz kedi olan on bin fotoğraf, sistemin siyah kediyi tanımasına yardım etmeyebilir.",
+        { "note": "Veri kümesine bakarken şunu sor: Burada kim ya da ne eksik?" }
+      ]
+    },
+    {
+      "heading": "Veriyi bulma ve doğrulama",
+      "body": [
+        "Veri iki yoldan elde edilir. Kendin **anket, ölçme ve gözlem** ile toplarsın ya da resmî siteler ve ansiklopediler gibi **hazır kaynaklardan** alırsın. Hazır veri kümesi kullanacaksan lisansına ve ne zaman toplandığına bak.",
+        {
+          "steps": [
+            "Konuyu ve toplayacağın bilgiyi yaz.",
+            "Aracı seç: kısa anket, cetvel, sayım ya da güvenilir bir site.",
+            "Kişi adı, okul numarası, telefon ve yüz fotoğrafı isteme.",
+            "Topladığını ikinci bir kaynakla ya da ikinci bir sayımla karşılaştır.",
+            "Tabloya kaydet. Tarihi ve kaynağı da yaz."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Hatalı bir veri kümesi",
+      "body": [
+        "Bir grup meyve tanıyan sistem için şu kayıtları toplamış. Hatalara dikkat et:",
+        {
+          "table": {
+            "head": ["Kayıt", "Renk", "Ağırlık (g)", "Etiket"],
+            "rows": [
+              ["1", "sarı", "120", "muz"],
+              ["2", "kırmızı", "150", "elma"],
+              ["3", "kırmızı", "150", "elma"],
+              ["4", "sarı", "125", "elma"],
+              ["5", "yeşil", "9000", "elma"],
+              ["6", "kırmızı", "", "elma"]
+            ]
+          }
+        },
+        "İkinci ve üçüncü kayıt aynı elmanın iki kez yazılmış hâli olabilir. Dördüncü kayıt gerçekten sarı bir elma mı, yoksa yanlış etiketlenmiş bir muz mu, bakmak gerekir. Beşinci kayıtta ağırlık imkânsızdır, altıncıda eksiktir. Ayrıca muz yalnız bir kez geçiyor, yani küme dengesizdir.",
+        "Şüpheli kaydı hemen silme. Önce kaynağına dön ve kontrol et. Sarı elma gerçekten vardır, onu silersen sistem sarı elmayı hiç öğrenemez."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Girdi", "meaning": "Bir sisteme işlenmesi için verilen veri." },
+    { "term": "Eğitim verisi", "meaning": "Yapay zekânın düzeni öğrenmek için kullandığı örnekler." },
+    { "term": "Etiket", "meaning": "Bir verinin ne olduğunu bildiren ad." },
+    { "term": "Veri kümesi", "meaning": "Aynı amaç için bir araya getirilmiş veriler." },
+    { "term": "Çeşitlilik", "meaning": "Örneklerin farklı durumları ve görünümleri içermesi." }
+  ],
+  "activity": {
+    "title": "Kalem veri kümesi",
+    "duration": "40 dakika",
+    "materials": ["kalemler", "cetvel", "kâğıt", "bilgisayar", "LibreOffice Calc"],
+    "steps": [
+      "Dörder kişilik gruplar kurun. Amacınız, bir kalemin kurşun kalem mi tükenmez kalem mi olduğunu öğrenecek bir sistem için veri hazırlamak.",
+      "Kâğıda beş sütun açın: kayıt no, uzunluk (cm), silgi var mı, ucu metal mi, etiket. Kalemin sahibini yazmayın.",
+      "En az on kalemi ölçüp kaydedin. İki türden yakın sayıda örnek bulmaya çalışın.",
+      "Kâğıtları başka bir grupla değiştirin. Üç kalemi yeniden ölçerek kayıtları doğrulayın, farklı çıkanı işaretleyin.",
+      "Veriyi Calc'a geçirin. Uzunluk sütunu için ortalamayı `=ORTALAMA(B2:B11)` ile bulun. Kayıt sayınız farklıysa aralığı değiştirin.",
+      "Hangi sütun iki türü ayırmaya en çok yarıyor? Hangi kalemler veri kümenizde hiç yok? İki cümleyle yazın.",
+      "Dosyayı tarih ve grup adıyla kaydedin, sonucunuzu sınıfa anlatın."
+    ]
+  },
+  "worksheet": [
+    "Kuş sesi tanıyan bir sistem için gereken girdi türünü ve etikete bir örneği yaz.",
+    "Yalnız yaz aylarında çekilmiş ağaç fotoğraflarıyla eğitilen bir sistem kışın neden yanılabilir?",
+    "Sınıfta en sevilen sporu öğrenmek için kişisel bilgi istemeyen üç soruluk bir anket yaz.",
+    "Bir veri kümesinde 95 köpek, 5 kedi fotoğrafı var. Buradaki sorun nedir, nasıl düzeltirsin?",
+    "Topladığın bir verinin doğruluğunu denetlemek için iki yol yaz."
+  ],
+  "quiz": [
+    { "question": "Bir uygulamaya bahçede çektiğin yaprağın fotoğrafını veriyorsun, o da ağacın adını tahmin ediyor. Fotoğraf bu işte nedir?", "options": ["Çıktı", "Etiket", "Girdi", "Lisans"], "answer": 2, "why": "İşlenmesi için sisteme verilen veri girdidir, tahmin edilen ağaç adı ise çıktıdır." },
+    { "question": "Yalnızca beyaz kedi fotoğraflarıyla eğitilen bir sistem siyah kediyi tanıyamadı. Verideki eksiklik nedir?", "options": ["Çeşitlilik", "Dosya adı", "Ses kalitesi", "Yazı tipi"], "answer": 0, "why": "Örnekler farklı renkleri içermediği için sistem kedilerin siyah da olabileceğini öğrenmemiştir." },
+    { "question": "Bir fotoğrafın yanına “otobüs” yazmaya ne ad verilir?", "options": ["Sıkıştırma", "Sıralama", "Yedekleme", "Etiketleme"], "answer": 3, "why": "Etiket, verinin ne olduğunu sisteme bildirir." },
+    { "question": "Veri kümesinde bir elmanın ağırlığı 9000 gram yazılmış. İlk yapılması gereken nedir?", "options": ["Bütün veri kümesini silmek", "Kaynağa dönüp değeri kontrol etmek", "Etiketi karpuz olarak değiştirmek", "Hatayı görmezden gelmek"], "answer": 1, "why": "Değer imkânsız görünür, doğrusu ancak kaynağa ya da ölçüme dönülerek bulunur." },
+    { "question": "Sınıfta yapılacak bir veri toplama çalışmasında hangi bilgiye gerek yoktur?", "options": ["Öğrencilerin telefon numaraları", "Ölçümün yapıldığı tarih", "Ölçülen değer", "Ölçünün birimi"], "answer": 0, "why": "Telefon numarası kişisel veridir ve çalışmanın sorusuna cevap vermez, toplanmamalıdır." },
+    { "question": "Yapay zekâya verilen örneklerin etiketleri yanlışsa en olası sonuç nedir?", "options": ["Sistem yanlışları kendiliğinden fark edip düzeltir", "Ekranın çözünürlüğü düşer", "Sistem yanlış eşleştirmeyi öğrenir", "Veriler otomatik olarak silinir"], "answer": 2, "why": "Sistem doğru cevabı etiketlerden öğrenir, etiket yanlışsa öğrendiği düzen de bozulur." }
+  ]
+}

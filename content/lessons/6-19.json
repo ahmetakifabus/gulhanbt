@@ -1,0 +1,184 @@
+{
+  "summary": "Scratch'e geri dönüyoruz. Ekranı tanıyor, blokların şeklini okuyor ve baştan sona sırayla çalışan ilk animasyonu kuruyoruz.",
+  "goals": [
+    "Scratch ekranındaki bölümleri ve ne işe yaradıklarını söylersin.",
+    "Bir bloğun şekline bakıp nereye takılacağını anlarsın.",
+    "Başlangıç ayarı olan, sırayla çalışan kısa bir animasyon kurarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Ekranı yeniden tanı",
+      "body": [
+        "Scratch, **blok tabanlı** bir programlama ortamıdır. Komutları klavyeyle yazmak yerine blokları sürükleyip birbirine takarsın. Bu yüzden yazım hatası yapmazsın, ama blokları yanlış sıraya koyabilirsin.",
+        {
+          "table": {
+            "head": ["Bölüm", "Ne işe yarar?"],
+            "rows": [
+              [
+                "Blok paleti",
+                "Bloklar burada renklerine göre gruplanır: Hareket, Görünüm, Ses, Olaylar, Kontrol, Algılama, Operatörler, Değişkenler, Bloklarım."
+              ],
+              ["Kod alanı", "Blokları buraya sürükler ve birleştirirsin."],
+              ["Sahne", "Programın sonucunu burada görürsün."],
+              [
+                "Kukla listesi",
+                "Projedeki karakterler ve nesneler burada durur. Her birine **kukla** denir."
+              ],
+              ["Sekmeler", "`Kod`, `Kostümler` ve `Sesler` arasında geçiş yaparsın."]
+            ]
+          }
+        },
+        "Her kuklanın kendi kodu vardır. Kod eklemeden önce kukla listesinde doğru kuklanın seçili olduğuna bak.",
+        {
+          "note": "Çalışmanı `Dosya` menüsündeki `Bilgisayarına kaydet` ile saklarsın. Proje dosyasının uzantısı `.sb3` olur. Açmak için aynı menüdeki `Bilgisayarından yükle` seçilir."
+        }
+      ]
+    },
+    {
+      "heading": "Blokların şekli ne anlatır?",
+      "body": [
+        "Yapboz parçaları gibi, bloklar da yalnızca uydukları yere takılır. Şekli tanırsan bloğun görevini de tahmin edersin.",
+        {
+          "table": {
+            "head": ["Şekil", "Görevi", "Örnek"],
+            "rows": [
+              [
+                "Üstü yuvarlak (şapka blok)",
+                "Kodu başlatır, üstüne blok takılmaz",
+                "`yeşil bayrağa tıklandığında`"
+              ],
+              ["Üstü girintili, altı çıkıntılı", "Bir komut verir", "`10 adım git`"],
+              ["İçi boş, C biçiminde", "İçine aldığı blokları yönetir", "`10 defa tekrarla`"],
+              ["Oval", "Bir değer bildirir", "`x konumu`"],
+              ["Altıgen", "Doğru ya da yanlış cevabını verir", "`[kenar] e değiyor mu?`"]
+            ]
+          }
+        },
+        "Oval ve altıgen bloklar tek başına bir iş yapmaz. Başka bir bloğun boşluğuna yerleşirler. Örneğin altıgen blok, `eğer ... ise` bloğundaki altıgen boşluğa girer."
+      ]
+    },
+    {
+      "heading": "Sırayla çalışan ilk program",
+      "body": [
+        "Bloklar **yukarıdan aşağıya**, birer birer çalışır. Buna doğrusal akış denir. Aşağıdaki kod Kedi kuklasına ait:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "motion", "text": "x: -180 y: -60 konumuna git"},
+            {"kind": "looks", "text": "2 saniye boyunca [Günaydın] de"},
+            {"kind": "motion", "text": "2 saniyede x: 0 y: -60 konumuna git"},
+            {"kind": "looks", "text": "2 saniye boyunca [Ders başlıyor.] de"},
+            {"kind": "motion", "text": "1 saniyede x: 180 y: -60 konumuna git"}
+          ]
+        },
+        "Kedi önce sahnenin soluna geçer ve konuşur. Konuşma bitmeden yürümez, çünkü sıradaki blok önceki bitince başlar. Bütün program 2 + 2 + 2 + 1 = **7 saniye** sürer.",
+        {
+          "note": "Köşeli ayraç içindeki yazı, blokta menüden seçilen ya da kutuya yazılan değerdir. Scratch boşluktan sonraki eki ayrı yazar, bu yüzden ekranda `[Elma] e git` gibi yazılar görürsün. Yeşil bayrak da blokta resim olarak durur."
+        }
+      ]
+    },
+    {
+      "heading": "Başlangıç ayarını unutma",
+      "body": [
+        "Scratch, program bitince kuklayı eski yerine kendiliğinden götürmez. Şu koda bak:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "motion", "text": "100 adım git"}
+          ]
+        },
+        "Kedi sahnenin ortasında ve sağa bakıyorsa ilk çalıştırmada x: 100 noktasına gider. İkinci çalıştırmada oradan devam eder ve x: 200 olur. Program aynı, sonuç farklıdır.",
+        "Çözüm, kodun en başına **başlangıç ayarı** koymaktır:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "motion", "text": "x: 0 y: 0 konumuna git"},
+            {"kind": "motion", "text": "90 yönüne dön"},
+            {"kind": "looks", "text": "boyutu % 100 yap"},
+            {"kind": "looks", "text": "göster"},
+            {"kind": "motion", "text": "100 adım git"}
+          ]
+        },
+        "Artık bayrağa kaç kez basarsan bas, kedi aynı yerden, aynı büyüklükte ve görünür hâlde başlar."
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Kukla", "meaning": "Sahnede görünen ve kendi kodu olan karakter ya da nesne."},
+    {"term": "Sahne", "meaning": "Programın sonucunun göründüğü alan."},
+    {"term": "Şapka blok", "meaning": "Bir kod dizisini başlatan, üstüne blok takılmayan blok."},
+    {"term": "Doğrusal akış", "meaning": "Blokların yukarıdan aşağıya, birer birer çalışması."},
+    {
+      "term": "Başlangıç ayarı",
+      "meaning": "Program her çalıştığında kuklanın yerini, yönünü ve görünüşünü aynı hâle getiren bloklar."
+    }
+  ],
+  "activity": {
+    "title": "Yedi saniyelik günaydın",
+    "duration": "35 dakika",
+    "materials": ["Scratch 3 kurulu bilgisayar", "kâğıt", "kalem"],
+    "steps": [
+      "Scratch'i aç, kedi kuklasını seç. Yukarıdaki yedi saniyelik animasyonu kur ve çalıştır.",
+      "Kodu çalıştırmadan önce kâğıda tahminini yaz: Kedi 3. saniyede ne yapıyor olacak?",
+      "`Bir Kukla Seç` düğmesiyle ikinci bir kukla ekle. Ona da başlangıç ayarı ve en az üç komut ver.",
+      "Bayrağa art arda üç kez bas. Kuklalar her seferinde aynı yerden başlıyor mu? Başlamıyorsa eksik ayarı ekle.",
+      "Yanındaki arkadaşının kodunu sesli oku ve ne olacağını tahmin et. Sonra birlikte çalıştırın.",
+      "Projeni `Dosya` menüsünden bilgisayara kaydet. Dosya adına kendi adını değil, konuyu yaz: `gunaydin.sb3` gibi."
+    ]
+  },
+  "worksheet": [
+    "Sahne, kod alanı ve blok paletinin görevlerini birer cümleyle yaz.",
+    "Altıgen bir blok hangi bilgiyi verir? Nereye takılır? Bir örnek yaz.",
+    "Bir kukla 3 saniye konuşuyor, 2 saniyede yer değiştiriyor, sonra 1 saniye daha konuşuyor. Program kaç saniye sürer? Nasıl buldun?",
+    "Arkadaşının kuklası program her çalıştığında biraz daha sağdan başlıyor. Nedenini ve çözümü yaz.",
+    "Okula gelişini anlatan altı bloklu bir animasyonun bloklarını sırayla yaz."
+  ],
+  "quiz": [
+    {
+      "question": "Scratch'te bir karakterin rengini ve çizimini değiştirmek istiyorsun. Hangi sekmeyi açarsın?",
+      "options": ["Kod", "Kostümler", "Sesler", "Olaylar"],
+      "answer": 1,
+      "why": "Karakterin görünüşü Kostümler sekmesinde düzenlenir. Olaylar ise bir sekme değil, blok grubudur."
+    },
+    {
+      "question": "Üstü yuvarlak olan şapka blokların görevi nedir?",
+      "options": ["Altındaki kodu başlatmak", "Kuklanın şapkasını çizmek", "Programı durdurmak", "İki sayıyı toplamak"],
+      "answer": 0,
+      "why": "Şapka bloklar bir olayı bekler ve olay gerçekleşince altındaki diziyi başlatır."
+    },
+    {
+      "question": "Bir kukla 2 saniye konuşuyor, sonra 3 saniyede kapıya gidiyor, sonra 1 saniye daha konuşuyor. Bloklar tek dizide alt alta. Program kaç saniye sürer?",
+      "options": ["3 saniye", "5 saniye", "6 saniye", "1 saniye"],
+      "answer": 2,
+      "why": "Tek dizideki bloklar birbirini bekler, bu yüzden süreler toplanır: 2 + 3 + 1 = 6."
+    },
+    {
+      "question": "Bir kukla program her çalıştığında bir öncekinin bittiği yerden başlıyor. Kodun başına ne eklemek gerekir?",
+      "options": [
+        "Bir ses çalma bloğu",
+        "Bir saniye bekle bloğu",
+        "Yeni bir kukla ekle bloğu",
+        "Belirli bir konuma git bloğu"
+      ],
+      "answer": 3,
+      "why": "Scratch kuklayı kendiliğinden eski yerine götürmez, başlangıç konumunu sen vermelisin."
+    },
+    {
+      "question": "`eğer ... ise` bloğundaki altıgen boşluğa hangisi yerleşir?",
+      "options": ["10 adım git", "[kenar] e değiyor mu?", "x konumu", "yeşil bayrağa tıklandığında"],
+      "answer": 1,
+      "why": "Altıgen boşluk doğru ya da yanlış cevabı veren blokları alır. Değiyor mu bloğu böyle bir bloktur."
+    },
+    {
+      "question": "Scratch'te kod ekledin ama yanlış karakter hareket etti. En olası neden hangisidir?",
+      "options": [
+        "Sahne tam ekran olarak açılmıştır.",
+        "Bilgisayarın saati yanlıştır.",
+        "Kod başka bir kuklaya eklenmiştir.",
+        "Proje kaydedilmemiştir."
+      ],
+      "answer": 2,
+      "why": "Her kuklanın kodu ayrıdır. Kod, eklendiği sırada seçili olan kuklaya ait olur."
+    }
+  ]
+}

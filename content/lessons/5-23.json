@@ -1,0 +1,116 @@
+{
+  "summary": "Bir problemi çözmek onu doğru anlatmakla başlar. Günlük hayattan problemler seçiyor, girdilerini ve çıktılarını buluyoruz.",
+  "goals": [
+    "Günlük hayatta karşılaştığın bir problemi açık ve tek cümleyle yazarsın.",
+    "Bir problemin girdilerini, işlemini ve çıktısını ayırt edersin.",
+    "Birkaç çözüm yolunu karşılaştırıp uygun olanı nedeniyle seçersin."
+  ],
+  "sections": [
+    {
+      "heading": "Problemi açık yaz",
+      "body": [
+        "Problem, bulunduğun durum ile istediğin durum arasındaki farktır. Matematik sorusu da problemdir, sabah servisi kaçırmak da.",
+        "“Sabahlar çok kötü” bir problem cümlesi değildir. Neyin kötü olduğu, ne istediğin belli olmaz. Üç bilgiyi eklediğinde problem netleşir:",
+        {
+          "table": {
+            "head": ["Sor", "Örnek cevap"],
+            "rows": [
+              ["Şu an ne oluyor?", "Haftada iki gün servisi kaçırıyorum"],
+              ["Ne olmasını istiyorum?", "Her gün servise yetişmek"],
+              ["Neyi değiştirebilirim?", "Uyanma saatimi, çantamı hazırladığım zamanı"]
+            ]
+          }
+        },
+        "Problem cümlesi şöyle olur: “Çantamı sabah hazırladığım için haftada iki gün servisi kaçırıyorum, her gün yetişmek istiyorum.”",
+        "Büyük problemi parçalara ayırmak işi kolaylaştırır. Servise yetişme problemi üç küçük probleme bölünür: zamanında uyanmak, çantayı hazır bulmak, kahvaltıyı vaktinde bitirmek."
+      ]
+    },
+    {
+      "heading": "Girdi, işlem, çıktı",
+      "body": [
+        "Bir problemi çözerken elimizdeki bilgilere ve malzemelere **girdi**, bunlarla yaptığımıza **işlem**, sonunda elde ettiğimize **çıktı** denir. Bilgisayarın giriş ve çıkış birimlerini hatırla: Klavyeden giren bilgi işlenir, ekrana sonuç çıkar.",
+        {
+          "table": {
+            "head": ["Problem", "Girdi", "İşlem", "Çıktı"],
+            "rows": [
+              ["Dikdörtgen bahçenin çevresini bulmak", "Uzun ve kısa kenar", "Kenarları toplayıp 2 ile çarpmak", "Çevre uzunluğu"],
+              ["Kantinde para üstünü hesaplamak", "Verilen para, ürünün fiyatı", "Paradan fiyatı çıkarmak", "Para üstü"],
+              ["Ayran yapmak", "Yoğurt, su, tuz", "Karıştırmak", "Ayran"],
+              ["Dolap şifresini kontrol etmek", "Girilen şifre, doğru şifre", "İkisini karşılaştırmak", "“Açıldı” ya da “Yanlış şifre”"]
+            ]
+          }
+        },
+        { "note": "Karıştırırsan şunu dene: Girdiyi işe başlamadan önce bilmen ya da bulundurman gerekir. Çıktı ise iş bitince ortaya çıkar." }
+      ]
+    },
+    {
+      "heading": "Gereksiz ve eksik bilgi",
+      "body": [
+        "Bir problemde anlatılan her bilgi girdi değildir. Şu durumu oku:",
+        "“24 kişilik sınıf müzeye gidecek. Otobüs mavi. Bilet kişi başı 50 lira. Gezi saat 9'da başlıyor. Biletler için toplam kaç lira gerekir?”",
+        {
+          "list": [
+            "Gereken girdiler: öğrenci sayısı (24) ve bilet fiyatı (50 lira).",
+            "Bu soru için gereksiz bilgiler: otobüsün rengi, gezinin saati.",
+            "İşlem: 24 × 50.",
+            "Çıktı: 1200 lira."
+          ]
+        },
+        "Bazen de bilgi eksiktir. “Defterlerin toplam fiyatı ne kadar?” sorusunda defter sayısı ya da fiyatı verilmemişse problem çözülemez. Önce eksik girdiyi bulmak gerekir."
+      ]
+    },
+    {
+      "heading": "Çözüm yollarını karşılaştır",
+      "body": [
+        "Bir problemin çoğu zaman birden fazla çözümü vardır. Aklına gelen ilk fikre yapışmak yerine birkaç yol yaz, sonra karşılaştır.",
+        "Problem: “Çantam çok ağır olduğu için omzum ağrıyor, daha hafif taşımak istiyorum.”",
+        {
+          "table": {
+            "head": ["Çözüm", "Güçlü yanı", "Zayıf yanı"],
+            "rows": [
+              ["Tekerlekli çanta almak", "Omza yük binmez", "Para gerekir, merdivende zordur"],
+              ["Çantayı her akşam ders programına göre hazırlamak", "Bedava, hemen başlanır", "Her gün birkaç dakika ister"],
+              ["Bütün kitapları okulda bırakmak", "Çanta çok hafifler", "Evde ödev yapılamaz"]
+            ]
+          }
+        },
+        "Burada ikinci yol mantıklıdır: para istemez, yarın başlanabilir ve ödevi engellemez. Çözüm seçerken maliyete, süreye ve başka bir soruna yol açıp açmadığına bak."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Problem", "meaning": "Bulunduğun durum ile olmasını istediğin durum arasındaki, çözülmesi gereken fark." },
+    { "term": "Girdi", "meaning": "Çözüme başlamadan önce gereken bilgi ya da malzeme." },
+    { "term": "İşlem", "meaning": "Girdiyi çıktıya dönüştürmek için yapılan iş." },
+    { "term": "Çıktı", "meaning": "İşlem bitince elde edilen sonuç." }
+  ],
+  "activity": {
+    "title": "Okulun problem avcıları",
+    "duration": "35 dakika",
+    "materials": ["küçük not kâğıtları", "kalem", "büyük boy kâğıt"],
+    "steps": [
+      "Okulda ya da okul yolunda karşılaştığın bir problemi not kâğıdına tek cümleyle yaz. Kişi adı verme.",
+      "Beş kişilik gruplar kurun, kâğıtları okuyun ve üzerinde çalışacağınız bir problem seçin.",
+      "Problemi üç soruyla netleştirin: Şu an ne oluyor? Ne olmasını istiyoruz? Neyi değiştirebiliriz?",
+      "Büyük kâğıda üç sütun çizin: girdi, işlem, çıktı. Probleminiz için doldurun.",
+      "En az üç çözüm yazın. Her birinin bir güçlü, bir zayıf yanını bulun ve birini seçin.",
+      "Kâğıdınızı duvara asın. Diğer grupların kâğıtlarını gezin, eksik gördüğünüz bir girdiyi not kâğıdıyla ekleyin.",
+      "Kâğıdınızı saklayın. Seçtiğiniz çözümün adımlarını gelecek hafta yazacaksınız."
+    ]
+  },
+  "worksheet": [
+    "“Odam çok kötü” cümlesini açık bir problem cümlesine dönüştür.",
+    "Tost yapmak için girdileri, işlemi ve çıktıyı yaz.",
+    "“Bir kutuda 12 kalem var, kutu kırmızı, kutunun fiyatı 60 lira. Bir kalem kaç liraya gelir?” Gereken ve gereksiz bilgileri ayır, sonucu bul.",
+    "“Sinemaya kaçta varırız?” sorusunu çözmek için hangi girdilere ihtiyacın var? En az iki tane yaz.",
+    "Yemekhane sırası çok uzuyor. İki çözüm öner, birini seç ve nedenini yaz."
+  ],
+  "quiz": [
+    { "question": "Aşağıdakilerden hangisi en açık yazılmış problem cümlesidir?", "options": ["Teneffüsler bu yıl nedense hiç güzel geçmiyor.", "Sıra uzun olduğu için teneffüste yemeğim yarım kalıyor.", "Okulda bir an önce bazı şeyler değişmeli.", "Kantin, okulun giriş katında merdivenin yanındadır."], "answer": 1, "why": "Bu cümle neyin yaşandığını ve nedenini söylüyor, neyin düzelmesi gerektiği anlaşılıyor." },
+    { "question": "Para üstünü hesaplayan bir programın girdileri hangileridir?", "options": ["Para üstü ve müşterinin adı", "Yalnızca para üstü", "Kasanın rengi ve yeri", "Verilen para ve ürünün fiyatı"], "answer": 3, "why": "Hesaba başlamak için bu iki sayı bilinmelidir. Para üstü ise işlemin sonunda çıkar." },
+    { "question": "Limonata yaparken bardaktaki hazır limonata neye karşılık gelir?", "options": ["Çıktı", "Girdi", "İşlem", "Problem"], "answer": 0, "why": "Limon, su ve şeker girdidir, karıştırmak işlemdir, elde edilen limonata çıktıdır." },
+    { "question": "“18 öğrenciye 3'er kalem dağıtılacak. Kalemler mavi. Kaç kalem gerekir?” Bu problemde gereksiz bilgi hangisidir?", "options": ["Öğrenci sayısı", "Kişi başına düşen kalem sayısı", "Kalemlerin rengi", "Kaç kalem gerektiğinin sorulması"], "answer": 2, "why": "Sonuç 18 × 3 ile bulunur, kalemin rengi bu hesabı değiştirmez." },
+    { "question": "“5 defterin toplam fiyatı nedir?” sorusunu çözebilmek için hangi girdi eksiktir?", "options": ["Defterlerin sayısı", "Bir defterin fiyatı", "Defterlerin kapak resmi", "Defterlerin toplam fiyatı"], "answer": 1, "why": "Defter sayısı verilmiş, toplam fiyat ise aranan çıktıdır. Hesap için bir defterin fiyatı gerekir." },
+    { "question": "Bir problem için üç çözüm yazdın. Birini seçerken en doğru yol hangisidir?", "options": ["Aklına ilk gelen çözümü seçmek", "Yazması en uzun süren çözümü seçmek", "Çözümleri karşılaştırmadan kura çekmek", "Maliyetine, süresine ve yan etkisine bakmak"], "answer": 3, "why": "İyi bir çözüm uygulanabilir olmalı ve yeni bir sorun çıkarmamalıdır, bunu karşılaştırarak anlarız." }
+  ]
+}

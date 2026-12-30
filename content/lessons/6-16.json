@@ -1,0 +1,131 @@
+{
+  "summary": "Her işe yapay zekâ gerekmez, her yapay zekâ aracı da her işe uymaz. Araçları uygunluk, verimlilik, doğruluk ve güvenlik açısından karşılaştırıp seçiyoruz.",
+  "goals": [
+    "Bir iş için yapay zekâ gerekip gerekmediğine karar verirsin.",
+    "Araçları dört ölçüte göre puanlayıp seçimini gerekçelendirirsin.",
+    "Yapay zekâ yanıldığında sorumluluğun kimlerde olabileceğini tartışırsın."
+  ],
+  "sections": [
+    {
+      "heading": "Önce iş, sonra araç",
+      "body": [
+        "“Şu aracı nerede kullansam?” diye başlamak seni yanlış yere götürebilir. Doğru soru “Ne yapmam gerekiyor?” sorusudur. Bazı işleri basit bir araç daha hızlı ve daha güvenilir yapar.",
+        {
+          "table": {
+            "head": ["İş", "Uygun araç", "Neden?"],
+            "rows": [
+              ["Beş sayının ortalamasını bulmak", "LibreOffice Calc", "Kesin sonuç gerekir, formül yeter"],
+              ["Bir sözcüğün yazılışına bakmak", "TDK sözlüğü", "Resmî ve kısa cevap verir"],
+              ["Bilinmeyen bir çiçeğin adını tahmin etmek", "Görüntü tanıma", "Fotoğraftan arama yapmak zordur"],
+              ["Yabancı dildeki tarifi anlamak", "Çeviri aracı", "Metin uzundur, genel anlam yeterlidir"],
+              ["Tiyatro için on isim fikri", "Metin üreten araç", "Tek doğru cevap yoktur, çok fikir gerekir"]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Seçimin dört ölçütü",
+      "body": [
+        {
+          "list": [
+            "**Uygunluk:** Araç istediğin işi, istediğin dilde ve biçimde yapıyor mu?",
+            "**Verimlilik:** Harcadığın süre ve emek karşılığında ne kazanıyorsun? Düzeltmesi yazmaktan uzun sürüyorsa verimli değildir.",
+            "**Doğruluk:** Aynı isteği kontrol edebileceğin bir örnekle denediğinde sonuç doğru mu?",
+            "**Güvenlik:** Yaş sınırı, hesap, istenen bilgiler ve izinler uygun mu?"
+          ]
+        },
+        "Güvenlik ötekilerden farklıdır, **elemedir**. Araç çok hızlı olsa da kişisel bilgi istiyorsa ya da yaşın uygun değilse listeden çıkar.",
+        "Doğruluğu ölçmek için cevabını zaten bildiğin bir soruyla başla. Bildiğin konuda hata yapan araca, bilmediğin konuda daha dikkatli yaklaşırsın."
+      ]
+    },
+    {
+      "heading": "Karar akışı",
+      "body": [
+        "Bir araç seçerken şu akışı izleyebilirsin:",
+        {
+          "flow": [
+            { "shape": "start", "text": "Başla" },
+            { "shape": "input", "text": "Yapılacak işi yaz" },
+            { "shape": "decision", "text": "Basit bir araç yeter mi?", "yes": "Sözlük, hesap tablosu ya da arama kullan ve bitir.", "no": "Bir sonraki adıma geç." },
+            { "shape": "process", "text": "İşe uygun iki yapay zekâ aracı belirle" },
+            { "shape": "decision", "text": "Araç güvenli ve yaşına uygun mu?", "yes": "Bir sonraki adıma geç.", "no": "Aracı listeden çıkar, başka araç ara." },
+            { "shape": "process", "text": "Bildiğin bir örnekle dene ve puanla" },
+            { "shape": "end", "text": "En uygun aracı seç, sonucu kontrol et" }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Puanlayarak karşılaştırma",
+      "body": [
+        "Okul gezisi için gelen İngilizce broşürü Türkçeye çevirecek bir grup iki yolu denemiş ve 1 ile 5 arasında puan vermiş. Puanlar örnektir:",
+        {
+          "table": {
+            "head": ["Ölçüt", "Çeviri aracı", "Metin üreten araç"],
+            "rows": [
+              ["Uygunluk", "5", "4"],
+              ["Verimlilik", "5", "3"],
+              ["Doğruluk", "4", "4"],
+              ["Toplam", "14", "11"]
+            ]
+          }
+        },
+        "Grup çeviri aracını seçmiş. Metin üreten araç broşürü çevirirken bir cümle eklemiş, bu cümleyi bulup silmek zaman almış. İş “broşürü küçüklere hikâye gibi anlat” olsaydı sonuç değişebilirdi. Puan araca değil, **o işteki araca** verilir."
+      ]
+    },
+    {
+      "heading": "Yanlış kararın sorumlusu",
+      "body": [
+        "Bir sağlık uygulaması yanlış öneri verirse ya da yüz tanıma sistemi birini başkasıyla karıştırırsa insanlar zarar görür. Yapay zekâ bir kişi değildir, özür dileyemez ve zararı ödeyemez. Sorumluluk, onu yapan ve kullanan insanlarda ve kurumlarda aranır.",
+        {
+          "table": {
+            "head": ["Kim?", "Kendine sorması gereken"],
+            "rows": [
+              ["Geliştiren şirket", "Yeterince denedim mi, sınırlarını açıkladım mı?"],
+              ["Kullanan kurum", "Son kararı bir insan denetliyor mu?"],
+              ["Kullanıcı", "Sonucu kontrol ettim mi, başkasına zarar verir mi?"],
+              ["Kural koyanlar", "Zarar göreni koruyan kurallar var mı?"]
+            ]
+          }
+        },
+        "Kimin ne kadar sorumlu olduğuna olaya bakılarak karar verilir. Sağlık, güvenlik ve adalet gibi alanlarda son sözü mutlaka yetkili bir insan söylemelidir."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Uygunluk", "meaning": "Aracın yapılacak işe, dile ve kullanıcıya uyması." },
+    { "term": "Verimlilik", "meaning": "Az zaman ve emekle istenen sonucu alabilme." },
+    { "term": "Doğruluk", "meaning": "Çıktının gerçek bilgiyle örtüşmesi." },
+    { "term": "Ölçüt", "meaning": "Karşılaştırma ve karar verme için kullanılan değerlendirme noktası." }
+  ],
+  "activity": {
+    "title": "Araç seçme kurulu",
+    "duration": "45 dakika",
+    "materials": ["kâğıt", "kalem", "isteğe bağlı olarak LibreOffice Calc", "öğretmenin tahtada göstereceği araçlar ya da kayıtlı çıktılar"],
+    "steps": [
+      "Beş altı kişilik gruplar kurun. Bir durum seçin: kütüphane için kitap özeti, geziden önce hava bilgisi, fen defteri için bitki adı, yabancı bir tarifin çevirisi.",
+      "Karar akışını izleyin. İlk soruda “basit araç yeter” çıkarsa bunu savunun, bu da doğru bir sonuçtur.",
+      "İki aday yazın. En az biri yapay zekâ kullanmayan bir yol olsun.",
+      "Öğretmen adayları kendi hesabıyla tahtada denesin ya da kayıtlı çıktıları göstersin. Siz süreyi ve hataları not edin.",
+      "Uygunluk, verimlilik ve doğruluk için 1 ile 5 arası puan verin. Güvenlik için yalnız “geçti” ya da “elendi” yazın. Toplamı isterseniz Calc'ta TOPLA ile bulun.",
+      "Son bölümde şirket, kurum, kullanıcı ve kural koyan rollerini paylaşın. “Bitki tanıma uygulaması zehirli bir bitkiye yenebilir dedi” olayında herkes kendi sorumluluğunu bir dakikada anlatsın.",
+      "Üç cümlelik rapor yazın: seçtiğimiz araç, nedeni, dikkat edilmesi gereken sınırı."
+    ]
+  },
+  "worksheet": [
+    "Yapay zekâ kullanmanın gereksiz olduğu bir iş yaz. Yerine hangi aracı kullanırsın?",
+    "Bir aracın doğruluğunu ölçmek için neden cevabını bildiğin soruyla başlarsın?",
+    "Hızlı ama konum ve kişi listeni isteyen bir uygulama buldun. Kararını dört ölçütü kullanarak açıkla.",
+    "Yapay zekâ bir öğrencinin notunu yanlış hesapladı. Kimler ne yapmalıydı? İki kişi ya da kurum için yaz.",
+    "Son kullandığın bir uygulamayı uygunluk, verimlilik ve doğruluk için puanla. Puanlarını birer cümleyle açıkla."
+  ],
+  "quiz": [
+    { "question": "Yirmi öğrencinin notlarının ortalamasını hatasız bulmak için en uygun yol hangisidir?", "options": ["Görsel üretme aracına tarif yazmak", "Öneri sistemine sormak", "Konuşma tanımayla notları okumak", "Tablolama programında formül yazmak"], "answer": 3, "why": "Kesin hesap gereken işte formül hızlı, denetlenebilir ve güvenilirdir." },
+    { "question": "Bir araç metni on saniyede yazıyor ama hatalarını düzeltmek bir saat sürüyor. Hangi ölçütte zayıftır?", "options": ["Verimlilik", "Renk uyumu", "Dosya uzantısı", "Ekran boyutu"], "answer": 0, "why": "Verimlilik yalnız üretim süresine değil, sonucu kullanılır hâle getirmek için harcanan toplam emeğe bakar." },
+    { "question": "Çok beğenilen bir araç öğrencinin yaşına uygun değil ve kimlik bilgisi istiyor. Ne yapılmalıdır?", "options": ["Doğum yılı değiştirilip kullanılmalı", "Yalnız bir kez denenip silinmeli", "Araç elenip güvenli başka bir yol aranmalı", "Arkadaşın bilgileriyle açılmalı"], "answer": 2, "why": "Güvenlik ve yaş uygunluğu eleme ölçütüdür, sağlanmıyorsa öteki özelliklere bakılmaz." },
+    { "question": "Yeni bir yapay zekâ aracının doğruluğunu denemek için en iyi başlangıç hangisidir?", "options": ["Reklamındaki yorumları okumak", "Cevabını bildiğin bir soru sormak", "Hiç bilmediğin bir konuyu sormak", "Aracın logosunu incelemek"], "answer": 1, "why": "Doğru cevabı bilirsen aracın hatasını hemen fark edersin." },
+    { "question": "Bir hastane yapay zekânın önerisini kullanıyor. Hastaların güvenliği için en doğru uygulama hangisidir?", "options": ["Öneriyi hekimin değerlendirip karar vermesi", "Önerinin kontrol edilmeden uygulanması", "Kararı hastanın telefonunun vermesi", "Yanlışların kimseye bildirilmemesi"], "answer": 0, "why": "Sağlıkta yanlışın sonucu ağırdır, bu yüzden son kararı yetkili bir insan vermelidir." },
+    { "question": "Çeviri işinde yüksek puan alan araç, hikâye yazma işinde düşük puan aldı. Bundan ne anlaşılır?", "options": ["Araç bozulmuştur", "Puanlama her zaman gereksizdir", "Bütün araçlar aynı işi yapar", "Başarı yapılan işe göre değişir"], "answer": 3, "why": "Uygunluk işe bağlıdır, bir araç bir işte güçlü, başka bir işte zayıf olabilir." }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Yapay zekâ ödevini yaparsa kim öğrenmiş olur?",
+  "date": "2026-12-30",
+  "summary": "Sohbet robotları işe yarar, ama emin bir dille yanlış da söyler. Ödevde kullanırken nerede durmalı?",
+  "sections": [
+    { "body": [
+      "Bir sohbet robotuna soru yazınca birkaç saniyede düzgün bir metin gelir. Metnin düzgün olması doğru olduğu anlamına gelmez. Bu programlar, öğrendikleri örneklere bakarak sıradaki uygun kelimeyi seçer. Bilmediği yerde susmak yerine uydurabilir."
+    ] },
+    { "heading": "Yardım mı, kopya mı?", "body": [
+      { "table": { "head": ["Bu yardım", "Bu kopya"], "rows": [
+        ["Anlamadığın konuyu daha basit anlatmasını istemek", "Ödevi yazdırıp adını yazmak"],
+        ["Kendi yazdığın metindeki yazım yanlışlarını sormak", "Metnin tamamını yeniden yazdırmak"],
+        ["Sınavdan önce sana soru sormasını istemek", "Soruların cevabını alıp geçmek"]
+      ] } },
+      "Ayırmanın kolay yolu şu: Bilgisayarı kapatınca konuyu bir arkadaşına anlatabiliyor musun? Anlatamıyorsan ödevi sen yapmamışsındır."
+    ] },
+    { "heading": "Kullanacaksan", "body": [
+      { "steps": [
+        "Uygulamanın yaş sınırına bak. Çoğunda on üç yaş altı için sınır vardır. Ailenle ya da öğretmeninle birlikte kullan.",
+        "Adını, okulunu, fotoğrafını ve başkalarının bilgilerini yazma.",
+        "Verdiği bilgiyi ders kitabından ya da güvenilir bir siteden doğrula.",
+        "Yararlandıysan öğretmenine söyle. Kaynak göstermek dürüstlüktür."
+      ] }
+    ] }
+  ]
+}

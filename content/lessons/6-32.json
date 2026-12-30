@@ -1,0 +1,185 @@
+{
+  "summary": "Yılın son projesi yapay zekâ destekli bir ürün. Yapay zekâ gerektiren bir problem buluyor, ürünün gereksinimlerini yazıyoruz.",
+  "goals": [
+    "Bir işin kuralla mı, yapay zekâyla mı daha iyi çözüleceğine karar verirsin.",
+    "Problemi kullanıcı, girdi, karar ve çıktı olarak tarif edersin.",
+    "Ürünün gereksinimlerini denenebilir cümlelerle yazarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Kural yeter mi, model mi gerekir?",
+      "body": [
+        "Bugüne kadar yazdığın programlarda kararları sen verdin: `eğer su > 9 ise`. Bazı işlerde ise kuralı yazmak çok zordur. Bir fotoğrafta kedi olup olmadığını hangi `eğer` bloklarıyla anlatırdın? Kedi yandan, uzaktan ya da karanlıkta görünebilir.",
+        "Böyle işlerde programa çok sayıda örnek gösterilir. Program örneklerdeki ortak özellikleri çıkarır. Bu öğrenmenin sonucunda oluşan şeye **model** denir.",
+        {
+          "table": {
+            "head": ["İş", "Uygun yol", "Neden?"],
+            "rows": [
+              ["Sınav notlarının ortalamasını bulmak", "Kural", "Formülü belli"],
+              ["Resimdeki trafik işaretini tanımak", "Yapay zekâ modeli", "Işık, açı ve uzaklık değişiyor"],
+              ["Kapıyı saat 17.00'de kilitlemek", "Kural", "Tek bir karşılaştırma yeter"],
+              ["Söylenen komutu yazıya çevirmek", "Yapay zekâ modeli", "Herkesin sesi ve söyleyişi farklı"]
+            ]
+          }
+        },
+        {
+          "note": "Yapay zekâ kullanmak bir ürünü kendiliğinden iyi yapmaz. Basit bir kural işi çözüyorsa kural daha hızlıdır ve neden o sonucu verdiği kolayca görülür."
+        }
+      ]
+    },
+    {
+      "heading": "Fikirden ürün tarifine",
+      "body": [
+        "Bir ürün fikrini beş soruyla açık hâle getir. Örnek projemiz trafik işareti tanıyan bir **Trafik İşareti Yardımcısı**:",
+        {
+          "table": {
+            "head": ["Soru", "Trafik İşareti Yardımcısı"],
+            "rows": [
+              ["Problem ne?", "Küçük öğrenciler bazı trafik işaretlerinin anlamını karıştırıyor."],
+              ["Kullanıcı kim?", "Trafik konusunu işleyen ilkokul öğrencileri"],
+              ["Girdi ne?", "Kameraya tutulan işaret kartı"],
+              ["Karar ne?", "Karttaki işaret hangisi?"],
+              ["Çıktı ne?", "İşaretin adı ve bir cümlelik anlamı"]
+            ]
+          }
+        },
+        "Bu ürün sınıfta kart tanımak için tasarlanıyor. Gerçek trafikte yol göstermek için kullanılamaz, çünkü orada bir yanlış insanlara zarar verebilir."
+      ]
+    },
+    {
+      "heading": "Gereksinimleri yaz",
+      "body": [
+        "**Gereksinim**, ürünün ne yapması gerektiğini söyleyen cümledir. \"İyi çalışsın\" denenemez. \"15 kart denemesinin en az 12'sini doğru bilsin\" denenebilir.",
+        {
+          "list": [
+            "**Tanıma:** Dur, yol ver ve okul geçidi işaretlerini ayırt etsin.",
+            "**Doğruluk:** 15 kart denemesinin en az 12'sini doğru bilsin.",
+            "**Belirsizlik:** Emin olmadığında tahmin söylemek yerine kullanıcıdan yardım istesin.",
+            "**Kullanım:** İlk kez kullanan biri açıklamayı okuyup tek başına başlayabilsin.",
+            "**Gizlilik:** Kart dışında bir görüntü gerekmesin, insan yüzü kullanılmasın, görüntü kaydedilmesin."
+          ]
+        },
+        "Gereksinimleri oyun projende yaptığın gibi iki gruba ayır: olmazsa olmaz ve zaman kalırsa. Sesli okuma bu üründe zaman kalırsa listesindedir."
+      ]
+    },
+    {
+      "heading": "Scratch tek başına neyi yapabilir?",
+      "body": [
+        "Standart Scratch'te resim sınıflandıran bir blok yoktur. Video Algılama eklentisi kameradaki **hareketi** ölçer, ama karttaki işaretin ne olduğunu söylemez. Bu nedenle ürünü iki yoldan biriyle yapacağız:",
+        {
+          "table": {
+            "head": ["", "A yolu: eklentili ortam", "B yolu: standart Scratch"],
+            "rows": [
+              [
+                "Ne gerekir?",
+                "Yapay zekâ eklentisi olan Scratch tabanlı ortam ve eğitilmiş model",
+                "Yalnızca Scratch 3"
+              ],
+              [
+                "Karar nasıl verilir?",
+                "Model resme bakıp tahmin eder",
+                "Program şekli, rengi ve sembolü kullanıcıya sorar"
+              ],
+              ["İnternet", "Çoğu araçta gerekir", "Gerekmez"],
+              ["Yapay zekâ var mı?", "Var", "Yok, kararlar elle yazılmış kurallardır"]
+            ]
+          }
+        },
+        "Hangi yolu seçeceğinizi okulun olanaklarına göre öğretmenin belirler. B yolunda yapay zekâ kullanılmaz, bunu sunumda da açıkça söylersin. Yine de ürünün bilgi toplama, karar ve sonuç bölümleri aynı mantıkla kurulur."
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Model", "meaning": "Örneklerden öğrenerek yeni bir girdi için tahmin üreten program parçası."},
+    {"term": "Gereksinim", "meaning": "Ürünün ne yapması gerektiğini anlatan, denenebilir cümle."},
+    {
+      "term": "Sınıflandırma",
+      "meaning": "Bir girdinin önceden belirlenmiş gruplardan hangisine ait olduğuna karar verme."
+    },
+    {"term": "Kullanıcı", "meaning": "Ürünü kullanacak kişi."},
+    {"term": "Eklenti", "meaning": "Programlama ortamına yeni bloklar kazandıran ek parça."}
+  ],
+  "activity": {
+    "title": "Ürün fikri kartı",
+    "duration": "40 dakika",
+    "materials": ["A4 kâğıt", "kalem", "yapışkan not kâğıtları"],
+    "steps": [
+      "Üç ya da dört kişilik gruplar kurun. Beş dakika boyunca okulda ve evde gördüğünüz küçük problemleri notlara yazın.",
+      "Her notun yanına K (kural yeter) ya da M (model gerekir) yazın. Gerekçenizi birbirinize anlatın.",
+      "M yazılı problemlerden, sınıfta kartlarla ya da nesnelerle denenebilecek birini seçin. Yüz tanıma ve sağlık kararı gibi konuları seçmeyin.",
+      "A4 kâğıda beş soruluk ürün tarifini yazın: problem, kullanıcı, girdi, karar, çıktı.",
+      "En az dört gereksinim yazın. Birinde sayı, birinde gizlilik kuralı bulunsun.",
+      "Kartınızı başka bir grupla değiştirin. Denenemeyecek kadar belirsiz gereksinimlerin altını çizip geri verin."
+    ]
+  },
+  "worksheet": [
+    "Kuralla çözülen iki iş, model gerektiren iki iş yaz ve nedenlerini belirt.",
+    "Meyveleri tanıyan bir ürün için kullanıcı, girdi, karar ve çıktıyı yaz.",
+    "\"Ürün hızlı ve güzel olsun\" cümlesini denenebilir iki gereksinime çevir.",
+    "Trafik İşareti Yardımcısı neden gerçek trafikte kullanılmamalı?",
+    "Standart Scratch ile yapılan soru soran sürüme neden yapay zekâ denemez?"
+  ],
+  "quiz": [
+    {
+      "question": "Aşağıdaki işlerden hangisi için yapay zekâ modeli gerçekten gereklidir?",
+      "options": [
+        "İki sayının büyüğünü bulmak",
+        "Fotoğraftaki kuşun türünü bulmak",
+        "Zili her gün aynı saatte çalmak",
+        "Alışverişin toplamını hesaplamak"
+      ],
+      "answer": 1,
+      "why": "Kuşun görünüşü ışığa ve açıya göre değişir, tek tek kural yazmak çok zordur."
+    },
+    {
+      "question": "Hangisi denenebilir bir gereksinimdir?",
+      "options": [
+        "Ürün herkesin hoşuna gidecek kadar güzel olsun.",
+        "Çok akıllı ve becerikli bir program olsun.",
+        "Mümkün olduğu kadar iyi çalışsın.",
+        "10 denemenin en az 8'ini doğru bilsin."
+      ],
+      "answer": 3,
+      "why": "Sayı içeren gereksinim denenip sonucu ölçülebilir."
+    },
+    {
+      "question": "Standart Scratch'teki Video Algılama eklentisi neyi ölçer?",
+      "options": [
+        "Görüntüdeki hareketi",
+        "Karttaki yazının anlamını",
+        "Resimdeki işaretin adını",
+        "Odadaki kişi sayısını"
+      ],
+      "answer": 0,
+      "why": "Bu eklenti hareketin miktarını ve yönünü verir, nesnenin ne olduğunu söylemez."
+    },
+    {
+      "question": "Bir program kullanıcıya şekil ve renk sorup `eğer` bloklarıyla sonucu söylüyor. Bu program için hangisi doğrudur?",
+      "options": [
+        "Fotoğraflardan kendi kendine öğrenir.",
+        "Her kullanımda yeni bir model eğitir.",
+        "Elle yazılmış kurallarla karar verir.",
+        "Yalnızca internet varken çalışır."
+      ],
+      "answer": 2,
+      "why": "Kararların tamamı programcının yazdığı koşullardan gelir, örneklerden öğrenme yoktur."
+    },
+    {
+      "question": "Çöpleri plastik ve kâğıt diye ayıran bir üründe \"girdi\" hangisidir?",
+      "options": ["\"Bu plastik\" mesajı", "Çöpün görüntüsü", "Ürünü yapan grup", "Doğru tahmin sayısı"],
+      "answer": 1,
+      "why": "Girdi, ürünün karar vermek için aldığı bilgidir. Mesaj ise çıktıdır."
+    },
+    {
+      "question": "Bir ürün, emin olmadığı görüntü için ne yapmalıdır?",
+      "options": [
+        "En son verdiği cevabı tekrarlamalı ve devam etmeli",
+        "Rastgele bir sınıf adı seçip kesin gibi söylemeli",
+        "Kullanıcıya haber vermeden kendini kapatmalı",
+        "Emin olmadığını söyleyip yeniden göstermesini istemeli"
+      ],
+      "answer": 3,
+      "why": "Belirsizliği açıkça söylemek, yanlış bilgiyi kesinmiş gibi sunmaktan daha güvenlidir."
+    }
+  ]
+}

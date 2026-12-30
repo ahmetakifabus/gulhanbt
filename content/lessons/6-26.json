@@ -1,0 +1,321 @@
+{
+  "summary": "Program her zaman ilk seferde doğru çalışmaz. Hatayı rastgele blok değiştirerek değil, bir yöntemle bulup düzeltmeyi öğreniyoruz.",
+  "goals": [
+    "Beklenen sonuç ile gerçekleşen sonucu karşılaştırıp hatayı tarif edersin.",
+    "Kodu küçük parçalara ayırarak hatanın yerini bulursun.",
+    "Oyunlarda sık görülen hataları belirtisinden tanır ve düzeltirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Önce hatayı tarif et",
+      "body": [
+        "Programdaki yanlışa İngilizcede **bug** denir. Onu bulup düzeltmeye **hata ayıklama** (debugging) diyoruz. Scratch'te yanlış yazılmış blok olmaz, ama yanlış sıra, yanlış sayı ya da eksik blok olabilir.",
+        "\"Oyun bozuk\" demek yardımcı olmaz. İşe yarayan bir tarifte üç bilgi bulunur:",
+        {
+          "list": [
+            "**Ne yaptım?** Bayrağa bastım, sağ oku basılı tuttum.",
+            "**Ne bekliyordum?** Kedinin sağa yürümesini.",
+            "**Ne oldu?** Kedi bir kez kımıldadı ve durdu."
+          ]
+        },
+        "Bu üç cümleyi yazabiliyorsan hatayı bulmaya başlamışsın demektir."
+      ]
+    },
+    {
+      "heading": "Beş adımda hata ayıklama",
+      "body": [
+        {
+          "steps": [
+            "**Tekrarla.** Hatayı yeniden oluştur. Ne zaman çıkıyor, ne zaman çıkmıyor?",
+            "**Daralt.** Hata hangi kuklada, hangi dizide? İlgisiz dizileri bir kenara ayır.",
+            "**Tahmin et.** \"Bence koşul bir kez denetleniyor\" gibi tek bir neden yaz.",
+            "**Tek şeyi değiştir.** İki şeyi birden değiştirirsen hangisinin işe yaradığını bilemezsin.",
+            "**Yeniden dene.** Düzeldiyse başka bir şeyin bozulmadığını da kontrol et."
+          ]
+        },
+        "Scratch'te hatayı görünür yapan yollar vardır:",
+        {
+          "list": [
+            "Kod alanında bir diziye tıklarsan yalnızca o dizi çalışır. Diziden ayırdığın tek bir bloğu da tıklayıp deneyebilirsin.",
+            "Değişkenin kutucuğunu işaretlersen değerini sahnede izlersin.",
+            "Şüpheli yere `1 saniye bekle` koyarsan hızlı geçen olayı görürsün.",
+            "Bir yere `[buradayım] de` koyarsan programın oraya ulaşıp ulaşmadığını anlarsın."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sık görülen belirtiler",
+      "body": [
+        {
+          "table": {
+            "head": [
+              "Belirti",
+              "Olası neden",
+              "Denenecek çözüm"
+            ],
+            "rows": [
+              [
+                "Bir kez değince puan hızla artıyor",
+                "Değme sürdükçe koşul her turda doğru oluyor",
+                "Değince nesneyi hemen başka yere gönder"
+              ],
+              [
+                "Değince hiçbir şey olmuyor",
+                "Koşul yalnızca başta bir kez denetleniyor",
+                "Koşulu `sürekli tekrarla` içine al"
+              ],
+              [
+                "İkinci oyun yarım başlıyor",
+                "Başlangıç ayarı eksik",
+                "Değişkenleri ve konumu en başta ayarla"
+              ],
+              [
+                "Haber salınıyor ama tepki yok",
+                "Salınan ve beklenen haberin adı farklı",
+                "İki blokta aynı haberi menüden seç"
+              ],
+              [
+                "Döngü hiç bitmiyor",
+                "Bitiş koşulu hiç doğru olmuyor",
+                "Değerin izini sür, koşulu düzelt"
+              ]
+            ]
+          }
+        },
+        "İlk belirtinin kodu genellikle şöyledir. Kukla elmaya değdiği sürece puan saniyede onlarca kez artar:",
+        {
+          "blocks": [
+            {
+              "kind": "control",
+              "text": "sürekli tekrarla"
+            },
+            {
+              "kind": "control",
+              "text": "eğer ([Elma] e değiyor mu?) ise",
+              "depth": 1
+            },
+            {
+              "kind": "data",
+              "text": "[puan] i 1 kadar değiştir",
+              "depth": 2
+            }
+          ]
+        },
+        "Kodu elmanın içine yazıp değince yerini değiştirirsek her elma bir kez sayılır:",
+        {
+          "blocks": [
+            {
+              "kind": "control",
+              "text": "sürekli tekrarla"
+            },
+            {
+              "kind": "control",
+              "text": "eğer ([Kedi] e değiyor mu?) ise",
+              "depth": 1
+            },
+            {
+              "kind": "data",
+              "text": "[puan] i 1 kadar değiştir",
+              "depth": 2
+            },
+            {
+              "kind": "motion",
+              "text": "x: (-200 ile 200 arasında rastgele bir sayı seç) y: 100 konumuna git",
+              "depth": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Üç hatalı program",
+      "body": [
+        "Bu oyunda kedi, yerdeki yıldızları toplayacak. Her yıldız 1 puan. Kodda **üç hata** var. Kedinin kodu:",
+        {
+          "blocks": [
+            {
+              "kind": "event",
+              "text": "yeşil bayrağa tıklandığında"
+            },
+            {
+              "kind": "motion",
+              "text": "x: 0 y: -120 konumuna git"
+            },
+            {
+              "kind": "control",
+              "text": "sürekli tekrarla"
+            },
+            {
+              "kind": "control",
+              "text": "eğer ([sağ ok] tuşuna basıldı mı?) ise",
+              "depth": 1
+            },
+            {
+              "kind": "motion",
+              "text": "x konumunu 10 yap",
+              "depth": 2
+            },
+            {
+              "kind": "control",
+              "text": "eğer ([sol ok] tuşuna basıldı mı?) ise",
+              "depth": 1
+            },
+            {
+              "kind": "motion",
+              "text": "x konumunu -10 değiştir",
+              "depth": 2
+            }
+          ]
+        },
+        "Yıldızın kodu:",
+        {
+          "blocks": [
+            {
+              "kind": "event",
+              "text": "yeşil bayrağa tıklandığında"
+            },
+            {
+              "kind": "motion",
+              "text": "x: (-200 ile 200 arasında rastgele bir sayı seç) y: -120 konumuna git"
+            },
+            {
+              "kind": "control",
+              "text": "eğer ([Kedi] e değiyor mu?) ise"
+            },
+            {
+              "kind": "data",
+              "text": "[puan] i 1 kadar değiştir",
+              "depth": 1
+            },
+            {
+              "kind": "motion",
+              "text": "x: (-200 ile 200 arasında rastgele bir sayı seç) y: -120 konumuna git",
+              "depth": 1
+            }
+          ]
+        },
+        "Belirtiler şunlar: Kedi sağa bir türlü yürümüyor, yıldıza değince puan artmıyor, ikinci oyunda puan sıfırdan başlamıyor. Her belirti ayrı bir hataya işaret ediyor. Cevaplar sayfanın sonundaki öğretmen bölümünde. Bakmadan önce etkinlikte kendin ara."
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Hata ayıklama",
+      "meaning": "Programdaki yanlışı bulma ve düzeltme işi. İngilizcesi debugging."
+    },
+    {
+      "term": "Beklenen sonuç",
+      "meaning": "Program doğru çalışsaydı olması gereken durum."
+    },
+    {
+      "term": "Belirti",
+      "meaning": "Hatanın dışarıdan görünen etkisi."
+    },
+    {
+      "term": "Daraltma",
+      "meaning": "Hatanın olabileceği yeri adım adım küçültme."
+    },
+    {
+      "term": "Hata günlüğü",
+      "meaning": "Bulunan hataların, nedenlerinin ve çözümlerinin yazıldığı kayıt."
+    }
+  ],
+  "activity": {
+    "title": "Hata avcıları",
+    "duration": "40 dakika",
+    "materials": [
+      "Scratch 3 kurulu bilgisayar",
+      "kâğıt",
+      "kalem"
+    ],
+    "steps": [
+      "Üç hatalı programı Scratch'te aynen kur. `puan` değişkenini oluştur ve sahnede göster.",
+      "Kâğıda dört sütunlu bir hata günlüğü çiz: belirti, tahminim, yaptığım değişiklik, sonuç.",
+      "Hataları birer birer bul. Her seferinde tek bir değişiklik yap ve günlüğe yaz.",
+      "Üçünü de bulunca kontrol et: Kedi iki yöne yürüyor mu, puan artıyor mu, her oyun sıfırdan mı başlıyor?",
+      "Şimdi geçen haftalardaki projelerinden birine bilerek tek bir hata koy. Yerini söylemeden yanındaki arkadaşınla bilgisayar değiştir.",
+      "Arkadaşının hatasını bul ve ona belirti, neden, çözüm olarak üç cümleyle anlat."
+    ]
+  },
+  "worksheet": [
+    "Kötü bir hata tarifi yaz, sonra onu üç bilgiyle iyi bir tarife çevir.",
+    "Hata ararken neden her seferinde tek bir şeyi değiştirmelisin?",
+    "Üç hatalı programdaki hataların her biri için nedeni ve çözümü yaz.",
+    "Kukla düşmana bir kez değiyor ama üç canı birden gidiyor. Nedenini ve bir çözüm önerisini yaz.",
+    "Bir değişkenin değerini sahnede göstermek hata ararken nasıl yardımcı olur?"
+  ],
+  "quiz": [
+    {
+      "question": "Bir oyunda altına bir kez değince puan 1 yerine 40 artıyor. Koşul sürekli tekrarla içinde. En uygun çözüm hangisidir?",
+      "options": [
+        "Puanı her değmede 40 azaltan blok koymak",
+        "Altının boyutunu iki katına çıkarmak",
+        "Değince altını hemen başka yere göndermek",
+        "Koşulu tamamen silmek"
+      ],
+      "answer": 2,
+      "why": "Değme sürdükçe koşul her turda doğru olur. Altın yer değiştirince temas biter ve puan bir kez artar."
+    },
+    {
+      "question": "Hata ararken üç bloğu birden değiştirdin ve program düzeldi. Bu yöntemin sakıncası nedir?",
+      "options": [
+        "Scratch aynı anda üç değişikliği kaydedemez.",
+        "Hangi değişikliğin işe yaradığını bilemezsin.",
+        "Program bir daha açılmaz.",
+        "Kuklanın kostümü kendiliğinden silinir."
+      ],
+      "answer": 1,
+      "why": "Her seferinde tek şeyi değiştirirsen hatanın gerçek nedenini öğrenirsin."
+    },
+    {
+      "question": "Hangisi işe yarayan bir hata tarifidir?",
+      "options": [
+        "Oyunum bozuldu, çalışmıyor.",
+        "Kodda bir yerde sorun var galiba.",
+        "Bu proje beni çok sinirlendirdi.",
+        "Sol oka basınca kukla sağa gidiyor."
+      ],
+      "answer": 3,
+      "why": "İyi tarif, ne yapıldığını ve ne olduğunu açıkça söyler."
+    },
+    {
+      "question": "Sağ oka basınca kukla hep x: 10 noktasına gidip orada kalıyor. Kodda ne yanlıştır?",
+      "options": [
+        "Değiştir yerine yap bloğu kullanılmıştır.",
+        "Kuklanın birden fazla kostümü vardır.",
+        "Sahneye iki ayrı dekor eklenmiştir.",
+        "Bekle bloğu çok kısa seçilmiştir."
+      ],
+      "answer": 0,
+      "why": "x konumunu 10 yap bloğu her turda aynı değeri yazar. İlerlemek için değiştir bloğu gerekir."
+    },
+    {
+      "question": "Programın belirli bir koşulun içine girip girmediğini anlamak istiyorsun. En kolay yol hangisidir?",
+      "options": [
+        "Projeyi silip kodu baştan yazmak",
+        "Kuklanın adını değiştirmek",
+        "Koşulun içine bir konuşma bloğu koymak",
+        "Ekranın parlaklığını en yükseğe çıkarmak"
+      ],
+      "answer": 2,
+      "why": "Kukla konuşursa program oraya ulaşmıştır. Konuşmazsa koşul doğru olmamıştır."
+    },
+    {
+      "question": "Bir oyun ilk açılışta doğru çalışıyor, ikinci oynayışta can 0'dan başlıyor. İlk olarak neye bakarsın?",
+      "options": [
+        "Başta canı ayarlayan blok var mı",
+        "Sahnede toplam kaç kukla görünüyor",
+        "Müzik hangi tuşla başlıyor",
+        "Dekorun rengi doğru mu"
+      ],
+      "answer": 0,
+      "why": "Değişken eski oyundan kalan değerini korur. Oyunun başında yeniden ayarlanması gerekir."
+    }
+  ],
+  "teacher": [
+    "**Kedi sağa yürümüyor:** `x konumunu 10 yap` kediyi hep aynı noktaya koyar. Yerine `x konumunu 10 değiştir` gelmeli.",
+    "**Puan artmıyor:** Yıldızın koşulu yalnızca bayrağa basıldığı anda bir kez denetleniyor. Koşul `sürekli tekrarla` içine alınmalı.",
+    "**Puan sıfırlanmıyor:** Başlangıç ayarı eksik. Bayrak bloğunun altına `[puan] değişkenini 0 yap` eklenmeli."
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "summary": "Bir konuyu kalabalığa anlatırken slaytlar sana eşlik eder. LibreOffice Impress'i tanıyor, düzen, görsel, geçiş ve canlandırma eklemeyi öğreniyoruz.",
+  "goals": [
+    "Sunum programının ne işe yaradığını ve kelime işlemciden farkını açıklarsın.",
+    "Impress'te slayt ekler, düzen seçer, yazı ve görsel yerleştirirsin.",
+    "Geçiş ve canlandırmayı amacına uygun, ölçülü biçimde kullanırsın."
+  ],
+  "sections": [
+    {
+      "heading": "Sunum ne işe yarar?",
+      "body": [
+        "Bilgini sınıfa aktarmak için konuşabilir, tahtaya yazabilir, afiş asabilir ya da sunum yapabilirsin. **Sunum**, konuşmanı destekleyen ekranlar dizisidir. Bu ekranların her birine **slayt** denir.",
+        {
+          "table": {
+            "head": ["Özellik", "Kelime işlemci belgesi", "Sunum"],
+            "rows": [
+              ["Nasıl kullanılır?", "Okuyucu tek başına okur.", "İzleyici seni dinlerken bakar."],
+              ["Yazı miktarı", "Uzun cümleler olabilir.", "Kısa ifadeler yeter."],
+              ["Hareket ve ses", "Genellikle yoktur.", "Gerekirse eklenebilir."],
+              ["Baskı", "Çoğu zaman basılır.", "Çoğu zaman ekranda gösterilir."]
+            ]
+          }
+        },
+        "Sunumun kahramanı slayt değil, anlatan kişidir. Slayt senin yerine konuşmaz, sözünü gösterir."
+      ]
+    },
+    {
+      "heading": "Impress penceresi",
+      "body": [
+        "Pardus'ta sunum için **LibreOffice Impress** kullanabilirsin. Açılışta hazır bir tasarım seçmen istenebilir, istemezsen boş sunumla devam edersin.",
+        {
+          "table": {
+            "head": ["Bölüm", "Yeri", "Görevi"],
+            "rows": [
+              ["Slaytlar bölmesi", "Solda", "Slaytları küçük gösterir. Sürükleyerek sıralarını değiştirirsin."],
+              ["Çalışma alanı", "Ortada", "Seçili slaytı düzenlediğin yerdir."],
+              ["Kenar çubuğu", "Sağda", "Düzen, slayt geçişi ve canlandırma ayarları buradadır."],
+              ["Notlar görünümü", "Görünüm menüsünden açılır", "Konuşurken bakacağın kısa notları yazarsın."]
+            ]
+          }
+        },
+        "Her slaytın bir **düzeni** vardır. İlk slayt için “Başlık Slaytı”, bilgi slaytları için “Başlık, İçerik” düzeni uygundur. Düzen seçince yazı kutuları hazır gelir, elle hizalamakla uğraşmazsın."
+      ]
+    },
+    {
+      "heading": "Slayta ne koymalı?",
+      "body": [
+        {
+          "steps": [
+            "Yeni slayt ekle ve düzenini seç.",
+            "Başlığa slaytın konusunu üç beş kelimeyle yaz.",
+            "Altına en çok dört beş kısa madde koy. Uzun paragrafı konuşmana sakla.",
+            "Ekle menüsünden resim, tablo, grafik ya da şekil ekle.",
+            "Yazıları arka sıradan okunacak kadar büyük tut. Metin için 24 puntonun altına inmemeye çalış."
+          ]
+        },
+        "Bütün slaytlarda aynı arka planı ve yazı tipini kullan. Bunu tek tek yapmak yerine hazır bir **tema** (ana slayt) seçebilirsin.",
+        "Ses ve video da eklenebilir. Bunlar dosyayı büyütür ve başka bilgisayarda çalışmayabilir. Kullanacaksan sunumu yapacağın bilgisayarda önceden dene."
+      ]
+    },
+    {
+      "heading": "Geçiş ve canlandırma",
+      "body": [
+        "Bu iki özellik sık karıştırılır. **Slayt geçişi**, bir slayttan ötekine geçerken görülen harekettir. **Canlandırma** (animasyon) ise slaytın içindeki bir yazının ya da resmin hareketidir.",
+        {
+          "table": {
+            "head": ["Durum", "Uygun seçim"],
+            "rows": [
+              ["Bir sorunun cevabını sonradan göstermek", "Cevaba canlandırma ekle, tıklayınca gelsin."],
+              ["Bölümler arasında yumuşak ilerlemek", "Bütün slaytlara aynı sade geçişi ver."],
+              ["Her harfin dönerek gelmesi", "Kullanma, izleyici yazıyı okuyamaz."]
+            ]
+          }
+        },
+        "Gösteriyi `F5` ile baştan başlat. Sağ ok ileri, sol ok geri gider. `Esc` gösteriden çıkar."
+      ]
+    },
+    {
+      "heading": "Aracı seç, türünü bil",
+      "body": [
+        "Sunum için masaüstü programı, çevrim içi araç ya da yapay zekâ destekli araç kullanılabilir. Seçerken işine yarıyor mu, kolay mı, kişisel bilgi istiyor mu, okuldaki bilgisayarda çalışıyor mu diye bak. Yapay zekâ destekli araçlar tasarım önerir ve hızlıdır. Yine de yazdıkları bilgiyi sen kontrol etmelisin.",
+        {
+          "table": {
+            "head": ["Uzantı", "Özelliği"],
+            "rows": [
+              ["`.odp`", "Impress'in kendi türü, yeniden düzenlenebilir."],
+              ["`.pptx`", "PowerPoint türü, Impress de açabilir. Bazı biçimler kayabilir."],
+              ["`.pdf`", "Her yerde aynı görünür. Canlandırmalar oynamaz."]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Slayt", "meaning": "Sunumdaki her bir ekran." },
+    { "term": "Slayt düzeni", "meaning": "Başlık, yazı ve görsel kutularının slayttaki hazır yerleşimi." },
+    { "term": "Tema", "meaning": "Bütün slaytlara aynı renk, yazı tipi ve arka planı veren tasarım." },
+    { "term": "Slayt geçişi", "meaning": "Bir slayttan ötekine geçerken görülen hareket." },
+    { "term": "Canlandırma (animasyon)", "meaning": "Slaytın içindeki yazı ya da görselin hareketi." }
+  ],
+  "activity": {
+    "title": "Dört slaytta bir hayvan",
+    "duration": "40 dakika",
+    "materials": ["bilgisayar", "LibreOffice Impress", "öğretmenin verdiği hayvan bilgi metinleri ve izinli görseller"],
+    "steps": [
+      "Impress'i aç, boş bir sunumu `.odp` olarak kaydet.",
+      "Birinci slayta “Başlık Slaytı” düzeni ver ve hayvanın adını yaz.",
+      "İkinci slayta yaşadığı yeri üç kısa maddeyle yaz.",
+      "Üçüncü slayta iki sütunlu bir tablo ekle: özellik ve bilgisi. Boyu, besini ve ömrü olsun.",
+      "Dördüncü slayta bir soru yaz. Cevabını ayrı kutuya koyup tıklayınca gelecek biçimde canlandır.",
+      "Bütün slaytlara aynı sade geçişi uygula, bir görsel ekle ve kaynağını altına yaz.",
+      "`F5` ile gösteriyi başlat, laboratuvarın arkasından okunuyor mu diye bak.",
+      "Slaytlar bölmesinde ikinci ve üçüncü slaytın yerini değiştir. Hangi sıra daha anlaşılır, eşinle karar ver."
+    ]
+  },
+  "worksheet": [
+    "Sunum ile yazılı belge arasındaki iki farkı yaz.",
+    "Slayt geçişi ile canlandırmanın farkını birer örnekle açıkla.",
+    "Şu cümleyi slayta uygun kısa maddelere çevir: “Kirpiler geceleri dolaşır, böcek yer ve tehlike anında top gibi kıvrılır.”",
+    "Bir slaytta 12 satır yazı ve beş hareketli resim var. İki öneri yaz.",
+    "Sunumunu başka bir okuldaki bilgisayarda göstereceksin. Yanında hangi dosya türlerini bulundurursun, neden?"
+  ],
+  "quiz": [
+    { "question": "Bir sorunun cevabı, sen tıklayınca slaytta görünsün istiyorsun. Hangi özelliği kullanırsın?", "options": ["Slayt geçişi", "Sayfa numarası", "Canlandırma", "Yazım denetimi"], "answer": 2, "why": "Canlandırma, slaytın içindeki tek bir ögenin ne zaman ve nasıl görüneceğini belirler." },
+    { "question": "Hangi slayt izleyici için en rahattır?", "options": ["Uzun üç paragraf içeren slayt", "Kısa üç madde ve bir resim içeren slayt", "Her satırı farklı yazı tipinde olan slayt", "Küçük puntolu iki tablo içeren slayt"], "answer": 1, "why": "İzleyici aynı anda hem dinler hem bakar. Kısa madde ve uygun görsel hızlı anlaşılır." },
+    { "question": "Impress'te slaytların sırasını en kolay nereden değiştirirsin?", "options": ["Slaytlar bölmesinden", "Yazdırma penceresinden", "Yazım denetiminden", "Dosya yöneticisinden"], "answer": 0, "why": "Slaytlar bölmesinde küçük görüntüler sürüklenerek yeni yerlerine bırakılır." },
+    { "question": "Sunumunu PDF olarak kaydettin. Hangi özellik kaybolur?", "options": ["Yazıların görünmesi", "Resimlerin yerleri", "Slaytların sırası", "Canlandırma hareketi"], "answer": 3, "why": "PDF sayfaların görünüşünü korur, ama canlandırma ve geçiş hareketlerini oynatmaz." },
+    { "question": "Bütün slaytların rengi ve yazı tipi aynı olsun istiyorsun. En pratik yol nedir?", "options": ["Her slaytı ayrı dosyada hazırlamak", "Her yazıyı tek tek resme çevirmek", "Hazır bir tema seçmek", "Slaytları yazıcıdan çıkarmak"], "answer": 2, "why": "Tema, ortak renk ve yazı ayarlarını bütün slaytlara birlikte uygular." },
+    { "question": "Yapay zekâ destekli bir araç sana hazır slayt metni verdi. Sunmadan önce ne yapmalısın?", "options": ["Metindeki bilgileri kaynaktan kontrol etmelisin.", "Metni hiç okumadan slayta koymalısın.", "Metnin yazı rengini değiştirip bırakmalısın.", "Metni iki kez kopyalayıp uzatmalısın."], "answer": 0, "why": "Yapay zekâ yanlış bilgi üretebilir. Anlattığın bilginin doğruluğundan sen sorumlusun." }
+  ]
+}

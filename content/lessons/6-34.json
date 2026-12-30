@@ -1,0 +1,224 @@
+{
+  "summary": "Trafik İşareti Yardımcısı'nı çalışır hâle getiriyoruz. Modelin tahminini programa bağlıyor, internetsiz sürümü ise standart Scratch'te kuruyoruz.",
+  "goals": [
+    "Modelin tahminini ve güven değerini programda nasıl kullanacağını açıklarsın.",
+    "Özellik tablosunu koşul bloklarına çevirirsin.",
+    "Modelle verilen karar ile kuralla verilen kararı karşılaştırırsın."
+  ],
+  "sections": [
+    {
+      "heading": "Model ile program nasıl birlikte çalışır?",
+      "body": [
+        "Model yalnızca tahmin yapar. Tahmini alıp ekrana yazmak, emin değilse kullanıcıyı uyarmak **programın** işidir. Model iki bilgi verir: tahmin ettiği sınıfın **etiketi** ve bu tahmine ne kadar **güvendiği**.",
+        {
+          "flow": [
+            {"shape": "start", "text": "Yeşil bayrağa basıldı"},
+            {"shape": "input", "text": "Kameradan görüntü al"},
+            {"shape": "process", "text": "Model etiketi ve güveni hesaplasın"},
+            {
+              "shape": "decision",
+              "text": "Güven 70'ten küçük mü?",
+              "yes": "\"Emin değilim\" de ve yeni görüntü al.",
+              "no": "Sıradaki soruya geç."
+            },
+            {
+              "shape": "decision",
+              "text": "Etiket \"işaret yok\" mu?",
+              "yes": "Kart göstermesini iste ve yeni görüntü al.",
+              "no": "İşaretin adını söyle."
+            },
+            {"shape": "end", "text": "Durdur düğmesine basılınca biter"}
+          ]
+        },
+        "Güven yüzde 90 olsa bile tahmin yanlış olabilir. Güven, modelin kendi hesabıdır, doğruluk belgesi değildir."
+      ]
+    },
+    {
+      "heading": "A yolu: eklentili ortamda program",
+      "body": [
+        "Bu bölüm için öğretmeninin hazırladığı yapay zekâ eklentili ortam ve eğitilmiş model gerekir. **Eklenti bloklarının adları araçtan araca değişir.** Aşağıda bu iki blok ne işe yaradığını anlatan sözlerle yazıldı. Sen kendi ortamındaki karşılığını bul. `etiket` ve `güven` adlı iki değişken oluştur:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "control", "text": "sürekli tekrarla"},
+            {"kind": "data", "text": "[etiket] değişkenini (modelin tahmin ettiği sınıf) yap", "depth": 1},
+            {"kind": "data", "text": "[güven] değişkenini (tahminin güven yüzdesi) yap", "depth": 1},
+            {"kind": "control", "text": "eğer (güven < 70) ise", "depth": 1},
+            {"kind": "looks", "text": "[Emin değilim. Kartı yaklaştır.] de", "depth": 2},
+            {"kind": "control", "text": "değilse", "depth": 1},
+            {"kind": "control", "text": "eğer (etiket = [işaret yok]) ise", "depth": 2},
+            {"kind": "looks", "text": "[Bana bir işaret kartı göster.] de", "depth": 3},
+            {"kind": "control", "text": "değilse", "depth": 2},
+            {"kind": "looks", "text": "([Bu işaret: ] i ve (etiket) ile birleştir) de", "depth": 3},
+            {"kind": "control", "text": "0.5 saniye bekle", "depth": 1}
+          ]
+        },
+        "Tahmini önce değişkene yazmak önemlidir. Böylece koşulda denetlenen etiket ile ekrana yazılan etiket aynı tahminden gelir.",
+        {
+          "note": "Koddaki etiket ile modeldeki sınıf adı birebir aynı olmalı. Fazladan bir boşluk bile eşleşmeyi bozar. Bazı araçlar güveni yüzde olarak değil 0 ile 1 arasında verir, o zaman 70 yerine 0.7 yazılır."
+        }
+      ]
+    },
+    {
+      "heading": "B yolu: soruları soran sınıflandırıcı",
+      "body": [
+        "Standart Scratch'te kamera yerine kullanıcı bakar, program sorar. Geçen haftaki özellik tablosunun her sütunu bir soruya dönüşür. Cevapları sayı olarak istemek yazım farklarından doğan hataları önler. Dört değişken oluştur: `şekil`, `renk`, `sembol`, `sonuç`.",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {
+              "kind": "sensing",
+              "text": "[Şekli ne? 1 sekizgen, 2 ters üçgen, 3 düz üçgen, 4 daire] diye sor ve bekle"
+            },
+            {"kind": "data", "text": "[şekil] değişkenini (yanıt) yap"},
+            {"kind": "sensing", "text": "[Ağırlıklı rengi ne? 1 kırmızı, 2 mavi] diye sor ve bekle"},
+            {"kind": "data", "text": "[renk] değişkenini (yanıt) yap"},
+            {
+              "kind": "sensing",
+              "text": "[İçinde ne var? 1 çocuklar, 2 bisiklet, 3 başka bir şey ya da boş] diye sor ve bekle"
+            },
+            {"kind": "data", "text": "[sembol] değişkenini (yanıt) yap"},
+            {"kind": "own", "text": "işareti bul"},
+            {"kind": "looks", "text": "3 saniye boyunca (sonuç) de"}
+          ]
+        },
+        "Kararı ayrı bir fonksiyona koyuyoruz. Yeni bir işaret eklemek istediğinde yalnızca burayı değiştirirsin:",
+        {
+          "blocks": [
+            {"kind": "own", "text": "işareti bul i tanımla"},
+            {"kind": "data", "text": "[sonuç] değişkenini [Bu işareti tanımıyorum.] yap"},
+            {"kind": "control", "text": "eğer (şekil = 1) ise"},
+            {"kind": "data", "text": "[sonuç] değişkenini [Dur] yap", "depth": 1},
+            {"kind": "control", "text": "eğer (şekil = 2) ise"},
+            {"kind": "data", "text": "[sonuç] değişkenini [Yol ver] yap", "depth": 1},
+            {"kind": "control", "text": "eğer ((şekil = 3) ve (sembol = 1)) ise"},
+            {"kind": "data", "text": "[sonuç] değişkenini [Okul geçidi] yap", "depth": 1},
+            {"kind": "control", "text": "eğer ((şekil = 4) ve ((renk = 1) ve (sembol = 2))) ise"},
+            {"kind": "data", "text": "[sonuç] değişkenini [Bisiklet giremez] yap", "depth": 1},
+            {"kind": "control", "text": "eğer ((şekil = 4) ve ((renk = 2) ve (sembol = 2))) ise"},
+            {"kind": "data", "text": "[sonuç] değişkenini [Mecburi bisiklet yolu] yap", "depth": 1}
+          ]
+        },
+        "`sonuç` en başta \"tanımıyorum\" yapılır. Koşullardan hiçbiri doğru çıkmazsa bu cümle kalır. Eski işaretin adı da ekranda kalmamış olur."
+      ]
+    },
+    {
+      "heading": "Kodu kartla izle",
+      "body": [
+        "B yolunun kodunu üç kartla izleyelim:",
+        {
+          "table": {
+            "head": ["Kart", "şekil", "renk", "sembol", "sonuç"],
+            "rows": [
+              ["Dur", "1", "1", "3", "Dur"],
+              ["Mecburi bisiklet yolu", "4", "2", "2", "Mecburi bisiklet yolu"],
+              ["Kaygan yol", "3", "1", "3", "Bu işareti tanımıyorum."]
+            ]
+          }
+        },
+        "Kaygan yol işareti de düz üçgendir, ama sembolü çocuklar değildir. Program bilmediğini söyler, yanlış bir ad uydurmaz.",
+        {
+          "table": {
+            "head": ["", "Model (A)", "Kurallar (B)"],
+            "rows": [
+              ["Karar nereden geliyor?", "Eğitim örneklerinden", "Senin yazdığın koşullardan"],
+              ["Yeni işaret eklemek", "Yeni örnek toplayıp modeli yeniden eğitmek", "Yeni koşul yazmak"],
+              ["Kararın nedenini görmek", "Zor", "Kolay, koşulu okursun"],
+              ["Kartı kim inceliyor?", "Bilgisayar", "Kullanıcı"]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Tahmin", "meaning": "Modelin yeni bir girdi için verdiği cevap."},
+    {"term": "Güven değeri", "meaning": "Modelin tahmininden ne kadar emin olduğunu gösteren sayı."},
+    {"term": "Eşik", "meaning": "Bir kararın değiştiği sınır değer. Örnekte güven için 70."},
+    {"term": "Kural tabanlı sınıflandırma", "meaning": "Grubu, insanın yazdığı koşullara göre belirleme."},
+    {"term": "Varsayılan sonuç", "meaning": "Koşullardan hiçbiri doğru olmazsa geçerli kalan cevap."}
+  ],
+  "activity": {
+    "title": "Yardımcıyı kur",
+    "duration": "40 dakika",
+    "materials": [
+      "işaret kartları",
+      "veri planı ya da özellik tablosu",
+      "Scratch 3 kurulu bilgisayar",
+      "varsa öğretmenin hazırladığı yapay zekâ ortamı"
+    ],
+    "steps": [
+      "Yolunuzu öğretmeninizle kesinleştirin. İnternet ya da kamera yoksa bütün sınıf B yolunu yapabilir.",
+      "A yolu: Öğretmeninizle birlikte her sınıf için planladığınız görüntüleri alın, modeli eğitin ve eklentiye bağlayın. Kadrajda yalnızca kart ve masa görünsün.",
+      "B yolu: Üç soruyu ve `işareti bul` fonksiyonunu kurun. Önce yalnızca dur ve yol ver koşullarını yazıp deneyin, sonra ötekileri ekleyin.",
+      "Beş kartın her birini bir kez deneyin ve sonucu yazın.",
+      "Tanımadığı bir kart gösterin ya da o kartın özelliklerini girin. Program bilmediğini söylüyor mu?",
+      "Kendi grup projeniz farklı bir konudaysa aynı yapıyı ona uygulayın. Projeyi `urun-1.sb3` adıyla kaydedin."
+    ]
+  },
+  "worksheet": [
+    "Modelin verdiği iki bilgiyi yaz. Program bunlarla ne yapar?",
+    "Güven 55 ve etiket \"dur\" ise A yolundaki program ne söyler? Nedenini yaz.",
+    "Şekil 4, renk 1, sembol 2 girildiğinde `işareti bul` hangi sonucu verir? Koşulları izleyerek göster.",
+    "Kaygan yol işaretini B yoluna eklemek için hangi soruyu ve hangi koşulu değiştirirsin?",
+    "Model ile kurallar arasındaki iki farkı kendi cümlelerinle yaz."
+  ],
+  "quiz": [
+    {
+      "question": "Bir model karta yüzde 45 güvenle \"yol ver\" dedi. Programdaki eşik 70. Program ne yapmalıdır?",
+      "options": ["Ekrana yol ver yazmalı", "Emin olmadığını söylemeli", "Ekrana dur yazmalı", "Modeli silip kapanmalı"],
+      "answer": 1,
+      "why": "Güven eşiğin altındaysa tahmin kesinmiş gibi gösterilmez, kullanıcıdan yeni görüntü istenir."
+    },
+    {
+      "question": "Kural tabanlı bir sınıflandırıcıya yeni bir işaret eklemek için ne yapılır?",
+      "options": [
+        "Yüzlerce fotoğrafla model yeniden eğitilir.",
+        "Kameranın çözünürlüğü iki katına çıkarılır.",
+        "Eski koşulların tamamı kaldırılır.",
+        "O işareti anlatan yeni bir koşul yazılır."
+      ],
+      "answer": 3,
+      "why": "Bu programda kararları koşullar verir, bu yüzden yeni bilgi de koşul olarak eklenir."
+    },
+    {
+      "question": "Bir işaret programında `sonuç` değişkeni her seferinde önce \"Tanımıyorum\" yapılıyor. Bunun nedeni nedir?",
+      "options": [
+        "Hiçbir koşul tutmazsa doğru mesaj kalsın diye",
+        "Program soruları daha yavaş sorsun diye",
+        "Kullanıcının son cevabı silinmesin diye",
+        "Bütün koşullar aynı anda doğru olsun diye"
+      ],
+      "answer": 0,
+      "why": "Koşullar tutmazsa değişken bu ilk değeri korur ve önceki işaretin adı görünmez."
+    },
+    {
+      "question": "Aynı bisiklet sembolü hem kırmızı kenarlı hem mavi daire işarette var. Program ikisini nasıl ayırır?",
+      "options": [
+        "Yalnızca sembole bakarak",
+        "Yalnızca şekle bakarak",
+        "Rengi de koşula katarak",
+        "Bisikletin boyunu ölçerek"
+      ],
+      "answer": 2,
+      "why": "Şekil ve sembol aynı olduğundan ayırt edici özellik renktir."
+    },
+    {
+      "question": "Modelin bir sınıfı `okul geçidi` adını taşıyor. Koddaki koşul ise etiket = `okul gecidi` diye yazılmış. Ne olur?",
+      "options": ["Program harfi düzeltir.", "Koşul doğru olmaz.", "Model yeniden eğitilir.", "İki ad da kabul edilir."],
+      "answer": 1,
+      "why": "Scratch yazıları harf harf karşılaştırır. ç ile c farklı harflerdir, bu yüzden eşitlik sağlanmaz."
+    },
+    {
+      "question": "Bir modelin yüzde 95 güvenle verdiği tahmin için hangisi doğrudur?",
+      "options": [
+        "Kesinlikle doğrudur.",
+        "Rastgele seçilmiştir.",
+        "İnsan tarafından onaylanmıştır.",
+        "Yine de yanlış olabilir."
+      ],
+      "answer": 3,
+      "why": "Güven, modelin kendi hesabıdır. Eğitim verisi eksikse model yanlışından da çok emin olabilir."
+    }
+  ]
+}

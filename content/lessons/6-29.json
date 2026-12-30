@@ -1,0 +1,212 @@
+{
+  "summary": "Plan hazır, sıra görünüşte. Fidan Nöbeti'nin ekranlarını, karakterlerini ve başlangıç kodunu kurarak tasarım aşamasını tamamlıyoruz.",
+  "goals": [
+    "Oyun ekranlarının taslağını kâğıda çizersin.",
+    "Kukla ve dekorları okunaklı, birbirinden ayırt edilir biçimde hazırlarsın.",
+    "Giriş ekranı ve hareket eden bir karakterle oyunun iskeletini kurarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Önce kâğıtta dene",
+      "body": [
+        "Tasarımcılar bilgisayara geçmeden önce ekranın kaba bir taslağını çizer. Bir dikdörtgen çiz ve kuklaların yerlerini kutularla göster. Fidan Nöbeti'nde dört taslak var:",
+        {
+          "table": {
+            "head": ["Ekran", "Ekranda ne var?", "Oyuncu ne yapar?"],
+            "rows": [
+              ["Giriş", "Oyunun adı, iki satır kural, Başla düğmesi", "Düğmeye tıklar"],
+              ["Bahçe", "Gökyüzü, toprak, kova, damla, yaprak, fidan", "Ok tuşlarıyla oynar"],
+              ["Kazandın", "Büyümüş fidan ve kısa bir mesaj", "Sonucu görür"],
+              ["Kaybettin", "Kuru toprak ve \"Yeniden dene\" mesajı", "Sonucu görür"]
+            ]
+          }
+        },
+        "Kuralı giriş ekranına yazmak önemlidir. Oyunu ilk kez açan biri, yanında sen olmadan ne yapacağını anlamalı."
+      ]
+    },
+    {
+      "heading": "Kuklaların ölçüsü ve yeri",
+      "body": [
+        "Her kukla için büyüklük ve başlangıç noktası belirle. Sahnenin 480 x 360 birim olduğunu hatırla.",
+        {
+          "table": {
+            "head": ["Kukla", "Yaklaşık genişlik", "Başlangıç yeri", "Kostümler"],
+            "rows": [
+              ["Kova", "80 birim", "x: 0, y: -130", "kova"],
+              ["Damla", "30 birim", "Üstte rastgele", "damla"],
+              ["Yaprak", "40 birim", "Üstte rastgele", "yaprak"],
+              ["Fidan", "60 birim", "x: -200, y: -40", "tohum, filiz, fidan"],
+              ["Başla düğmesi", "120 birim", "x: 0, y: -60", "başla"]
+            ]
+          }
+        },
+        {
+          "list": [
+            "**Zıtlık:** Mavi gökyüzünde açık mavi damla kaybolur. Damlaya koyu bir kenar çizgisi ver.",
+            "**Yalnızca renge güvenme:** Damla ile yaprağın biçimi de farklı olsun. Renkleri ayırmakta zorlanan biri de oynayabilmeli.",
+            "**Sadelik:** Dekor çok ayrıntılıysa düşen nesneler görünmez.",
+            "**Ad:** `Kukla1` yerine `Damla` yaz. Kodda adla arayacaksın."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Kostüm ve dekor çizmek",
+      "body": [
+        "Kuklayı `Bir Kukla Seç` ile kütüphaneden alabilir ya da `Çizim` ile kendin çizebilirsin. Kendi çiziminde şunlara dikkat et:",
+        {
+          "steps": [
+            "Çizim alanındaki küçük artı işareti kostümün merkezidir. Çizimini bu işaretin ortasına yerleştir. Kukla, koordinata bu noktasıyla oturur ve bu nokta çevresinde döner.",
+            "Aynı kuklanın kostümlerini benzer boyutta çiz. Fidan büyürken saksısı yer değiştirmesin.",
+            "Dekoru `Sahne` alanını seçip `Dekorlar` sekmesinde çiz ve her birine ad ver: `Giriş`, `Bahçe`, `Kazandın`, `Kaybettin`.",
+            "Yazıyı `Metin` aracıyla ekle. Büyük, kısa ve arka plandan ayrılan renkte olsun."
+          ]
+        },
+        "İnternetten resim alacaksan kullanım iznine bak ve kaynağını yaz. Kendi çizdiğin basit bir damla çoğu zaman daha uyumlu durur."
+      ]
+    },
+    {
+      "heading": "Oyunun iskeletini kur",
+      "body": [
+        "Şimdi yalnızca açılışı ve kovayı çalıştıracağız. Puan ve süre gelecek haftanın işi. Sahnenin kodu iki dizidir:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "looks", "text": "[Giriş] dekoruna geç"}
+          ]
+        },
+        {
+          "blocks": [
+            {"kind": "event", "text": "[oyun başladı] haberini aldığımda"},
+            {"kind": "looks", "text": "[Bahçe] dekoruna geç"}
+          ]
+        },
+        "Başla düğmesinin kodu:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "motion", "text": "x: 0 y: -60 konumuna git"},
+            {"kind": "looks", "text": "göster"}
+          ]
+        },
+        {
+          "blocks": [
+            {"kind": "event", "text": "bu kuklaya tıklandığında"},
+            {"kind": "looks", "text": "gizle"},
+            {"kind": "event", "text": "[oyun başladı] haberini sal"}
+          ]
+        },
+        "Kovanın kodu:",
+        {
+          "blocks": [{"kind": "event", "text": "yeşil bayrağa tıklandığında"}, {"kind": "looks", "text": "gizle"}]
+        },
+        {
+          "blocks": [
+            {"kind": "event", "text": "[oyun başladı] haberini aldığımda"},
+            {"kind": "motion", "text": "x: 0 y: -130 konumuna git"},
+            {"kind": "looks", "text": "göster"},
+            {"kind": "control", "text": "sürekli tekrarla"},
+            {"kind": "control", "text": "eğer ([sağ ok] tuşuna basıldı mı?) ise", "depth": 1},
+            {"kind": "motion", "text": "x konumunu 8 değiştir", "depth": 2},
+            {"kind": "control", "text": "eğer ([sol ok] tuşuna basıldı mı?) ise", "depth": 1},
+            {"kind": "motion", "text": "x konumunu -8 değiştir", "depth": 2}
+          ]
+        },
+        "Damla, Yaprak ve Fidan kuklalarına şimdilik yalnızca bayrakla çalışan bir `gizle` bloğu ekle. Böylece giriş ekranında görünmezler.",
+        {
+          "note": "Bu haftanın sonunda oyun şunu yapmalı: Bayrağa basınca giriş ekranı gelir, düğmeye basınca bahçe açılır, kova sağa ve sola gider."
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Taslak", "meaning": "Ekranın kâğıda çizilen kaba planı."},
+    {"term": "Kostüm", "meaning": "Bir kuklanın görünüşlerinden her biri."},
+    {"term": "Kostüm merkezi", "meaning": "Kuklanın koordinata oturduğu ve çevresinde döndüğü nokta."},
+    {"term": "Zıtlık", "meaning": "Bir nesneyi arka plandan ayıran renk ve açıklık farkı."},
+    {"term": "İskelet", "meaning": "Oyunun yalnızca temel ekranları ve geçişleri çalışan ilk hâli."}
+  ],
+  "activity": {
+    "title": "Tasarım masası",
+    "duration": "40 dakika",
+    "materials": ["proje planınız", "A4 kâğıt", "renkli kalemler", "Scratch 3 kurulu bilgisayar"],
+    "steps": [
+      "Kendi oyununuzun bütün ekranlarını kâğıda çizin. Her kutunun yanına kukla adını ve yaklaşık koordinatını yazın.",
+      "Çizim görevlisi kostümleri, metin görevlisi giriş ekranının yazılarını hazırlasın. Aynı bilgisayarda sırayla çalışın.",
+      "Kod görevlisi düğmeyi, dekor geçişini ve ana karakterin hareketini kursun.",
+      "Test görevlisi bayrağa üç kez bassın: Her seferinde giriş ekranı geliyor mu, doğru kuklalar gizleniyor mu?",
+      "Ekrandan üç adım uzaklaşıp bakın. Yazılar okunuyor, nesneler dekordan ayrılıyor mu? Ayrılmıyorsa rengi değiştirin.",
+      "Projeyi `.sb3` olarak kaydedin. Dosya adına sürüm numarası ekleyin: `oyun-1.sb3`."
+    ]
+  },
+  "worksheet": [
+    "Oyununun giriş ekranını çiz ve oyuncunun bilmesi gereken kuralı en çok iki cümleyle yaz.",
+    "Ana karakterinin genişliğini, başlangıç koordinatını ve kostümlerini yaz.",
+    "Sarı bir dekorda sarı bir top kullanılıyor. Sorunu ve iki çözümü yaz.",
+    "Başla düğmesine basılınca kovanın görünmesini hangi haber sağlıyor? Bu haberi kim salıyor?",
+    "Kostümün merkezi çizimden uzakta kalırsa kukla dönerken ne olur?"
+  ],
+  "quiz": [
+    {
+      "question": "Koyu yeşil orman dekorunda koyu yeşil bir kurbağa kuklası var. Oyuncu kurbağayı göremiyor. Hangi değişiklik en çok işe yarar?",
+      "options": [
+        "Kurbağaya açık renkli kenar çizgisi vermek",
+        "Kurbağanın adını değiştirip yeniden kaydetmek",
+        "Kurbağanın puanını artırmak",
+        "Oyunun süresini uzatmak"
+      ],
+      "answer": 0,
+      "why": "Sorun zıtlık eksikliğidir. Açık renkli kenar, kuklayı arka plandan ayırır."
+    },
+    {
+      "question": "Oyun ekranlarını önce kâğıda çizmenin yararı nedir?",
+      "options": [
+        "Oyun kodunun kendiliğinden yazılması",
+        "Kostümlerin kendiliğinden boyanması",
+        "Yerleşimi hızla deneyip değiştirebilmek",
+        "Projenin daha az yer kaplaması"
+      ],
+      "answer": 2,
+      "why": "Kâğıt taslakta bir kutunun yerini değiştirmek saniyeler sürer, bu da erken karar vermeyi kolaylaştırır."
+    },
+    {
+      "question": "Scratch'te kendi çizdiğin pervane dönerken merkezi etrafında değil, geniş bir çember çizerek dönüyor. Neyi düzeltirsin?",
+      "options": [
+        "Pervanenin rengini koyulaştırırım",
+        "Çizimi kostümün merkezine taşırım",
+        "Sahneye yeni bir dekor eklerim",
+        "Dönme sayısını iki katına çıkarırım"
+      ],
+      "answer": 1,
+      "why": "Kukla kostüm merkezinin çevresinde döner. Çizim merkezden uzaktaysa savrularak döner."
+    },
+    {
+      "question": "Başla düğmesine basılınca dekor değişiyor ama düğme ekranda kalıyor. Düğmenin tıklama koduna ne eklenir?",
+      "options": ["göster", "sonraki kostüm", "[ön] katmanına git", "gizle"],
+      "answer": 3,
+      "why": "Düğmenin oyun sırasında görünmemesi için tıklanınca kendini gizlemesi gerekir."
+    },
+    {
+      "question": "Bir oyunda iyi ve kötü nesneler yalnızca kırmızı ve yeşil renkleriyle ayrılıyor. Tasarım nasıl daha iyi olur?",
+      "options": [
+        "Nesnelerin biçimlerini de farklı yapmak",
+        "Nesneleri yukarıdan daha hızlı düşürmek",
+        "Renkleri birbirine yaklaştırmak",
+        "Nesnelerin adlarını kısaltmak"
+      ],
+      "answer": 0,
+      "why": "Bazı insanlar kırmızı ile yeşili ayırmakta zorlanır. Biçim farkı oyunu herkes için anlaşılır yapar."
+    },
+    {
+      "question": "Bir oyunun iskeleti hazır denebilmesi için hangisi yeterlidir?",
+      "options": [
+        "Bütün bölümler ve rekor tablosu tamamlanmış.",
+        "Bütün kuklaların sesi ve müziği eklenmiş.",
+        "Ekranlar arası geçiş ve temel hareket çalışıyor.",
+        "Oyun ayarları bitmiş ama hiçbir ekran açılmıyor."
+      ],
+      "answer": 2,
+      "why": "İskelet, oyunun açıldığını ve temel hareketin yapıldığını gösteren ilk çalışan hâldir."
+    }
+  ]
+}

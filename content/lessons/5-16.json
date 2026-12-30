@@ -1,0 +1,145 @@
+{
+  "summary": "İnternette aradığını bulmak bir beceridir, bulduğunun doğru olup olmadığını anlamak ise ikincisi. Adresleri okuyor, arama yapıyor ve kaynakları karşılaştırıyoruz.",
+  "goals": [
+    "Bir internet adresinin bölümlerini ve uzantısının ne anlattığını söylersin.",
+    "Arama motorunda kısa ve belirgin kelimelerle arama yaparsın.",
+    "Bir sayfayı güvenilirlik, güncellik ve uygunluk yönünden değerlendirirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Tarayıcı ve arama motoru farklıdır",
+      "body": [
+        "**Web tarayıcısı**, internet sayfalarını açan programdır. Firefox ve Chrome birer tarayıcıdır. **Arama motoru** ise tarayıcının içinde açılan ve sayfaları bulmana yardım eden bir sitedir. Google, Bing ve Yandex arama motorudur.",
+        "Tarayıcı seni kütüphaneye götüren kapı, arama motoru da içerideki katalog gibidir. Katalog kitabı yazmaz, yerini gösterir.",
+        {
+          "table": {
+            "head": ["Tarayıcı düğmesi", "Ne yapar?"],
+            "rows": [
+              ["Geri ve ileri okları", "Önceki ya da sonraki sayfaya geçer."],
+              ["Yenile", "Sayfayı yeniden yükler. Kısayolu `F5`."],
+              ["Yeni sekme", "Aynı pencerede ikinci bir sayfa açar. Kısayolu `Ctrl` + `T`."],
+              ["Sayfada bul", "Açık sayfada kelime arar. Kısayolu `Ctrl` + `F`."],
+              ["Yer imi", "Sık kullandığın sayfayı kaydeder."]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "İnternet adresini okumak",
+      "body": [
+        "`https://www.tubitak.gov.tr` adresini parçalarına ayıralım:",
+        {
+          "table": {
+            "head": ["Bölüm", "Anlamı"],
+            "rows": [
+              ["`https://`", "Sayfa ile aranda verinin şifreli taşındığını gösterir."],
+              ["`www`", "Web sayfası bölümünü gösterir. Her adreste bulunmaz."],
+              ["`tubitak`", "Sitenin adıdır."],
+              ["`.gov`", "Devlet kurumu olduğunu gösterir."],
+              ["`.tr`", "Türkiye'nin ülke kodudur."]
+            ]
+          }
+        },
+        "Uzantı, sitenin sahibi hakkında ipucu verir:",
+        {
+          "list": [
+            "`.gov.tr` kamu kurumları",
+            "`.edu.tr` üniversiteler ve yükseköğretim kurumları",
+            "`.k12.tr` okullar",
+            "`.com` ve `.com.tr` çoğunlukla ticari siteler",
+            "`.org` ve `.org.tr` çoğunlukla dernek ve vakıf gibi kuruluşlar"
+          ]
+        },
+        "Adresi harf harf yazmaya dikkat et. Bir harfi değiştirilmiş taklit siteler, gerçek siteye çok benzeyebilir."
+      ]
+    },
+    {
+      "heading": "Aramayı daralt",
+      "body": [
+        "Arama motoruna uzun bir hikâye anlatma, **anahtar kelimeleri** ver. Anahtar kelime, konuyu en iyi anlatan sözcüktür.",
+        {
+          "table": {
+            "head": ["Zayıf arama", "Daha iyi arama", "Neden?"],
+            "rows": [
+              ["`kedi`", "`van kedisi göz rengi`", "Neyi merak ettiğin belli oldu."],
+              ["`bana ödevim için gezegenler hakkında bilgi lazım`", "`mars yüzey sıcaklığı`", "Gereksiz kelimeler gitti."],
+              ["`savaş`", "`çanakkale savaşı nedenleri`", "Konu daraldı."]
+            ]
+          }
+        },
+        "Sonuç sayfasında görseller, haberler ve videolar için ayrı sekmeler vardır. Üst sıralarda “reklam” ya da “sponsorlu” yazan sonuçlar için para ödenmiştir. İlk sırada çıkmak, en doğru bilgi olmak demek değildir.",
+        "Sonuca tıklamadan önce adresine ve altındaki kısa açıklamaya bak. Aradığın kelimeler geçmiyorsa sonraki sonuca geç. Hiç uygun sonuç çıkmadıysa kelimelerini değiştir."
+      ]
+    },
+    {
+      "heading": "Bilgiyi üç süzgeçten geçir",
+      "body": [
+        "İnterneti herkes yazabilir. Bu yüzden okuduğun sayfaya üç soru sor:",
+        {
+          "table": {
+            "head": ["Süzgeç", "Soru", "Uyarı işareti"],
+            "rows": [
+              ["Güvenilirlik", "Kim yazmış? Konuyu biliyor mu?", "Yazar ve kurum belli değil."],
+              ["Güncellik", "Ne zaman yazılmış ya da yenilenmiş?", "Tarih yok ya da çok eski."],
+              ["Uygunluk", "Benim soruma cevap veriyor mu?", "Başlık başka, içerik başka."]
+            ]
+          }
+        },
+        "Bir de amacına bak: Sayfa bilgi mi veriyor, fikrini mi söylüyor, bir şey mi satıyor? “Bence en iyi telefon bu” cümlesi yorumdur. “Telefonun ağırlığı 180 gram” cümlesi ise kontrol edilebilir bir bilgidir.",
+        "Sonra aynı bilgiyi **en az iki farklı kaynakta** ara. Birbirinden kopyalanmış iki sayfa, iki kaynak sayılmaz. Ansiklopedi sayfaları konuya giriş için uygundur, sayfanın altındaki kaynaklar da seni daha ayrıntılı bilgiye götürür. Sohbet eden yapay zekâ araçlarının cevabını da aynı süzgeçlerden geçir.",
+        { "note": "“Hemen herkese gönder”, “bunu senden saklıyorlar” gibi acele ettiren cümleler çoğu zaman yanlış bilginin işaretidir." }
+      ]
+    },
+    {
+      "heading": "Bulduğunu kullanmak",
+      "body": [
+        {
+          "steps": [
+            "Sayfayı oku, sonra kapat ve anladığını kendi cümlelerinle yaz.",
+            "Bir cümleyi aynen alacaksan tırnak içine yaz.",
+            "Kaynağını hemen not et: kim yazmış, sayfanın adı, adresi, baktığın tarih.",
+            "Rahatsız eden bir içerikle karşılaşırsan sayfayı kapat ve öğretmenine ya da ailene söyle."
+          ]
+        },
+        "Bir sayfa sürekli pencere açıyor, bir şey indirmeni istiyor ya da telefon numaranı soruyorsa oradan çık. Aynı bilgi daha temiz bir sitede de vardır."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Web tarayıcısı", "meaning": "İnternet sayfalarını açıp görüntüleyen program." },
+    { "term": "Arama motoru", "meaning": "Yazılan kelimelere uyan internet sayfalarını listeleyen site." },
+    { "term": "Anahtar kelime", "meaning": "Aranan konuyu en iyi anlatan sözcük." },
+    { "term": "Alan adı", "meaning": "Bir internet sitesinin okunabilir adresi, örneğin meb.gov.tr." },
+    { "term": "Güncellik", "meaning": "Bilginin yakın zamanda yazılmış ya da yenilenmiş olması." }
+  ],
+  "activity": {
+    "title": "Üç kaynak, bir karar",
+    "duration": "40 dakika",
+    "materials": ["bilgisayar", "tarayıcı", "kâğıt", "kalem"],
+    "steps": [
+      "İkişerli eş olun ve bir soru seçin. Örnek: “Devekuşu başını kuma gömer mi?”, “Kirpiler elma taşır mı?”",
+      "Sorudan üç anahtar kelime çıkarın. Aramayı yapmadan önce ne bulacağınızı tahmin edip yazın.",
+      "Öğretmeninizin gözetiminde arama yapın. Üç farklı siteden birer sayfa açın.",
+      "Kâğıda üç satırlık bir tablo çizin. Her site için yazanı, tarihi, uzantıyı ve soruya verdiği cevabı not edin.",
+      "Her siteye güvenilirlik, güncellik ve uygunluk için 1 ile 3 arasında puan verin.",
+      "Siteler aynı şeyi mi söylüyor? Farklıysa hangisine neden inandığınızı bir cümleyle yazın.",
+      "Sonucu kaynağıyla birlikte sınıfa söyleyin, tahmininizle karşılaştırın."
+    ]
+  },
+  "worksheet": [
+    "`https://www.meb.gov.tr` adresinin bölümlerini yaz ve anlamlarını açıkla.",
+    "Tarayıcı ile arama motorunun farkını bir benzetmeyle anlat.",
+    "“Bana kuşların neden göç ettiğini anlatan bir şey bul” cümlesini anahtar kelimelere çevir.",
+    "Yazarı ve tarihi olmayan bir sayfa, başka hiçbir yerde bulamadığın bir bilgi veriyor. Ne yaparsın?",
+    "Biri yorum, biri kontrol edilebilir bilgi olan iki cümle yaz."
+  ],
+  "quiz": [
+    { "question": "`.gov.tr` uzantılı bir site genellikle kime aittir?", "options": ["Bir oyun şirketine", "Bir kamu kurumuna", "Kişisel bir günlüğe", "Bir spor mağazasına"], "answer": 1, "why": "`.gov` devlet kurumlarını, `.tr` ise Türkiye'yi gösterir." },
+    { "question": "Pamukkale'nin neden beyaz olduğunu öğrenmek istiyorsun. Hangi arama daha isabetli olur?", "options": ["`beyaz`", "`güzel yerler`", "`tatil resimleri indir`", "`pamukkale neden beyaz`"], "answer": 3, "why": "İyi arama hem konuyu hem de merak edilen yanını anahtar kelimelerle verir." },
+    { "question": "Hangisi bir web tarayıcısıdır?", "options": ["Firefox", "LibreOffice Writer", "Yazıcı", "Modem"], "answer": 0, "why": "Tarayıcı, internet sayfalarını açan programdır. Firefox bu iş için kullanılır." },
+    { "question": "Bir sitede yazarı ve tarihi olmayan ilginç bir bilgi okudun. En doğru davranış hangisidir?", "options": ["Hemen sınıf grubunda paylaşmak", "Yazı uzunsa doğru kabul etmek", "Başka güvenilir kaynaklarda aramak", "Sayfanın rengine bakıp karar vermek"], "answer": 2, "why": "Kimin, ne zaman yazdığı bilinmeyen bilgi ancak başka güvenilir kaynaklarla doğrulanabilir." },
+    { "question": "Arama sonuçlarının en üstünde “sponsorlu” yazan bir bağlantı var. Bu ne demektir?", "options": ["Bilginin uzmanlarca onaylandığı", "Orada görünmek için para ödendiği", "Sayfanın en yeni sayfa olduğu", "Sitenin bir okula ait olduğu"], "answer": 1, "why": "Sponsorlu sonuç reklamdır. Üstte durması, içeriğinin en doğru olduğunu göstermez." },
+    { "question": "Bu yılın müze giriş saatlerini arıyorsun, sayfanın tarihi ise altı yıl öncesi. Sayfa hangi yönden zayıftır?", "options": ["Yazı büyüklüğü", "Adres uzunluğu", "Güncellik", "Görsel sayısı"], "answer": 2, "why": "Saatler değişmiş olabilir. Böyle bilgilerde sayfanın yeni olması çok önemlidir." }
+  ]
+}

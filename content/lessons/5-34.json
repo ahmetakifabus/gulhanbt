@@ -1,0 +1,139 @@
+{
+  "summary": "Planı bloklara çeviriyoruz. Kâğıt Avı'nı dört küçük parçada kuruyor, her parçayı ekledikten sonra deniyoruz.",
+  "goals": [
+    "Projeni küçük parçalara böler, her parçayı ayrı ayrı programlarsın.",
+    "Değişken, karar ve döngüyü aynı projede birlikte kullanırsın.",
+    "Her parçadan sonra test yapıp hatayı büyümeden bulursun."
+  ],
+  "sections": [
+    {
+      "heading": "Parça 1: Kutuyu hareket ettir",
+      "body": [
+        "Bütün projeyi bir anda kurmaya çalışma. Bir parça ekle, dene, kaydet, sonra yenisine geç.",
+        "`Çizim` düğmesiyle iki kukla çiz. Bilgi bölümünden adlarını `Kutu` ve `Kâğıt` yap. Çizimi kostüm alanının ortasındaki işaretin üstüne yerleştir ki konum doğru hesaplansın. Kutu yaklaşık 80 adım, Kâğıt 40 adım genişliğinde olsun.",
+        "`Kutu` kuklasını seç ve şu diziyi kur:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "motion", "text": "x: 0 y: -140 konumuna git" },
+            { "kind": "control", "text": "sürekli tekrarla" },
+            { "kind": "control", "text": "eğer sağ ok tuşuna basıldı mı? ise", "depth": 1 },
+            { "kind": "motion", "text": "x konumunu 10 değiştir", "depth": 2 },
+            { "kind": "control", "text": "eğer sol ok tuşuna basıldı mı? ise", "depth": 1 },
+            { "kind": "motion", "text": "x konumunu -10 değiştir", "depth": 2 }
+          ]
+        },
+        "Dene: Sağ oka basılı tutunca kutu sağa kaymalı, bırakınca durmalı. İki yön de çalışıyorsa projeyi kaydet.",
+        "`sağ ok tuşuna basılınca` olayını kullansaydık kutu ilk adımdan sonra kısa bir süre beklerdi. Döngünün içindeki denetim daha akıcıdır."
+      ]
+    },
+    {
+      "heading": "Parça 2 ve 3: Kâğıt düşsün, puan artsın",
+      "body": [
+        "`puan` değişkenini `Tüm kuklalar için` oluştur ve `Kâğıt` kuklasına geç. Akış şemamızı bloklara çeviriyoruz:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "data", "text": "puan değişkenini 0 yap" },
+            { "kind": "motion", "text": "x konumunu -200 ile 200 arasında rastgele bir sayı seç yap" },
+            { "kind": "motion", "text": "y konumunu 160 yap" },
+            { "kind": "control", "text": "sürekli tekrarla" },
+            { "kind": "motion", "text": "y konumunu -5 değiştir", "depth": 1 },
+            { "kind": "control", "text": "eğer Kutu e değiyor mu? ise", "depth": 1 },
+            { "kind": "data", "text": "puan i 1 kadar değiştir", "depth": 2 },
+            { "kind": "motion", "text": "x konumunu -200 ile 200 arasında rastgele bir sayı seç yap", "depth": 2 },
+            { "kind": "motion", "text": "y konumunu 160 yap", "depth": 2 },
+            { "kind": "control", "text": "eğer y konumu < -160 ise", "depth": 1 },
+            { "kind": "motion", "text": "x konumunu -200 ile 200 arasında rastgele bir sayı seç yap", "depth": 2 },
+            { "kind": "motion", "text": "y konumunu 160 yap", "depth": 2 }
+          ]
+        },
+        "Bunu iki seferde kurmak daha güvenlidir. Önce yalnızca düşmeyi ve son kararı yap: Kâğıt yere inince yukarıdan, başka bir yerden yeniden düşmeli. Bu çalışınca `Kutu e değiyor mu?` kararını ekle.",
+        "Dene: Bir kâğıt yakala. Puan **bir** artmalı ve kâğıt hemen yukarı çıkmalı.",
+        { "note": "Kâğıdı yukarı koymayı unutursan kâğıt kutuya değmeye devam eder ve puan her turda artar. Bir yakalamada puan 10'a fırlıyorsa önce buraya bak." }
+      ]
+    },
+    {
+      "heading": "Parça 4: Süre ve bitiş",
+      "body": [
+        "Sahneyi seç. Dekorlarını `oyun` ve `bitti` diye adlandır, `bitti` dekoruna metin aracıyla “Süre doldu” yaz. `süre` adında bir değişken oluştur. Bu dizi kuklaya değil, **sahneye** eklenir:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "looks", "text": "oyun dekoruna geç" },
+            { "kind": "data", "text": "süre değişkenini 30 yap" },
+            { "kind": "control", "text": "süre = 0 olana kadar tekrarla" },
+            { "kind": "control", "text": "1 saniye bekle", "depth": 1 },
+            { "kind": "data", "text": "süre i -1 kadar değiştir", "depth": 1 },
+            { "kind": "looks", "text": "bitti dekoruna geç" },
+            { "kind": "control", "text": "durdur tümü" }
+          ]
+        },
+        "Üç dizi de aynı bayrakla başlar ve aynı anda çalışır. Süre 0 olunca dekor değişir, `durdur tümü` ise kutunun ve kâğıdın sonsuz döngülerini de keser.",
+        "Denerken her seferinde 30 saniye beklememek için süreyi geçici olarak 5 yap. Çalışınca 30'a geri almayı unutma."
+      ]
+    },
+    {
+      "heading": "Kendi projende aynı yol",
+      "body": [
+        {
+          "steps": [
+            "Plandaki ilk sürüm listesinden en önemli parçayı seç.",
+            "Bu parçanın diziyi hangi kuklaya ya da sahneye yazacağını belirle.",
+            "Diziyi kur ve hemen dene.",
+            "Çalışmıyorsa yeni parça ekleme, önce bunu düzelt.",
+            "Çalışınca kaydet. Dosya adına sürüm numarası koy: `kagit-avi-1`, `kagit-avi-2`."
+          ]
+        },
+        "Sürüm numarası işe yarar, çünkü yeni parça projeyi bozarsa bir önceki dosyaya dönebilirsin.",
+        {
+          "table": {
+            "head": ["Belirti", "Bakılacak yer"],
+            "rows": [
+              ["Kukla hiç kıpırdamıyor", "Dizi doğru kuklada mı, başında olay var mı?"],
+              ["Bir kez çalışıp duruyor", "Karar bloğu döngünün içinde mi?"],
+              ["Puan eski oyundan kalıyor", "Başlangıç değeri verilmiş mi?"],
+              ["Puan çok hızlı artıyor", "Değdikten sonra kukla başka yere gidiyor mu?"]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Parçalara ayırma", "meaning": "Büyük bir işi ayrı ayrı yapılıp denenebilen küçük işlere bölme." },
+    { "term": "Çarpışma denetimi", "meaning": "İki kuklanın birbirine değip değmediğine bakma." },
+    { "term": "Eş zamanlı çalışma", "meaning": "Birden fazla dizinin aynı anda çalışması." },
+    { "term": "Sürüm", "meaning": "Projenin belli bir andaki kaydedilmiş hâli." }
+  ],
+  "activity": {
+    "title": "İlk sürümü çıkar",
+    "duration": "60 dakika",
+    "materials": ["Scratch yüklü bilgisayar", "geçen haftaki plan ve akış şeması"],
+    "steps": [
+      "Planınızdaki işleri sırayla küçük kâğıtlara yazın. Üç bölüm açın: yapılacak, yapılıyor, bitti.",
+      "Dekoru ve kuklaları ekleyin ya da çizin. Kuklalara plandaki adlarını verin. Buna en çok 10 dakika ayırın.",
+      "Değişkenleri oluşturun ve bayrak dizisinde başlangıç değerlerini verin.",
+      "En önemli hareketi programlayıp deneyin. Çalışınca kâğıdını “bitti” bölümüne taşıyın ve projeyi 1 numaralı sürüm olarak kaydedin.",
+      "Karar ve döngü gereken parçaları tek tek ekleyin. Her parçadan sonra bayrağa basıp deneyin.",
+      "On dakikada bir klavye başındaki kişiyi değiştirin. Diğerleri planı okusun ve hataları söylesin.",
+      "Bitiş durumunu ekleyin: süre dolması, sorunun bitmesi ya da hikâyenin sonu.",
+      "Son sürümü kaydedin. Yetişmeyen işleri ve bildiğiniz hataları gelecek hafta için yazın."
+    ]
+  },
+  "worksheet": [
+    "Kâğıt Avı'nda kullanılan bir değişkeni, bir kararı ve bir döngüyü yaz. Her birinin görevini açıkla.",
+    "Kâğıt yakalanınca puan bir yerine sürekli artıyor. Hangi bloklar unutulmuş olabilir?",
+    "Oyuncu 3 kâğıt yakaladı, 2 kâğıt kaçırdı, sonra 1 kâğıt daha yakaladı. Puan kaçtır? Kaçan kâğıtlar puanı etkiler mi?",
+    "Süreyi sayan dizide `1 saniye bekle` bloğu olmasaydı ne olurdu?",
+    "Kendi projenden bir parça seç. Hangi kuklaya hangi blokları ekledin, nasıl denedin?"
+  ],
+  "quiz": [
+    { "question": "Büyük bir projeyi programlarken en güvenli yol hangisidir?", "options": ["Bütün blokları dizip en sonda bir kez denemek", "Küçük bir parça ekleyip denemek, sonra yenisine geçmek", "Önce sergiyi yapıp sonra programlamak", "Hatalı parçayı bırakıp yeni parçalar eklemek"], "answer": 1, "why": "Her parçadan sonra denersen hatanın son eklediğin yerde olduğunu bilirsin." },
+    { "question": "Düşen elma sepete değince puan 1 yerine 15 artıyor. En olası neden hangisidir?", "options": ["Sepetin rengi elmayla aynıdır.", "Puan değişkeninin adı kısadır.", "Elma değdikten sonra yerinde kalıyordur.", "Bilgisayarın saati yanlıştır."], "answer": 2, "why": "Elma sepete değmeye devam ederse döngünün her turunda karar yeniden doğru olur ve puan artar." },
+    { "question": "Süre bitince bütün kuklaların döngülerini de durduran blok hangisidir?", "options": ["durdur tümü", "gizle", "1 saniye bekle", "sonraki dekor"], "answer": 0, "why": "“Durdur tümü” projedeki çalışan bütün dizileri keser, diğer bloklar döngülere dokunmaz." },
+    { "question": "Düşen kuklanın her seferinde farklı bir yerden başlaması için hangi blok kullanılır?", "options": ["2 saniye boyunca “Merhaba!” de", "kenara geldiyse sek", "dönüş stilini sol-sağ yap", "-200 ile 200 arasında rastgele bir sayı seç"], "answer": 3, "why": "Rastgele sayı x konumuna verilince kukla her seferinde sahnenin başka bir yerinden düşer." },
+    { "question": "Süre dizisi: süre 5 yap, süre = 0 olana kadar tekrarla: 1 saniye bekle, süreyi 1 azalt. Döngü yaklaşık kaç saniye sürer?", "options": ["1", "5", "6", "10"], "answer": 1, "why": "Süre 5'ten 0'a inene kadar döngü 5 kez döner ve her tur 1 saniye sürer." },
+    { "question": "Projeyi “oyun-1”, “oyun-2” gibi ayrı sürümlerle kaydetmenin yararı nedir?", "options": ["Programın daha hızlı çalışması", "Kuklaların daha büyük görünmesi", "Test yapmaya gerek kalmaması", "Bozulursa çalışan sürüme dönebilmek"], "answer": 3, "why": "Önceki çalışan sürüm saklandığı için bozulan bir değişiklik bütün emeği götürmez." }
+  ]
+}

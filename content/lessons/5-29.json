@@ -1,0 +1,130 @@
+{
+  "summary": "Oyundaki puan nerede tutulur? Değişen ve değişmeyen değerleri ayırıyor, Scratch'te değişken oluşturup puan sayan bir oyun yapıyoruz.",
+  "goals": [
+    "Bir oyundaki sabitleri ve değişkenleri ayırt edersin.",
+    "Scratch'te değişken oluşturur, değerini belirler ve değiştirirsin.",
+    "Bir dizinin sonunda değişkenin hangi değeri taşıdığını adım adım bulursun."
+  ],
+  "sections": [
+    {
+      "heading": "Neler değişir, neler aynı kalır?",
+      "body": [
+        "Bir basketbol maçı düşün. Maç sürerken skor ve kalan süre değişir. Potanın yüksekliği ise maçın başında neyse sonunda da odur.",
+        "Program çalışırken değeri değişebilen bilgiye **değişken**, başından sonuna kadar aynı kalan bilgiye **sabit** denir.",
+        {
+          "table": {
+            "head": ["Oyun", "Sabit", "Değişken"],
+            "rows": [
+              ["Basketbol maçı", "Pota yüksekliği, saha ölçüsü", "Skor, kalan süre"],
+              ["Saklambaç", "Ebenin sayacağı sayı", "Bulunan oyuncu sayısı"],
+              ["Bilgisayar oyunu", "Bir elmanın kazandırdığı puan", "Toplam puan, kalan can"]
+            ]
+          }
+        },
+        "Değişkeni üstünde etiketi olan bir kutu gibi düşünebilirsin. Etiket kutunun adıdır, örneğin `puan`. İçinde aynı anda tek bir değer durur. Yeni değer koyunca eskisi gider."
+      ]
+    },
+    {
+      "heading": "Scratch'te değişken oluştur",
+      "body": [
+        {
+          "steps": [
+            "`Değişkenler` kategorisine gir ve `Bir Değişken Oluştur` düğmesine tıkla.",
+            "Ne tuttuğunu anlatan bir ad yaz: `puan`. `a` ya da `x1` gibi adlar sonradan karışıklık çıkarır.",
+            "`Tüm kuklalar için` seçiliyken onayla. Değişken sahnenin köşesinde görünür."
+          ]
+        },
+        "En çok iki blok kullanacaksın ve bunlar farklı işler yapar:",
+        {
+          "table": {
+            "head": ["Blok", "Ne yapar?", "puan 5 iken sonuç"],
+            "rows": [
+              ["puan değişkenini 3 yap", "Eski değeri silip yenisini yazar", "3"],
+              ["puan i 3 kadar değiştir", "Eski değerin üstüne ekler", "8"],
+              ["puan i -3 kadar değiştir", "Eski değerden çıkarır", "2"]
+            ]
+          }
+        },
+        { "note": "Scratch'in Türkçesinde ekler ayrı durur: “puan i” sözü “puanı” demektir. Kutuya her ad gelebildiği için ek otomatik uyum sağlamaz." }
+      ]
+    },
+    {
+      "heading": "Elma yakalama oyunu",
+      "body": [
+        "Kütüphaneden `Apple` kuklasını ekle, kediyi sil. `puan` ve `kalan` adlı iki değişken oluştur. İlk dizi oyunu başlangıç durumuna getirir:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "data", "text": "puan değişkenini 0 yap" },
+            { "kind": "data", "text": "kalan değişkenini 10 yap" }
+          ]
+        },
+        "İkinci dizi elmaya her tıkladığında çalışır:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "bu kuklaya tıklandığında" },
+            { "kind": "data", "text": "puan i 1 kadar değiştir" },
+            { "kind": "data", "text": "kalan i -1 kadar değiştir" },
+            { "kind": "motion", "text": "rastgele konum e git" }
+          ]
+        },
+        "Üç kez tıkladıktan sonra puan 3, kalan 7 olur. İki sayının toplamı hep 10'dur.",
+        "İlk diziyi yazmazsan ne olur? Oyunu yeniden başlatınca puan sıfırlanmaz, eski oyundan kaldığı yerden devam eder. Bu yüzden değişkenlere programın başında **başlangıç değeri** verilir.",
+        "Buradaki 1 ve 10 sayıları oyunun sabitleridir. Scratch'te sabitler için ayrı bir blok yoktur, değeri bloğun içine yazarız ya da bir değişkene koyup hiç değiştirmeyiz."
+      ]
+    },
+    {
+      "heading": "Cevabı sakla",
+      "body": [
+        "Değişkenler sayı kadar yazı da tutar. `Algılama` kategorisindeki soru bloğuna verilen cevap `yanıt` bloğunda durur. İkinci soru sorulunca `yanıt` değişir ve ilk cevap kaybolur. Kaybetmemek için onu bir değişkene koyarız:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "sensing", "text": "“Takma adın ne?” diye sor ve bekle" },
+            { "kind": "data", "text": "takma ad değişkenini yanıt yap" },
+            { "kind": "sensing", "text": "“En sevdiğin renk ne?” diye sor ve bekle" },
+            { "kind": "data", "text": "renk değişkenini yanıt yap" },
+            { "kind": "looks", "text": "2 saniye boyunca takma ad de" },
+            { "kind": "looks", "text": "2 saniye boyunca renk de" }
+          ]
+        },
+        "Soruda gerçek ad yerine takma ad istedik. Program yalnızca senin bilgisayarında çalışsa da bu iyi bir alışkanlıktır."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Değişken", "meaning": "Program çalışırken değeri değişebilen, adı olan bilgi yeri." },
+    { "term": "Sabit", "meaning": "Program boyunca değeri aynı kalan bilgi." },
+    { "term": "Başlangıç değeri", "meaning": "Program başlarken değişkene verilen ilk değer." },
+    { "term": "Yanıt", "meaning": "Scratch'te sorulan son soruya yazılan cevabı tutan blok." }
+  ],
+  "activity": {
+    "title": "Elmayı küçült, oyunu zorlaştır",
+    "duration": "40 dakika",
+    "materials": ["Scratch yüklü bilgisayar", "defter"],
+    "steps": [
+      "Başlamadan önce sevdiğin bir oyunu seç ve defterine iki sabitini, iki değişkenini yaz.",
+      "Scratch'te elma yakalama oyununun iki dizisini kur ve dene.",
+      "Bayrağa tıklayıp dört kez elmaya bas. Puan 4, kalan 6 olmalı. Değilse dizileri karşılaştır.",
+      "Bayrak dizisinin sonuna `boyutu % 100 yap`, tıklama dizisinin sonuna `boyutu -5 birim değiştir` ekle. Elma her tıklamada küçülsün.",
+      "İkinci bir kukla ekle, örneğin `Bananas`. Ona tıklanınca puan 2 azalsın: `puan i -2 kadar değiştir`, ardından `rastgele konum e git`.",
+      "Defterine şu tabloyu çiz: tıklanan kukla, puan. Arkadaşın beş kez tıklasın, sen her tıklamadan önce yeni puanı tahmin edip yaz.",
+      "Projeni bilgisayara kaydet."
+    ]
+  },
+  "worksheet": [
+    "Voleybol için iki sabit ve iki değişken yaz.",
+    "puan değişkenini 4 yap, puan i 3 kadar değiştir, puan i -2 kadar değiştir. Her bloktan sonra puanı yaz.",
+    "“Yap” bloğu ile “kadar değiştir” bloğu arasındaki farkı bir örnekle anlat.",
+    "Oyunu her başlattığında puan eski oyundan kalıyor. Hangi blok, nereye eklenmeli?",
+    "Oyuncunun üç canı var ve her hatada biri gidiyor. Bunun için gereken iki değişken bloğunu yaz."
+  ],
+  "quiz": [
+    { "question": "Futbol maçında aşağıdakilerden hangisi değişkene örnektir?", "options": ["Kalenin genişliği", "Takımların skoru", "Topun yuvarlak olması", "Sahanın uzunluğu"], "answer": 1, "why": "Skor maç sürerken değişir, diğerleri maç boyunca aynı kalır." },
+    { "question": "can değişkenini 3 yap, can i -1 kadar değiştir, can i -1 kadar değiştir. Sonunda can kaçtır?", "options": ["3", "2", "0", "1"], "answer": 3, "why": "Can önce 3 olur, sonra iki kez 1 azalır: 3, 2, 1." },
+    { "question": "puan değişkenini 5 yap, puan i 3 kadar değiştir, puan değişkenini 2 yap. Sonunda puan kaçtır?", "options": ["2", "10", "8", "5"], "answer": 0, "why": "“Yap” bloğu eski değeri silip yenisini yazar, son blok puanı 2 yapar." },
+    { "question": "Yeşil bayrak dizisinin başına “puan değişkenini 0 yap” bloğu neden konur?", "options": ["Puanı sahneden gizlemek için", "Puanın hiç artmamasını sağlamak için", "Her oyuna sıfır puanla başlamak için", "Değişkenin adını değiştirmek için"], "answer": 2, "why": "Başlangıç değeri verilmezse değişken önceki oyundan kalan sayıyla devam eder." },
+    { "question": "Oyundaki kalan süreyi tutacak değişken için en anlaşılır ad hangisidir?", "options": ["a", "süre", "şey2", "yeni"], "answer": 1, "why": "Ad, değişkenin ne tuttuğunu söylerse programı okuyan herkes anlar." },
+    { "question": "Scratch'te iki soru art arda soruluyor. İlk cevabı kaybetmemek için ne yapılır?", "options": ["İkinci sorudan önce yanıt bir değişkene konur.", "İki soru aynı anda sorulur.", "İkinci sorudan önce 1 saniye beklenir.", "Kukla ikinci sorudan sonra gizlenir."], "answer": 0, "why": "Yanıt bloğu yalnızca son cevabı tutar, bu yüzden ilk cevap ikinci sorudan önce saklanmalıdır." }
+  ]
+}

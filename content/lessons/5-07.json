@@ -1,0 +1,137 @@
+{
+  "summary": "Dosyaların çoğaldıkça aradığını bulmak zorlaşır. Klasör kurmayı, dosyaya doğru ad vermeyi, uzantıları tanımayı ve sıkıştırmayı öğreniyoruz.",
+  "goals": [
+    "Klasör açar, dosyaları kopyalar, taşır, yeniden adlandırır ve silersin.",
+    "Uzantısına bakarak dosyanın türünü ve hangi programla açılacağını tahmin edersin.",
+    "Dosya sıkıştırmanın ne zaman işe yaradığını açıklarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Dosya, klasör ve yol",
+      "body": [
+        "Yazdığın metin, çektiğin fotoğraf, kaydettiğin ses birer **dosyadır**. **Klasör**, dosyaları bir arada tutan dijital bir dolap gözüdür. Klasörün içine başka klasörler de koyabilirsin.",
+        "Bir dosyaya ulaşmak için sırayla açılan klasörlere **dosya yolu** denir. Örneğin Belgeler, sonra Bilisim, sonra Hafta07. Pardus'ta bu yol `Belgeler/Bilisim/Hafta07` biçiminde yazılır.",
+        {
+          "table": {
+            "head": ["Klasör", "İçine ne konur?"],
+            "rows": [
+              ["`Belgeler`", "Yazı, tablo ve sunumlar"],
+              ["`Resimler`", "Fotoğraf ve çizimler"],
+              ["`İndirilenler`", "İnternetten inen dosyalar"],
+              ["`Çöp`", "Sildiğin dosyalar, boşaltılana kadar burada bekler"]
+            ]
+          }
+        },
+        "Masaüstüne her şeyi bırakmak, okul çantasının içine her şeyi atmaya benzer. Başta kolaydır, bir ay sonra aradığını bulamazsın."
+      ]
+    },
+    {
+      "heading": "Uzantı dosyanın türünü söyler",
+      "body": [
+        "Dosya adının sonunda, noktadan sonra gelen kısa bölüme **uzantı** denir. `kedi.png` dosyasında ad `kedi`, uzantı `png`dir. Bilgisayar çoğu zaman uzantıya bakarak dosyayı hangi programla açacağını seçer.",
+        {
+          "table": {
+            "head": ["Tür", "Uzantılar", "Örnek program"],
+            "rows": [
+              ["Düz metin", "`.txt`", "Metin düzenleyici"],
+              ["Yazı belgesi", "`.odt`, `.docx`", "LibreOffice Writer"],
+              ["Resim", "`.png`, `.jpg`", "Resim görüntüleyici, GIMP"],
+              ["Ses", "`.mp3`, `.ogg`", "Müzik çalar, Audacity"],
+              ["Video", "`.mp4`", "Video oynatıcı"],
+              ["Sıkıştırılmış dosya", "`.zip`", "Arşiv yöneticisi"]
+            ]
+          }
+        },
+        "Uzantıyı elle değiştirmek dosyayı dönüştürmez. `sarki.mp3` dosyasının adını `sarki.png` yaparsan resim elde etmezsin, yalnızca bilgisayarın kafası karışır.",
+        { "note": "Tanımadığın birinden gelen dosyayı, uzantısı tanıdık görünse bile açma. Önce bir yetişkine sor." }
+      ]
+    },
+    {
+      "heading": "Temel işlemler",
+      "body": [
+        "Bu işlemlerin çoğunu dosyaya sağ tıklayınca açılan menüde bulursun. Kısayollar işi hızlandırır.",
+        {
+          "table": {
+            "head": ["İşlem", "Nasıl yapılır?", "Sonuç"],
+            "rows": [
+              ["Yeni klasör", "Boş yere sağ tıkla, klasör oluşturmayı seç.", "Boş bir klasör açılır."],
+              ["Yeniden adlandır", "Dosyayı seç, `F2` tuşuna bas.", "İçerik değişmez, ad değişir."],
+              ["Kopyala", "`Ctrl` + `C`, sonra hedefte `Ctrl` + `V`", "Dosya iki yerde de bulunur."],
+              ["Taşı", "`Ctrl` + `X`, sonra hedefte `Ctrl` + `V`", "Dosya eski yerinden kalkar, yeni yere gelir."],
+              ["Sil", "`Delete`", "Dosya çöpe gider, oradan geri alınabilir."],
+              ["Geri al", "`Ctrl` + `Z`", "Son işlem geri döner."]
+            ]
+          }
+        },
+        "Aradığın dosyayı bulamazsan dosya yöneticisinin arama özelliğini kullan. Listeyi ada, türe, boyuta ya da değiştirilme tarihine göre sıralamak da işe yarar. En son çalıştığın dosya, tarihe göre sıralayınca listenin ucunda çıkar."
+      ]
+    },
+    {
+      "heading": "Aranınca bulunan adlar",
+      "body": [
+        "`yeni belge 3 son SON.odt` adı birkaç hafta sonra hiçbir şey anlatmaz. İyi bir ad şu üç bilgiyi verir: konu, tarih, sürüm.",
+        {
+          "table": {
+            "head": ["Zayıf ad", "İyi ad"],
+            "rows": [
+              ["`odev.odt`", "`fen-gunes-sistemi-2026-10-26.odt`"],
+              ["`resim1.png`", "`afis-su-tasarrufu-taslak.png`"],
+              ["`asdf.txt`", "`gezi-notlari-muze.txt`"]
+            ]
+          }
+        },
+        {
+          "list": [
+            "Tarihi yıl, ay, gün sırasıyla yazarsan dosyalar kendiliğinden tarih sırasına girer.",
+            "Eğik çizgi, soru işareti ve yıldız gibi işaretleri kullanma. Bazı sistemler bunları kabul etmez.",
+            "Kelimeleri kısa çizgiyle ayır, uzantıya dokunma."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sıkıştırma nasıl yer kazandırır?",
+      "body": [
+        "Bir satırda yan yana 6 beyaz, 3 siyah, 5 beyaz kare olsun. Bunu tek tek yazmak yerine kısaca `6B 3S 5B` yazabilirsin. Bilgi aynı kaldı, yazı kısaldı. **Sıkıştırma** programları da tekrar eden kısımları bunun gibi kısa yollarla yazar.",
+        "Sıkıştırmanın iki yararı vardır: Dosyalar daha az yer tutar ve birçok dosya tek bir pakette toplanır. Dosyalara sağ tıklayıp sıkıştırma seçeneğini kullanınca `.zip` uzantılı bir paket oluşur. İçindekileri kullanmak için paketi yeniden **çıkarman** gerekir.",
+        "Her dosya aynı oranda küçülmez. Metinler çok küçülür. `.jpg` ve `.mp3` dosyaları zaten sıkıştırılmış olduğu için zip paketinde boyutları pek değişmez."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Dosya", "meaning": "Adı olan ve depolama biriminde saklanan yazı, resim, ses gibi veri." },
+    { "term": "Klasör", "meaning": "Dosyaları ve başka klasörleri bir arada tutan bölüm." },
+    { "term": "Dosya uzantısı", "meaning": "Dosya adının sonunda, noktadan sonra gelen ve türü gösteren bölüm." },
+    { "term": "Dosya yolu", "meaning": "Bir dosyaya ulaşmak için izlenen klasör sırası." },
+    { "term": "Sıkıştırma", "meaning": "Verinin daha az yer tutacak biçimde yeniden yazılması." }
+  ],
+  "activity": {
+    "title": "Dağınık klasörü topla",
+    "duration": "35 dakika",
+    "materials": ["bilgisayar", "metin düzenleyici", "kâğıt", "kalem"],
+    "steps": [
+      "`Belgeler` içinde `Bilisim` adlı bir klasör aç. Onun içine `Metinler`, `Resimler` ve `Arsiv` klasörlerini kur.",
+      "Metin düzenleyicide üç kısa metin yazıp `Bilisim` klasörüne kaydet. Adları bilerek kötü olsun: `a.txt`, `b.txt`, `yeni.txt`.",
+      "Üç dosyayı `F2` ile yeniden adlandır. Adlarda konu ve tarih bulunsun.",
+      "Birini `Metinler` klasörüne kopyala, ötekini taşı. Eski yerlerine bakıp farkı defterine yaz.",
+      "Kalan dosyayı sil, sonra çöpten geri getir.",
+      "`Metinler` klasörüne sağ tıklayıp sıkıştır, oluşan paketi `Arsiv` klasörüne taşı.",
+      "Klasör düzenini kâğıda ağaç gibi çiz. Yanındaki arkadaşın yalnızca çizime bakarak bir dosyanı bulsun."
+    ]
+  },
+  "worksheet": [
+    "Kopyalamak ile taşımak arasındaki fark nedir? Bir örnekle açıkla.",
+    "`tatil.jpg`, `siir.odt`, `mars.mp3` ve `oyun.zip` dosyalarının türlerini yaz.",
+    "`odev son yeni.odt` adını daha iyi bir adla değiştir ve nedenini yaz.",
+    "Şu satırı kısalt: beyaz, beyaz, beyaz, beyaz, siyah, siyah, beyaz, beyaz, beyaz.",
+    "Derslerin için bir klasör ağacı çiz. En az iki kat olsun."
+  ],
+  "quiz": [
+    { "question": "Bir dosyayı `Ctrl` + `X` ve `Ctrl` + `V` ile başka klasöre aldın. Sonuç ne olur?", "options": ["Dosya iki klasörde de bulunur.", "Dosya kalıcı olarak silinir.", "Dosyanın türü değişir.", "Dosya yeni klasöre taşınır."], "answer": 3, "why": "Kesip yapıştırmak taşımaktır. Dosya eski yerinden kalkar. İki yerde kalması için kopyalamak gerekir." },
+    { "question": "`mars.ogg` dosyası hangi türdedir?", "options": ["Ses", "Resim", "Düz metin", "Sunum"], "answer": 0, "why": "`.ogg` uzantısı, `.mp3` gibi ses dosyalarında kullanılır." },
+    { "question": "Hangi dosya adı aylar sonra en kolay bulunur?", "options": ["`yeni belge son hali.odt`", "`fen-hucre-2026-11.odt`", "`xyz123.odt`", "`odev odev odev son.odt`"], "answer": 1, "why": "Adında konu ve tarih olan dosya, açılmadan da ne olduğunu anlatır." },
+    { "question": "Selin `kus.jpg` dosyasının adını `kus.mp3` yaptı. Ne olur?", "options": ["Fotoğraf kuş sesine dönüşür.", "Dosyanın boyutu yarıya iner.", "İçerik yine resim olarak kalır.", "Dosya hem resim hem ses olarak çalışır."], "answer": 2, "why": "Uzantı yalnızca türü gösteren bir etikettir. Etiketi değiştirmek içeriği dönüştürmez." },
+    { "question": "Hangi dosya zip paketine konunca en çok küçülür?", "options": ["Tekrarlı satırlardan oluşan bir metin", "Telefonla çekilmiş bir `.jpg` fotoğraf", "Bir `.mp3` şarkı dosyası", "Daha önce sıkıştırılmış bir `.zip` paketi"], "answer": 0, "why": "Sıkıştırma tekrarları kısaltır. Ötekiler zaten sıkıştırılmış olduğu için pek küçülmez." },
+    { "question": "Yanlışlıkla bilgisayarındaki bir dosyayı `Delete` ile sildin. Önce nereye bakmalısın?", "options": ["Yazıcı ayarlarına", "Çöp klasörüne", "Tarayıcı geçmişine", "Klavye ayarlarına"], "answer": 1, "why": "Silinen dosya, çöp boşaltılana kadar orada bekler ve geri alınabilir." }
+  ]
+}

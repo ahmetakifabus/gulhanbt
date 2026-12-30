@@ -1,0 +1,132 @@
+{
+  "summary": "Kişisel verini tanıyor, güçlü şifre kurmayı ve tuzak mesajları fark etmeyi öğreniyoruz. Bilgi güvenliğinin üç temel parçasını da olaylarla ayırıyoruz.",
+  "goals": [
+    "Paylaşılabilecek bilgi ile gizli kalması gereken kişisel veriyi ayırırsın.",
+    "Güçlü bir şifre kurar, iki adımlı doğrulamanın yararını açıklarsın.",
+    "Bir olayda gizlilik, bütünlük ya da erişilebilirlikten hangisinin bozulduğunu bulursun."
+  ],
+  "sections": [
+    {
+      "heading": "Kişisel verini tanı",
+      "body": [
+        "**Kişisel veri**, seni tanıtan ya da sana ulaşmayı sağlayan her türlü bilgidir. Tek başına zararsız görünen bilgiler birleşince çok şey anlatır. Okulunun adı, servis saatin ve fotoğrafın yan yana gelince bir yabancı seni bulabilir.",
+        {
+          "table": {
+            "head": ["Genel bilgi", "Kişisel veri"],
+            "rows": [
+              ["En sevdiğin mevsim", "Adın, soyadın ve T.C. kimlik numaran"],
+              ["Tuttuğun takım", "Ev adresin ve telefon numaran"],
+              ["Beğendiğin kitap", "Fotoğrafın ve sesin"],
+              ["Bildiğin satranç açılışı", "Okulun, konumun ve sağlık bilgilerin"]
+            ]
+          }
+        },
+        "**Şifreni** ise hiç kimseye verme. En yakın arkadaşın ve oyun yöneticisi olduğunu söyleyen kişi de buna dâhildir. Yaşın küçük olduğu için ailenin bilmesi ayrıdır.",
+        "Yapay zekâ sohbet araçlarına da adını, okulunu ya da fotoğrafını yazma. Yazdıkların kaydedilebilir."
+      ]
+    },
+    {
+      "heading": "Riskleri tanı",
+      "body": [
+        {
+          "table": {
+            "head": ["Risk", "Nasıl görünür?", "Önlem"],
+            "rows": [
+              ["Zararlı yazılım", "“Bedava hile programı” diye indirilen dosya", "Programı yalnızca güvenilir kaynaktan, yetişkinle birlikte kur."],
+              ["Oltalama", "“Hesabın kapanıyor, hemen tıkla” yazan mesaj", "Bağlantıya dokunma, siteyi adresini kendin yazarak aç."],
+              ["Sosyal mühendislik", "Güven kazanıp bilgi isteyen kişi", "Acele ettiren ve sır saklamanı isteyen kişiye bilgi verme."],
+              ["Kimlik hırsızlığı", "Senin adınla açılmış sahte hesap", "Ekran görüntüsü al, yetişkine haber ver, siteye bildir."],
+              ["Herkese açık Wi-Fi", "Kafedeki şifresiz ağ", "Bu ağda şifre girme, kişisel bilgi gönderme."]
+            ]
+          }
+        },
+        "**Oltalama**, balık oltasındaki yem gibi çalışır. Yem bazen ödül, bazen korkudur. Yazım hataları, tuhaf adresler ve “son 10 dakika” gibi baskılar ipucudur. Ama iyi hazırlanmış bir tuzakta bu ipuçları olmayabilir. Beklemediğin her mesajda dur ve sor."
+      ]
+    },
+    {
+      "heading": "Güçlü şifre kur",
+      "body": [
+        "Şifre kırmaya çalışan programlar önce sık kullanılan sözcükleri ve doğum tarihlerini dener. Uzun ve tahmin edilmesi zor şifre onları durdurur.",
+        {
+          "list": [
+            "En az 12 karakter olsun. Uzunluk çok işe yarar.",
+            "Büyük harf, küçük harf, rakam ve işaret içersin.",
+            "Adın, takımın, doğum yılın ya da `123456` bulunmasın.",
+            "Her hesapta farklı bir şifre kullan. Biri çalınırsa ötekiler korunur."
+          ]
+        },
+        "Akılda kalan bir yöntem: Birbiriyle ilgisiz kelimeler seç, aralarına işaret ve rakam koy. Örneğin limon, tren ve bulut kelimelerinden `Limon7-tren-BULUT!` çıkar. Bu örneği kullanma, artık herkes biliyor. Kendininkini kur ve kimseye gösterme.",
+        "**İki adımlı doğrulama**, şifreden sonra ikinci bir kanıt ister. Bu, telefona gelen bir kod olabilir. Biri şifreni öğrense bile kod olmadan giremez. Gelen kodu da kimseye söyleme.",
+        { "note": "Ortak bilgisayarda işin bitince hesabından çıkış yap. Sekmeyi kapatmak her zaman çıkış yapmak değildir." }
+      ]
+    },
+    {
+      "heading": "Bilgi güvenliğinin üç parçası",
+      "body": [
+        "Güvenlik uzmanları bir bilgiyi korurken üç şeye bakar:",
+        {
+          "table": {
+            "head": ["Parça", "Anlamı", "Bozulursa"],
+            "rows": [
+              ["Gizlilik", "Bilgiyi yalnızca yetkili kişiler görür.", "Bir mağazanın müşteri listesi internete sızar."],
+              ["Bütünlük", "Bilgi izinsiz değiştirilmez.", "Biri proje dosyana girip sonuçları değiştirir."],
+              ["Erişilebilirlik", "Yetkili kişi bilgiye gerektiğinde ulaşır.", "Ödev sitesi çöker, kimse giremez."]
+            ]
+          }
+        },
+        "Her parçanın önlemi farklıdır. Gizlilik için şifre ve gizlilik ayarı, bütünlük için düzenleme yetkisini sınırlamak, erişilebilirlik için **yedek** almak işe yarar."
+      ]
+    },
+    {
+      "heading": "Bağlantı ve ayar kontrolü",
+      "body": [
+        "Adres `https` ile başlıyorsa ya da tarayıcı bağlantının güvenli olduğunu gösteren kilit simgesi veriyorsa, sen ile site arasındaki veri şifreli gider. Yolda biri baksa bile okuyamaz.",
+        "Yalnız kilit, sitenin sahibinin dürüst olduğunu göstermez. Dolandırıcılar da `https` kullanan site açabilir. Önce adresin doğru yazıldığına, sonra kilide bak.",
+        {
+          "steps": [
+            "Hesabının gizlilik ayarını ailenle birlikte aç, paylaşımları yalnızca tanıdıkların göreceği biçime getir.",
+            "Uygulamaların kamera, mikrofon ve konum izinlerine bak. Gerekmeyeni kapat.",
+            "İşletim sistemi ve uygulama güncellemelerini ertelemeden yaptır. Güncellemeler bulunan açıkları kapatır."
+          ]
+        }
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Kişisel veri", "meaning": "Bir kişiyi tanıtan ya da ona ulaşmayı sağlayan bilgi." },
+    { "term": "Siber güvenlik", "meaning": "Cihazları, hesapları ve verileri dijital saldırılara karşı koruma çalışmaları." },
+    { "term": "Oltalama", "meaning": "Kişiyi sahte mesaj ya da siteyle kandırıp bilgisini alma yöntemi." },
+    { "term": "Zararlı yazılım", "meaning": "Cihaza ya da verilere zarar vermek için hazırlanmış program." },
+    { "term": "İki adımlı doğrulama", "meaning": "Girişte şifreye ek olarak ikinci bir kanıt istenmesi." },
+    { "term": "Bütünlük", "meaning": "Bilginin izinsiz değiştirilmeden, olduğu gibi kalması." }
+  ],
+  "activity": {
+    "title": "Güvenlik masası",
+    "duration": "40 dakika",
+    "materials": ["grup başına 6 kâğıt", "kalem"],
+    "steps": [
+      "Dörder kişilik gruplar kurun. Her grup, bir oyun hesabının güvenlik ekibi olsun.",
+      "Altı kâğıda birer olay yazın. Gizlilik, bütünlük ve erişilebilirlik için ikişer olay bulunsun. Örnek: “Oyuncunun kayıtlı seviyesi biri tarafından değiştirilmiş.”",
+      "Kartları başka bir grupla değiştirin. Gelen her olayda hangi parçanın bozulduğunu bulup kartın arkasına yazın.",
+      "Her olaya bir önlem önerin.",
+      "Bir sahte mesaj tasarlayın. İçine üç ipucu saklayın: acele, ödül, tuhaf adres. Gerçek kurum adı kullanmayın ve mesajı yalnızca kâğıtta bırakın.",
+      "Yan grup ipuçlarını bulsun ve bu mesajı alan kişiye ne yapması gerektiğini söylesin.",
+      "Son beş dakikada, gerçek şifrenizi yazmadan, kurallara uyan uydurma bir şifre kurup hangi kurallara uyduğunu açıklayın. Kâğıtları yırtıp atın."
+    ]
+  },
+  "worksheet": [
+    "En sevdiğin yemek, telefon numaran, okulunun adı, izlediğin çizgi film ve fotoğrafın: Bunları genel bilgi ve kişisel veri diye ayır.",
+    "`ayse2015` şifresinin iki zayıf yanını yaz. Nasıl güçlendirilebilirdi?",
+    "Bir oyun içinde “Yöneticiyim, ödülün için şifreni yaz” mesajı geldi. Ne yaparsın, neden?",
+    "Gizlilik, bütünlük ve erişilebilirlik için okuldan birer örnek olay yaz.",
+    "İki adımlı doğrulamayı, iki kilitli bir kapı örneğiyle anlat."
+  ],
+  "quiz": [
+    { "question": "Hangisi kişisel veridir?", "options": ["En sevdiğin renk", "Ev adresin", "Beğendiğin çorba", "Bildiğin bir fıkra"], "answer": 1, "why": "Ev adresi sana ulaşmayı sağlar. Ötekiler çok sayıda kişi için ortak olabilecek genel bilgilerdir." },
+    { "question": "Hangi şifre daha güçlüdür?", "options": ["`123456789`", "`kelebekler`", "`ali2015`", "`Kavun4-vapur?`"], "answer": 3, "why": "Uzundur, farklı türde karakterler içerir ve kişisel bilgiyle tahmin edilemez." },
+    { "question": "“Hesabın 10 dakika içinde kapanacak, şifreni bu bağlantıya yaz” mesajı aldın. Ne yapmalısın?", "options": ["Bağlantıya dokunmayıp bir yetişkine göstermelisin.", "Süre dolmadan şifreni yazmalısın.", "Mesajı arkadaşlarına iletip denemelerini istemelisin.", "Cevap olarak eski şifreni göndermelisin."], "answer": 0, "why": "Acele ettiren ve şifre isteyen mesajlar oltalamanın tipik özelliğidir." },
+    { "question": "Biri izinsiz girip bir öğrencinin kayıtlı notlarını değiştirdi. Bilgi güvenliğinin hangi parçası bozuldu?", "options": ["Ergonomi", "Çözünürlük", "Bütünlük", "Erişilebilirlik"], "answer": 2, "why": "Bütünlük, bilginin izinsiz değiştirilmeden kalmasıdır. Not değişince bu bozulmuştur." },
+    { "question": "Şifresi çalınan Arda'nın hesabına yine de girilemedi. Bunu en olası hangi önlem sağladı?", "options": ["Kısa kullanıcı adı", "İki adımlı doğrulama", "Büyük ekran kullanması", "Koyu renkli tema"], "answer": 1, "why": "İkinci adımda istenen kod saldırganda olmadığı için şifre tek başına yetmedi." },
+    { "question": "Bir sitenin adresi `https` ile başlıyor. Bundan kesin olarak ne anlaşılır?", "options": ["Site sahibinin dürüst olduğu", "Sitedeki bilgilerin doğru olduğu", "Verinin yolda şifreli taşındığı", "Sitenin devlete ait olduğu"], "answer": 2, "why": "`https` yalnızca bağlantıyı korur. Sahte siteler de kullanabildiği için adrese ayrıca bakılmalıdır." }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "summary": "İnternette de bir kimliğin ve arkanda bıraktığın izler var. Dijital kimliğini, ayak izini ve dijital vatandaşlık uygulamalarını tanıyoruz.",
+  "goals": [
+    "Dijital kimliğini oluşturan parçaları sayarsın.",
+    "Bilerek ve farkında olmadan bırakılan dijital izleri ayırırsın.",
+    "Dijital vatandaşlık uygulamalarını kullanım alanlarına göre gruplandırırsın."
+  ],
+  "sections": [
+    {
+      "heading": "Dijital kimlik",
+      "body": [
+        "Cüzdandaki kimlik kartı seni resmî işlerde tanıtır. İnternette ise seni kullanıcı adın, profil resmin, hesapların, yazdıkların ve beğendiklerin tanıtır. Bunların tümü **dijital kimliğini** oluşturur.",
+        "Oyundaki takma adın da dijital kimliğinin parçasıdır, EBA hesabın da. İnsanlar seni bu parçalara bakarak tanır ve hakkında bir fikir edinir.",
+        {
+          "table": {
+            "head": ["Parça", "Güvenli seçim", "Riskli seçim"],
+            "rows": [
+              ["Kullanıcı adı", "`MaviKaplumbaga`", "Ad, soyad ve doğum yılını içeren bir ad"],
+              ["Profil resmi", "Çizim ya da nesne resmi", "Okul formasıyla çekilmiş fotoğraf"],
+              ["Hakkında yazısı", "“Satranç severim.”", "Okul adı, mahalle, telefon numarası"],
+              ["Gizlilik ayarı", "Yalnızca tanıdıklar görsün", "Herkes görsün"]
+            ]
+          }
+        },
+        "Sosyal medya hizmetlerinin yaş sınırı vardır. Çoğu, 13 yaşından küçüklerin hesap açmasına izin vermez. Yaşını büyük göstermek hem kurala aykırıdır hem de seni yaşına uygun olmayan içeriklerle karşı karşıya bırakır."
+      ]
+    },
+    {
+      "heading": "Dijital ayak izi",
+      "body": [
+        "Kumda yürüyünce iz kalır. İnternette gezinirken de iz kalır. Buna **dijital ayak izi** denir ve iki yolla oluşur.",
+        {
+          "table": {
+            "head": ["Tür", "Nasıl oluşur?", "Örnek"],
+            "rows": [
+              ["Etkin iz", "Sen bilerek bırakırsın.", "Yorum yazmak, fotoğraf paylaşmak, forma ad girmek"],
+              ["Edilgen iz", "Sen fark etmeden kaydedilir.", "Ziyaret edilen sayfalar, arama geçmişi, konum bilgisi"]
+            ]
+          }
+        },
+        "Spor ayakkabısı aradıktan sonra başka sitelerde ayakkabı reklamı görmen, çoğu zaman edilgen izlerinle ilgilidir.",
+        "Kumdaki izi dalga siler. Dijital iz ise uzun süre kalabilir. Bir paylaşımı silsen bile biri onun ekran görüntüsünü almış olabilir. Bu izin iyi tarafı da vardır: Güzel bir proje, kibar bir yorum da arkanda kalır.",
+        { "note": "Paylaşmadan önce kendine sor: Bunu öğretmenim, ailem ve hiç tanımadığım biri görse rahatsız olur muyum?" }
+      ]
+    },
+    {
+      "heading": "Dijital vatandaşlık uygulamaları",
+      "body": [
+        "Vatandaşın hakları ve sorumlulukları vardır. **Dijital vatandaş**, bu hak ve sorumlulukları internette de bilen ve uygulayan kişidir. Pek çok hizmet artık dijital ortamda sunulur. Bunların bir bölümünü yetişkinler kullanır, sen ne işe yaradıklarını bilmelisin.",
+        {
+          "table": {
+            "head": ["Alan", "Uygulama", "Ne yapılır?"],
+            "rows": [
+              ["Resmî işlemler", "e-Devlet Kapısı", "Belge alınır, başvuru yapılır."],
+              ["Sağlık", "MHRS, e-Nabız", "Hastane randevusu alınır, tahlil sonucu görülür."],
+              ["Eğitim", "EBA, e-Okul VBS", "Ders içeriği izlenir, veli not ve devamsızlığı görür."],
+              ["Bankacılık", "Banka uygulamaları", "Fatura ödenir, para gönderilir."],
+              ["Alışveriş", "Alışveriş siteleri", "Ürün karşılaştırılır, sipariş verilir."],
+              ["İletişim", "E-posta, mesajlaşma, sosyal medya", "Haberleşilir, fikir paylaşılır."]
+            ]
+          }
+        },
+        "Dijital vatandaşın sorumlulukları da vardır: Başkasının hesabına girmez, izinsiz fotoğraf paylaşmaz, kibar yazar, gördüğü haberi doğrulamadan yaymaz."
+      ]
+    },
+    {
+      "heading": "Bir sorun çıkarsa",
+      "body": [
+        "Biri izinsiz fotoğrafını paylaşırsa, hesabın ele geçirilirse ya da rahatsız edici mesajlar alırsan yalnız değilsin.",
+        {
+          "steps": [
+            "Karşılık verme. Mesajı ve ekran görüntüsünü sakla.",
+            "Ailene, öğretmenine ya da okulun rehberlik servisine hemen anlat.",
+            "Bir yetişkinle birlikte hesabı engelle ve sitenin şikâyet bölümünü kullan.",
+            "Gerekirse yetişkinler resmî kurumlara başvurur. Zararlı içerikler Bilgi Teknolojileri ve İletişim Kurumunun (BTK) ihbar merkezine bildirilebilir."
+          ]
+        },
+        "Yardım istemek şikâyetçilik değildir. Sorun ne kadar erken söylenirse çözmek o kadar kolay olur."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Dijital kimlik", "meaning": "Bir kişiyi internette tanıtan hesap, ad, resim ve paylaşımların tümü." },
+    { "term": "Dijital ayak izi", "meaning": "İnternet kullanırken arkada kalan kayıtlar." },
+    { "term": "Etkin iz", "meaning": "Yorum ve fotoğraf gibi, kişinin bilerek bıraktığı iz." },
+    { "term": "Edilgen iz", "meaning": "Arama geçmişi ve konum gibi, kişi fark etmeden kaydedilen iz." },
+    { "term": "Dijital vatandaş", "meaning": "İnternetteki haklarını ve sorumluluklarını bilip buna göre davranan kişi." }
+  ],
+  "activity": {
+    "title": "Hayalî bir dijital kimlik kartı",
+    "duration": "30 dakika",
+    "materials": ["kâğıt", "kalem", "boya kalemi"],
+    "steps": [
+      "Kendin yerine hayalî bir karakter düşün. Gerçek adını, okulunu ve fotoğrafını kullanma.",
+      "Karakterin için bir kart çiz: kullanıcı adı, profil resmi, iki cümlelik tanıtım, gizlilik ayarı.",
+      "Kartın arkasına karakterin bir günde bıraktığı altı dijital izi yaz. Üçü etkin, üçü edilgen olsun.",
+      "Kartını yanındaki arkadaşınla değiştir. Arkadaşın yalnızca karta bakarak karakter hakkında ne öğrenebildiğini yazsın.",
+      "Gereğinden fazla bilgi veren bir yer bulduysanız birlikte düzeltin.",
+      "Karakterin hangi dijital vatandaşlık uygulamalarını kullanabileceğini, alanını belirterek sınıfa söyleyin."
+    ]
+  },
+  "worksheet": [
+    "Dijital kimliği oluşturan dört parçayı yaz.",
+    "Bugün bıraktığın ya da bırakabileceğin iki etkin, iki edilgen iz örneği ver.",
+    "Güvenli iki kullanıcı adı uydur. Neden güvenli olduklarını açıkla.",
+    "e-Devlet, EBA ve MHRS'yi kullanım alanlarına göre gruplandır.",
+    "Bir arkadaşın, sınıfta çekilen fotoğrafını sana sormadan paylaştı. Sırayla ne yaparsın?"
+  ],
+  "quiz": [
+    { "question": "Bir oyun için kullanıcı adı seçeceksin. Hangisi en güvenli seçimdir?", "options": ["Adın ve soyadın", "Adın ve okul numaran", "Uydurduğun bir takma ad", "Adın ve doğum tarihin"], "answer": 2, "why": "Takma ad, seni tanımayan kişilere gerçek kimliğin hakkında bilgi vermez." },
+    { "question": "Hangisi etkin dijital ayak izine örnektir?", "options": ["Bir videonun altına yorum yazmak", "Sitenin ziyaret saatini kaydetmesi", "Telefonun konumunu kaydetmesi", "Tarayıcının arama geçmişini tutması"], "answer": 0, "why": "Etkin izi kişi bilerek bırakır. Yorum yazmak da kendi kararınla yaptığın bir paylaşımdır." },
+    { "question": "Elif paylaştığı fotoğrafı bir saat sonra sildi. Fotoğraf neden hâlâ internette olabilir?", "options": ["Silinen dosyalar kendiliğinden geri yüklenir.", "Fotoğraflar yalnızca gece silinebilir.", "Telefonun şarjı bitmiş olabilir.", "Biri ekran görüntüsünü almış olabilir."], "answer": 3, "why": "Paylaşılan içerik başkalarınca kopyalanabilir. Senin silmen, onların kopyasını yok etmez." },
+    { "question": "MHRS'den randevu almak dijital vatandaşlığın hangi alanına girer?", "options": ["Eğitim", "Sağlık", "Alışveriş", "Eğlence"], "answer": 1, "why": "MHRS hastane randevusu almak için kullanılır, amacı sağlık hizmetine ulaşmaktır." },
+    { "question": "İnternette top arayan Kerem, sonra başka sitelerde top reklamları görüyor. Bunun en olası nedeni nedir?", "options": ["Reklamların herkese aynı sırayla çıkması", "Bilgisayarın saatinin yanlış olması", "Aramasının iz olarak kaydedilmesi", "Klavyesinin bozuk olması"], "answer": 2, "why": "Arama geçmişi gibi edilgen izler, ilgi alanına göre reklam göstermek için kullanılabilir." },
+    { "question": "Tanımadığın birinden rahatsız edici mesajlar geliyor. İlk olarak ne yapmalısın?", "options": ["Aynı sertlikte cevap yazmalısın.", "Mesajı saklayıp bir yetişkine göstermelisin.", "Şifreni ona gönderip susmasını istemelisin.", "Mesajı herkese açık olarak yaymalısın."], "answer": 1, "why": "Saklanan mesaj kanıt olur, yetişkin de doğru yere başvurmana yardım eder." }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "summary": "Geçen hafta yazdığımız senaryoyu sese dönüştürüyoruz. Kaydediyor, düzenliyor, karıştırıyor ve doğru dosya türünde dışa aktarıyoruz.",
+  "goals": [
+    "Temiz bir kayıt alır, gereksiz bölümleri çıkarırsın.",
+    "Konuşma, ses etkisi ve müziği ayrı izlerde dengelersin.",
+    "Ses dosyasını amacına uygun türde kaydeder, ölçütlere göre değerlendirirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Temiz kayıt almak",
+      "body": [
+        "Kötü kaydı düzenlemek uzun sürer. İyi kayıt almak birkaç dakika ister.",
+        {
+          "steps": [
+            "Kapıyı ve pencereyi kapat. Fan ya da projektör sesinden uzaklaş.",
+            "Mikrofonu ağzından yaklaşık bir karış uzakta tut. Tam karşısına değil, biraz yanına konuş. Böylece p ve b harfleri patlamaz.",
+            "Beş saniyelik bir deneme kaydı yap. Dalga en üste ve en alta yapışıyorsa ses fazla yüksektir, mikrofon düzeyini düşür.",
+            "Asıl kaydın başında iki saniye sessiz bekle. Bu bölüm gürültü temizlerken işe yarar.",
+            "Yanılırsan kaydı durdurma. Biraz bekle, cümleyi baştan söyle. Hatalı olanı sonra kesersin."
+          ]
+        },
+        { "note": "Bir arkadaşının sesini kaydetmeden önce izin iste. Ses kişisel bir bilgidir. Kayıtlar yalnızca ders için kullanılır, öğretmenin ve ailen onaylamadan hiçbir yere yüklenmez." }
+      ]
+    },
+    {
+      "heading": "Ses etkilerini kendin yap",
+      "body": [
+        "İnternetten ses indirmeden de zengin bir kayıt hazırlayabilirsin. Radyo oyunlarında birçok ses gündelik eşyalarla üretilir.",
+        {
+          "table": {
+            "head": ["Duyulması istenen", "Deneyebileceğin yol"],
+            "rows": [
+              ["Yağmur", "Kapalı kutuda pirinci yavaşça çevirmek"],
+              ["Ateş çıtırtısı", "Ambalaj kâğıdını hafifçe buruşturmak"],
+              ["At nalı", "İki boş yoğurt kabını sırayla masaya vurmak"],
+              ["Ayak sesi", "Ayakkabıyı elinle zemine adım adım vurmak"]
+            ]
+          }
+        },
+        "Hazır ses kullanacaksan öğretmeninle birlikte lisansı izin veren bir kaynak seçin ve kaynağın adını not edin. Beğendiğin bir şarkıyı izinsiz arka plana koymak doğru değildir."
+      ]
+    },
+    {
+      "heading": "Parçaları birleştirip dengelemek",
+      "body": [
+        {
+          "steps": [
+            "Kayıttaki uzun boşlukları ve hatalı cümleleri seçip sil.",
+            "Uğultu varsa yalnız uğultunun duyulduğu sessiz bölümü seç. Etkiler menüsünde gürültü azaltmayı aç ve gürültü profilini getir.",
+            "Sonra bütün konuşmayı seç, aynı pencereyi yeniden aç ve uygula. Dinle, ses boğuklaştıysa geri al ve daha düşük değer dene.",
+            "Ses etkilerini ve müziği `Dosya` menüsündeki içe aktar komutuyla ayrı izlere getir.",
+            "Müzik izinin ses düzeyini konuşma rahat duyulana kadar düşür.",
+            "Müziğin başına artarak gir, sonuna azalarak çık etkisi uygula."
+          ]
+        },
+        "Dengeyi hem kulaklıkla hem hoparlörle denetle. Kulaklıkta güzel duyulan alçak bir ses, sınıf hoparlöründe hiç duyulmayabilir."
+      ]
+    },
+    {
+      "heading": "Dışa aktarma ve dosya türleri",
+      "body": [
+        "Projeyi kaydetmek ile dışa aktarmak farklı işlerdir. **Proje dosyası** izleri ayrı ayrı saklar ve yalnızca düzenleme programında açılır. **Dışa aktarma** bütün izleri birleştirip herkesin dinleyebileceği bir dosya üretir. İkisini de yap.",
+        {
+          "table": {
+            "head": ["Tür", "Boyut ve kalite", "Uygun olduğu yer"],
+            "rows": [
+              [".wav", "Genellikle sıkıştırılmaz, büyük yer kaplar", "Düzenlemeye devam edilecek kayıt"],
+              [".mp3", "Sıkıştırılır, küçüktür, hemen her cihazda çalışır", "Paylaşma ve dinleme"],
+              [".ogg", "Sıkıştırılır, küçüktür, her cihazda açılmayabilir", "Açık biçim isteyen işler"],
+              [".wma", "Sıkıştırılır, daha çok Windows bilgisayarlarda görülür", "Eski kayıtlarda karşına çıkar"]
+            ]
+          }
+        },
+        "Mp3 dosyası küçülürken kulağın zor fark ettiği ayrıntıların bir kısmını atar. Atılan ayrıntı dosyayı yeniden .wav yapınca geri gelmez.",
+        "Dosyaya anlaşılır bir ad ver: `grup3_2026-10-26_kutuphane-yolu.mp3`. Proje dosyasıyla birlikte tek klasörde topla, bir kopyasını da başka bir yerde sakla."
+      ]
+    },
+    {
+      "heading": "Yapay sesler ve güven",
+      "body": [
+        "Bugün bir kişinin sesi yapay zekâ ile taklit edilebiliyor. Gerçeğe çok benzeyen bu tür sahte ses ve görüntülere **deepfake** denir. Birinin sesini izinsiz taklit etmek onu söylemediği bir sözün sahibi gibi gösterir. Bu, kişiye zarar verir ve suç olabilir.",
+        "Tanıdığın birinin sesiyle gelen ama acele para ya da şifre isteyen bir kayda hemen inanma. Kapat, o kişiyi bildiğin numaradan ara ya da bir yetişkine haber ver. Kendi işinde yapay ses kullandıysan bunu dinleyiciye söyle."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Dışa aktarma", "meaning": "Projeyi başka programların açabileceği tek bir dosyaya dönüştürme." },
+    { "term": "Sıkıştırma", "meaning": "Dosyanın kapladığı yeri küçültme işlemi." },
+    { "term": "Gürültü profili", "meaning": "Programa temizlenecek uğultuyu tanıtan kısa ses örneği." },
+    { "term": "Deepfake", "meaning": "Yapay zekâ ile üretilen, gerçeğe çok benzeyen sahte ses ya da görüntü." }
+  ],
+  "activity": {
+    "title": "Senaryodan ses dosyasına",
+    "duration": "50 dakika",
+    "materials": ["geçen haftanın senaryosu", "Audacity", "mikrofon", "ses çıkaran güvenli eşyalar", "öğretmenin izni"],
+    "steps": [
+      "Grupta görevleri paylaşın: seslendiren, ses etkisi yapan, bilgisayarı kullanan. Sesinin kaydedilmesini istemeyen kişi diğer görevlerden birini alsın. İsterseniz konuşmasız, yalnız ses etkileriyle anlatan bir kayıt hazırlayın.",
+      "Beş saniyelik deneme kaydı yapıp ses düzeyini ayarlayın.",
+      "Konuşmayı kaydedin. Gruplar sırayla kayıt alsın, bekleyen gruplar sessizce ses etkilerini hazırlasın.",
+      "Ses etkilerini yeni bir ize kaydedin. Hatalı bölümleri kesin, izleri dengeleyin.",
+      "Projeyi kaydedin. Sonra .mp3 ve .wav olarak dışa aktarın, iki dosyanın boyutunu karşılaştırın.",
+      "Kayıtları sınıfta dinleyin. Her kayda şu dört ölçütten 1 ile 4 arası puan verin: anlaşılırlık, senaryoya uygunluk, ses dengesi, izin ve kaynak kullanımı.",
+      "Bir güçlü yan, bir de geliştirme önerisi yazın. Kayıtların saklanmasına ya da silinmesine öğretmeninizle karar verin."
+    ]
+  },
+  "worksheet": [
+    "Kayıttan önce yapılması gereken üç hazırlığı ve nedenlerini yaz.",
+    "Proje dosyası ile dışa aktarılan .mp3 dosyası arasındaki farkı açıkla.",
+    "Bir kaydı yarın düzenlemeye devam edeceksin, bir kopyasını da bugün dinletmek istiyorsun. Hangi dosyaları kaydedersin?",
+    "Bir arkadaşının sesini komik bir videoda kullanmak istiyorsun. Önce ne yapmalısın, neden?",
+    "Kaydını dört ölçüte göre puanla ve bir sonraki sefer neyi değiştireceğini yaz."
+  ],
+  "quiz": [
+    { "question": "Kayıt sırasında bir cümleyi yanlış okudun. En pratik yol hangisidir?", "options": ["Cümleyi yeniden söyleyip hatayı sonra kesmek", "Bilgisayarı kapatıp başka gün baştan başlamak", "Hatalı cümleyi müzikle örtüp bırakmak", "Bütün kaydın hızını iki katına çıkarmak"], "answer": 0, "why": "Ses düzenleme programında hatalı bölüm seçilip silinebilir, bütün kaydı bozmaya gerek yoktur." },
+    { "question": "Ses projesine haftaya devam etmek isteyen bir öğrenci neyi mutlaka saklamalıdır?", "options": ["Dışa aktarılan mp3 dosyasını", "Mikrofonun kutusunu", "İzleri ayrı tutan proje dosyasını", "Ekranın fotoğrafını"], "answer": 2, "why": "Dışa aktarılan dosyada izler birleşmiştir, izleri ayrı ayrı düzenlemek için proje dosyası gerekir." },
+    { "question": "Aynı kaydın .wav hâli neden genellikle .mp3 hâlinden büyüktür?", "options": ["Wav dosyası daha uzun sürdüğü için", "Mp3 sıkıştırılıp bazı ayrıntıları attığı için", "Wav dosyasında görüntü de bulunduğu için", "Mp3 yalnızca müzik sakladığı için"], "answer": 1, "why": "Mp3, zor duyulan ayrıntıları atarak dosyayı küçültür. Wav genellikle sıkıştırılmaz." },
+    { "question": "Arka plan müziği konuşmayı bastırıyor. İlk yapılması gereken nedir?", "options": ["Konuşmayı silmek", "Dosya adını değiştirmek", "Kaydı .wma olarak kaydetmek", "Müzik izinin ses düzeyini düşürmek"], "answer": 3, "why": "İki ses ayrı izdeyse müziğin düzeyi kısılarak konuşma anlaşılır hâle getirilir." },
+    { "question": "Telefonda tanıdığın birinin sesi acele para istiyor ama konuşması tuhaf. Ne yapmalısın?", "options": ["Sesi tanıdığım için hemen yardım etmeliyim", "Kapatıp o kişiyi bildiğim numaradan aramalıyım", "Kaydı bütün arkadaşlarıma göndermeliyim", "Kart bilgilerini yalnızca bir kez söylemeliyim"], "answer": 1, "why": "Sesler yapay zekâ ile taklit edilebilir, bu yüzden istek başka bir yoldan doğrulanmalıdır." },
+    { "question": "Gürültü azaltma etkisinde programa önce hangi bölüm tanıtılır?", "options": ["Yalnız uğultunun duyulduğu bölüm", "Müziğin en yüksek olduğu bölüm", "Konuşmanın en önemli cümlesi", "Kaydın bütün izleri"], "answer": 0, "why": "Program temizleyeceği sesi bu örnekten öğrenir, içinde konuşma olursa konuşmayı da bozar." }
+  ]
+}

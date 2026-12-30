@@ -1,0 +1,24 @@
+{
+  "title": "Dijital ayak izin senden önce varır",
+  "date": "2026-12-30",
+  "summary": "Yazdığın yorum, beğendiğin video, açık bıraktığın konum. Hepsi iz bırakır. İzini görmek ve azaltmak için küçük bir kontrol listesi.",
+  "sections": [
+    { "body": [
+      "Karda yürürken arkanda iz kalır. İnternette de öyle, ama bu iz güneş açınca erimez. Paylaştığın bir fotoğrafı silsen bile, biri onu daha önce kaydetmiş olabilir.",
+      "Dijital ayak izi iki türlü oluşur. **Aktif iz**, senin bilerek bıraktığındır: yorum, fotoğraf, profil bilgisi. **Pasif iz** ise sen fark etmeden oluşur: ziyaret ettiğin sayfaların kaydı, uygulamaya açık kalan konum izni."
+    ] },
+    { "heading": "Neden önemli?", "body": [
+      "Tek başına küçük görünen bilgiler birleşince çok şey anlatır. Okul formanla çekilmiş bir fotoğraf okulunu, her akşam aynı parktan yapılan paylaşım evinin çevresini, doğum günü mesajları yaşını söyler. Bunların üçünü bir araya getiren biri seni tanımadan hakkında çok şey öğrenmiş olur.",
+      "Ayak izi yalnızca tehlike demek değildir. Güzel bir projen, düzgün yazılmış bir yorumun da senin izindir. Amaç hiç iz bırakmamak değil, ne bıraktığını bilmek."
+    ] },
+    { "heading": "Beş dakikalık kontrol", "body": [
+      { "steps": [
+        "Ailenden biriyle birlikte adını bir arama motorunda tırnak içinde arat. Çıkanlara bakın.",
+        "Kullandığın oyun ve uygulamalarda profilini aç. Gerçek adın, okulun ya da fotoğrafın görünüyorsa değiştir.",
+        "Telefon ayarlarından konum iznini kontrol et. Harita dışında hangi uygulama bunu gerçekten kullanıyor?",
+        "Artık açmadığın hesapları ailenle birlikte kapatın."
+      ] },
+      { "note": "Paylaşmadan önce kendine sor: Bunu sınıf panosuna assalar rahatsız olur muyum?" }
+    ] }
+  ]
+}

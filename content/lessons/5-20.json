@@ -1,0 +1,119 @@
+{
+  "summary": "Bir yapay zekâ modeli örneklerden nasıl öğrenir? Veri toplamadan tahmine kadar bütün adımları izliyor, kâğıt üzerinde kendi modelimizi kuruyoruz.",
+  "goals": [
+    "Veri, etiket, özellik, model ve tahmin arasındaki bağı açıklarsın.",
+    "Bir modelin eğitim ve test adımlarını doğru sıraya koyarsın.",
+    "Eksik ya da yanlış verinin tahmini nasıl bozduğunu örnekle gösterirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Öğrenmenin parçaları",
+      "body": [
+        "Okulun geri dönüşüm köşesine bir makine yaptığını düşün. Makinenin kamerası atığa bakacak, bunun kâğıt mı, cam mı, plastik mi olduğunu söyleyecek. Bunun için şu parçalar gerekir:",
+        {
+          "table": {
+            "head": ["Parça", "Anlamı", "Atık makinesinde karşılığı"],
+            "rows": [
+              ["Veri", "Öğrenmede kullanılan örnekler", "Yüzlerce atık fotoğrafı"],
+              ["Etiket", "Her örneğin doğru cevabı", "Fotoğrafın yanındaki “cam” ya da “kâğıt” yazısı"],
+              ["Özellik", "Örnekleri ayırmaya yarayan ipucu", "Parlaklık, renk, biçim"],
+              ["Model", "Örneklerden öğrenilenleri taşıyan yapı", "Atık türünü tahmin eden bölüm"],
+              ["Tahmin", "Modelin yeni örnek için ürettiği cevap", "“Bu büyük olasılıkla cam”"]
+            ]
+          }
+        },
+        "Kullanırken makineye giren fotoğraf **girdi**, makinenin söylediği atık türü **çıktıdır**. Model ikisinin arasında durur."
+      ]
+    },
+    {
+      "heading": "Adım adım eğitim ve test",
+      "body": [
+        "Modelin örneklerden öğrenmesine **eğitim**, öğrendiğini yeni örneklerle ölçmeye **test** denir.",
+        {
+          "steps": [
+            "Veri topla: Kâğıt, cam ve plastik atıkların farklı ışıkta ve farklı açılardan fotoğraflarını çek.",
+            "Etiketle: Her fotoğrafa doğru türünü yaz.",
+            "Ayır: Fotoğrafların bir bölümünü test için kenara koy.",
+            "Eğit: Kalan fotoğrafları modele ver. Model, türleri ayıran ortak özellikleri bulmaya çalışır.",
+            "Test et: Kenara koyduğun fotoğrafları göster ve kaç tanesini doğru bildiğini say.",
+            "İyileştir: Yanlışlara bak. Gerekiyorsa daha çok ve daha çeşitli örnekle yeniden eğit."
+          ]
+        },
+        { "note": "Test fotoğrafları eğitimde kullanılmaz. Yazılı sınavda, cevabı tahtada çözülmüş soruların aynısı gelseydi öğrenip öğrenmediğin anlaşılmazdı. Model için de böyledir." }
+      ]
+    },
+    {
+      "heading": "Kâğıt üzerinde küçük bir model",
+      "body": [
+        "Lopi ve Tiko, uydurma iki canlı türü. Elimizde etiketlenmiş beş örnek var:",
+        {
+          "table": {
+            "head": ["Örnek", "Bacak", "Anten", "Benek", "Etiket"],
+            "rows": [
+              ["1", "2", "Var", "Yok", "Lopi"],
+              ["2", "4", "Yok", "Yok", "Tiko"],
+              ["3", "4", "Var", "Var", "Lopi"],
+              ["4", "2", "Yok", "Var", "Tiko"],
+              ["5", "2", "Var", "Var", "Lopi"]
+            ]
+          }
+        },
+        "Bacak sayısı işe yaramıyor, çünkü iki türde de 2 ve 4 bacaklı olanlar var. Benek de ayırmıyor. Anten ise her örnekte doğru sonucu veriyor: **anteni varsa Lopi, yoksa Tiko**.",
+        "Şimdi yeni bir canlı geldi: 4 bacaklı, antenli, beneksiz. Bu canlı tabloda yok, ama kuralımız ona Lopi der. İşte tahmin budur.",
+        "Elimizde yalnızca 1. ve 2. örnek olsaydı iş zorlaşırdı. O zaman “2 bacaklıysa Lopi” kuralı da doğru görünürdü ve yeni canlıya Tiko derdik. Az örnek, yanlış kural öğrenmeye yol açabilir."
+      ]
+    },
+    {
+      "heading": "Tahmin neden yanlış çıkar?",
+      "body": [
+        "Model dünyayı görmez, yalnızca kendisine verilen örnekleri görür. Sorun çoğu zaman veridedir:",
+        {
+          "list": [
+            "**Az veri:** Üç cam şişeyle eğitilen makine, kavanozu tanıyamayabilir.",
+            "**Tek tip veri:** Bütün cam fotoğrafları yeşil şişeyse model, saydam bardağı cam saymayabilir.",
+            "**Yanlış etiket:** Plastik şişelere “cam” yazıldıysa model bu yanlışı da öğrenir.",
+            "**Farklı koşul:** Aydınlıkta çekilen örneklerle eğitilen model, karanlık bir köşede yanılabilir."
+          ]
+        },
+        "Modelin cevabı kesin bilgi değil, olasılıktır. “Yüzde 90 cam” diyen bir model yanılabilir. Bu yüzden önemli işlerde sonucu bir insan denetler.",
+        "Sohbet robotları da benzer biçimde çalışır. Çok büyük miktarda metinden öğrenir, bir cevabı yazarken sıradaki uygun parçayı tahmin eder. Cümle düzgün olsa bile içindeki bilgi yanlış olabilir."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Veri", "meaning": "Modelin öğrenmek için kullandığı fotoğraf, yazı, ses ya da sayı gibi örnekler." },
+    { "term": "Etiket", "meaning": "Bir örneğin yanına yazılan doğru cevap." },
+    { "term": "Özellik", "meaning": "Örnekleri birbirinden ayırmaya yarayan ipucu, örneğin renk ya da biçim." },
+    { "term": "Model", "meaning": "Örneklerden öğrenilenleri kullanıp yeni durum için tahmin üreten yapı." },
+    { "term": "Eğitim", "meaning": "Modelin örneklerden öğrenmesi." },
+    { "term": "Test", "meaning": "Modelin, eğitimde görmediği örneklerle denenmesi." }
+  ],
+  "activity": {
+    "title": "İnsan modeli: Zuzu mu, Pıtpıt mı?",
+    "duration": "35 dakika",
+    "materials": ["12 küçük kart", "kalem", "boya kalemi"],
+    "steps": [
+      "Dört kişilik gruplar kurun. İki uydurma canlı türü belirleyin: Zuzu ve Pıtpıt. İkisini ayıran gizli bir kural seçin, örneğin “kuyruğu olan Zuzu'dur”.",
+      "Her karta bir canlı çizin. Göz sayısını, rengi ve biçimi karışık verin ki kural hemen belli olmasın.",
+      "Sekiz kartın arkasına etiketini yazın, bunlar eğitim kartları. Kalan dört kart test kartı, onların etiketini ayrı bir kâğıda not edin.",
+      "Kartları başka bir grupla değiştirin, gizli kuralı söylemeyin. Karşı grup önce yalnızca iki eğitim kartına bakıp bir kural tahmin etsin.",
+      "Sonra sekiz eğitim kartının hepsine baksın ve kuralını düzeltsin. Bu kuralla dört test kartını etiketlesin.",
+      "Doğru sayısını bulun. Ardından konuşun: İki kartla bulduğunuz kural sekiz kartla değişti mi? Bir kartın etiketi yanlış yazılsaydı ne olurdu?"
+    ]
+  },
+  "worksheet": [
+    "Meyve tanıyan bir uygulama için veri, etiket ve özelliğe birer örnek yaz.",
+    "Eğitim ve test örnekleri neden ayrı tutulur? Kendi cümlenle açıkla.",
+    "Lopi ve Tiko kuralını kullan: 2 bacaklı, antensiz, beneksiz bir canlı hangi türdür? Nasıl karar verdin?",
+    "Kedi tanıyan bir model yalnızca beyaz kedi fotoğraflarıyla eğitildi. Siyah bir kedi gösterilince ne olabilir? Bunu düzeltmek için ne yaparsın?",
+    "Bir model “yüzde 80 plastik” dedi. Bu cümle ne anlama gelir, ne anlama gelmez?"
+  ],
+  "quiz": [
+    { "question": "Meyve fotoğraflarının yanına “armut”, “muz” gibi doğru adların yazılmasına ne denir?", "options": ["Test etme", "Etiketleme", "Tahmin etme", "Yazdırma"], "answer": 1, "why": "Etiket, bir örneğin doğru cevabıdır ve model hangi örneğin ne olduğunu etiketten öğrenir." },
+    { "question": "Bir model eğitildikten sonra ne kadar başarılı olduğu en iyi nasıl anlaşılır?", "options": ["Eğitimde kullanılan örnekler yeniden gösterilerek", "Modelin dosya boyutuna bakılarak", "Daha önce görmediği örneklerle denenerek", "Bilgisayar kapatılıp açılarak"], "answer": 2, "why": "Model yeni örneklerde de doğru tahmin yapıyorsa gerçekten öğrenmiş demektir." },
+    { "question": "Cam atık fotoğraflarının tamamı yeşil şişe. Bu verilerle eğitilen model için en olası sorun hangisidir?", "options": ["Saydam bir cam bardağı tanıyamaması", "Yeşil şişeleri hiç tanıyamaması", "Kameranın kendiliğinden kapanması", "Fotoğrafların etiketlerinin silinmesi"], "answer": 0, "why": "Tek tip veriyle eğitilen model, hiç görmediği çeşitlerde yanılabilir." },
+    { "question": "Atık ayıran bir makinede kameradan gelen fotoğraf ne olarak adlandırılır?", "options": ["Çıktı", "Etiket", "Test sonucu", "Girdi"], "answer": 3, "why": "Modele verilen bilgi girdidir, modelin söylediği atık türü ise çıktıdır." },
+    { "question": "Bir modeli geliştirme adımları hangi seçenekte doğru sıradadır?", "options": ["Test et, veri topla, etiketle, eğit", "Eğit, test et, etiketle, veri topla", "Veri topla, etiketle, eğit, test et", "Etiketle, test et, veri topla, eğit"], "answer": 2, "why": "Önce örnekler gerekir, sonra doğru cevapları yazılır, model bunlarla eğitilir ve en son denenir." },
+    { "question": "Bir uygulama, fotoğraftaki hayvan için “yüzde 85 tilki” diyor. Bu ne anlama gelir?", "options": ["Tilki olması güçlü bir tahmindir ama yanılabilir.", "Hayvanın kesinlikle tilki olduğu kanıtlanmıştır.", "Fotoğrafın yüzde 85'i bozuktur.", "Hayvanın vücudunun bir kısmı tilkidir."], "answer": 0, "why": "Yüzde, modelin tahminine verdiği olasılıktır. Yüksek olması yanılmayacağı anlamına gelmez." }
+  ]
+}

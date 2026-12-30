@@ -1,0 +1,129 @@
+{
+  "summary": "Çözümü adım adım, herkesin aynı biçimde uygulayabileceği kadar açık yazıyoruz. Sıra, karar ve tekrar yapılarını kullanıyoruz.",
+  "goals": [
+    "Bir problemin çözüm adımlarını algoritma kurallarına uygun yazarsın.",
+    "Algoritmada sıra, karar ve tekrar yapılarını ayırt edersin.",
+    "Belirsiz bir adımı açık ve uygulanabilir hâle getirirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Çözümün tarifi: algoritma",
+      "body": [
+        "**Algoritma**, bir problemi çözmek için izlenen sıralı ve sonlu adımlardır. Kelime, 9. yüzyılda yaşamış matematikçi Harezmî'nin adından gelir.",
+        "Geçen hafta bahçenin çevresini bulma problemini gördün. Girdisi iki kenar, çıktısı çevreydi. Aradaki işlemi algoritma olarak yazalım:",
+        {
+          "steps": [
+            "Başla.",
+            "Uzun kenarı öğren.",
+            "Kısa kenarı öğren.",
+            "İki kenarı topla.",
+            "Toplamı 2 ile çarp.",
+            "Sonucu söyle.",
+            "Bitir."
+          ]
+        },
+        "Kenarlar 8 metre ve 5 metre olsun. Dördüncü adımda 13, beşinci adımda 26 bulunur. Çevre 26 metredir. Aynı algoritma başka bir bahçede de işe yarar, yalnızca girdiler değişir."
+      ]
+    },
+    {
+      "heading": "İyi bir algoritmanın kuralları",
+      "body": [
+        {
+          "list": [
+            "**Başla** ile başlar, **Bitir** ile biter.",
+            "Her adımda tek iş vardır.",
+            "Adımlar emir cümlesidir: “Kapağı aç”, “Suyu doldur”.",
+            "Adımlar doğru sıradadır.",
+            "Kimse “Yani ne kadar?” diye sormak zorunda kalmaz.",
+            "Bir yerde mutlaka sona erer."
+          ]
+        },
+        "En sık yapılan hata belirsiz adımdır:",
+        {
+          "table": {
+            "head": ["Belirsiz adım", "Açık adım"],
+            "rows": [
+              ["Biraz bekle", "3 dakika bekle"],
+              ["Yeterince un koy", "2 su bardağı un koy"],
+              ["Kapıya doğru yürü", "Düz 5 adım yürü"],
+              ["Dişlerini güzelce fırçala", "Dişlerini 2 dakika fırçala"]
+            ]
+          }
+        },
+        "İnsan belirsiz bir tarifi tahminle tamamlar. Bilgisayar ise yalnızca yazılanı yapar."
+      ]
+    },
+    {
+      "heading": "Sıra, karar, tekrar",
+      "body": [
+        "Bütün algoritmalar üç yapı taşından kurulur:",
+        {
+          "table": {
+            "head": ["Yapı", "Ne zaman kullanılır?", "Örnek"],
+            "rows": [
+              ["Sıra", "Adımlar hep art arda yapılıyorsa", "Kapağı aç, kalemi al, kapağı kapat"],
+              ["Karar", "Yapılacak iş bir koşula bağlıysa", "Hava yağmurluysa şemsiyeni al"],
+              ["Tekrar", "Aynı iş birden çok kez yapılıyorsa", "10 defa ip atla"]
+            ]
+          }
+        },
+        "Karar yazarken koşulun cevabı “evet” ya da “hayır” olmalıdır. “Hava nasıl?” bir koşul değildir, “Yağmur yağıyor mu?” koşuldur."
+      ]
+    },
+    {
+      "heading": "Üçü bir arada: saksıları sulamak",
+      "body": [
+        "Problem: Sınıftaki saksılardan yalnızca toprağı kuru olanlara su vermek istiyoruz. Girdiler saksılar ve su, çıktı ise kuru saksısı kalmamış bir sınıf.",
+        {
+          "steps": [
+            "Başla.",
+            "Sulama kabını doldur.",
+            "Bakılmamış bir saksının önüne git.",
+            "Toprağa parmağınla dokun.",
+            "Toprak kuruysa bir bardak su ver.",
+            "Bakılmamış saksı kaldıysa 3. adıma dön.",
+            "Kabı yerine koy.",
+            "Bitir."
+          ]
+        },
+        "Beşinci adım **karardır**: Toprak nemliyse su vermeden geçeriz. Altıncı adım **tekrardır**: Saksılar bitene kadar 3. adıma döneriz. Kalan adımlar sırayla bir kez yapılır.",
+        { "note": "Altıncı adımdaki “kaldıysa” sözünü silersen algoritma hep 3. adıma döner ve hiç bitmez. Her tekrarın bir bitiş koşulu ya da sayısı olmalıdır." }
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Algoritma", "meaning": "Bir problemi çözmek için izlenen sıralı, açık ve sonlu adımlar." },
+    { "term": "Sıra", "meaning": "Adımların yazıldığı düzende, art arda uygulanması." },
+    { "term": "Koşul", "meaning": "Cevabı evet ya da hayır olan ve kararı belirleyen soru." },
+    { "term": "Tekrar", "meaning": "Aynı adımların belli bir sayıda ya da bir koşul sağlanana kadar yinelenmesi." }
+  ],
+  "activity": {
+    "title": "Kareli kâğıt robotu",
+    "duration": "30 dakika",
+    "materials": ["kareli kâğıt", "kalem"],
+    "steps": [
+      "İkişerli eşleşin. Biriniz programcı, biriniz robot olsun. Robot yalnızca dört komut bilir: `SAĞA`, `SOLA`, `YUKARI`, `AŞAĞI`. Her komutun yanında kare sayısı yazar.",
+      "Birlikte deneyin: Bir nokta koyun ve `SAĞA 4`, `AŞAĞI 2`, `SOLA 4`, `YUKARI 2` komutlarını çizin. Başladığınız noktaya dönen bir dikdörtgen çıkmalı.",
+      "Programcı, eşinden gizleyerek kareli kâğıda en çok on çizgili bir şekil çizsin ve komutlarını sırayla yazsın.",
+      "Programcı komutları okusun, robot çizsin. Robot soru soramaz, tahmin yürütemez.",
+      "İki çizimi yan yana koyun. Farklıysa hangi komutun hatalı olduğunu bulup düzeltin, sonra rol değiştirin.",
+      "Merdiven çizin: `SAĞA 1`, `YUKARI 1` komutlarını beş kez yazmak yerine bunu tekrar sözüyle nasıl kısaltırsınız? Yazıp deneyin.",
+      "Kalan sürede geçen hafta seçtiğiniz okul probleminin çözüm adımlarını Başla ve Bitir arasına yazın."
+    ]
+  },
+  "worksheet": [
+    "Kantinden tost alma algoritmasını en az altı adımda yaz. Bir adımda karar olsun.",
+    "Şu adımları açık hâle getir: “Biraz koş”, “Kitabı okumaya devam et”, “Çok su iç”.",
+    "Sıra bozulmuş, düzelt: Zarfı kapat. Başla. Mektubu yaz. Bitir. Mektubu zarfa koy.",
+    "Kenarları 6 ve 4 metre olan bir bahçe için çevre algoritmasını uygula. Her adımda bulduğun sayıyı yaz.",
+    "Günlük hayatından bir tekrar örneği yaz. Bu tekrar ne zaman bitiyor?"
+  ],
+  "quiz": [
+    { "question": "Aşağıdaki adımlardan hangisi bir algoritmada kullanılacak kadar açıktır?", "options": ["Suyu 5 dakika kaynat.", "Suyu biraz kaynat.", "Suyu uygun olana dek ısıt.", "Suyla ilgilen."], "answer": 0, "why": "Yalnızca bu adımda ne yapılacağı ve ne kadar süreceği bellidir." },
+    { "question": "“Yağmur yağıyorsa şemsiyeni al” adımı hangi yapıya örnektir?", "options": ["Tekrar", "Sıra", "Karar", "Çıktı"], "answer": 2, "why": "Şemsiyeyi almak bir koşula bağlıdır, bu yüzden karar yapısıdır." },
+    { "question": "Bir algoritmada “3. adıma dön” yazıyor ama ne zaman durulacağı yazmıyor. Ne olur?", "options": ["Algoritma daha kısa sürer.", "Aynı adımlar hiç bitmeden yinelenir.", "3. adım kendiliğinden silinir.", "Yalnızca son adım uygulanır."], "answer": 1, "why": "Tekrarın bitiş koşulu yoksa adımlar sonsuza kadar yinelenir." },
+    { "question": "Aşağıdakilerden hangisi bir karar adımında kullanılabilecek koşuldur?", "options": ["Bugün hava nasıl?", "Çantanda neler var?", "Kaç yaşındasın?", "Kapı kapalı mı?"], "answer": 3, "why": "Koşulun cevabı evet ya da hayır olmalıdır, “Kapı kapalı mı?” sorusu buna uyar." },
+    { "question": "Robot bir noktadan başlıyor: SAĞA 3, AŞAĞI 2, SOLA 3. Başladığı noktaya dönmesi için son komut ne olmalıdır?", "options": ["AŞAĞI 2", "YUKARI 2", "SAĞA 3", "YUKARI 3"], "answer": 1, "why": "Sağa ve sola giden 3 kare birbirini götürür, geriye aşağı inilen 2 kare kalır ve bunun için 2 kare yukarı çıkılır." },
+    { "question": "Mektup gönderme algoritmasında adımların doğru sırası hangisidir?", "options": ["Zarfı kapat, mektubu yaz, zarfa koy", "Zarfa koy, zarfı kapat, mektubu yaz", "Mektubu yaz, zarfa koy, zarfı kapat", "Mektubu yaz, zarfı kapat, zarfa koy"], "answer": 2, "why": "Mektup yazılmadan zarfa konamaz, zarf da mektup içine konmadan kapatılmaz." }
+  ]
+}

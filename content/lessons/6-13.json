@@ -1,0 +1,130 @@
+{
+  "summary": "Bir eseri kimin, hangi koşulla kullanabileceğini öğreniyoruz. Telif hakkını araştırıyor, yazılım ve içerik lisanslarını karşılaştırıyoruz.",
+  "goals": [
+    "Telif hakkının neyi koruduğunu ve neden var olduğunu açıklarsın.",
+    "Ücretsiz, deneme, tanıtım, ticari ve açık kaynak lisansları karşılaştırırsın.",
+    "Creative Commons işaretlerini okuyup bir görseli doğru biçimde kullanırsın."
+  ],
+  "sections": [
+    {
+      "heading": "Emeğin sahibi kim?",
+      "body": [
+        "Bir şiir yazdığında, resim çizdiğinde ya da oyun kodladığında ortaya senin emeğinle bir eser çıkar. **Telif hakkı**, eseri çoğaltma, yayma ve değiştirme iznini eserin sahibine veren haktır.",
+        {
+          "list": [
+            "Kitap, müzik, film, fotoğraf, çizim ve bilgisayar programı korunabilir.",
+            "Koruma eser ortaya çıkınca başlar. Türkiye'de eser sahibi olmak için ayrıca kayıt yaptırmak şart değildir.",
+            "Yalnız fikir korunmaz, fikrin ortaya konmuş biçimi korunur. “Uzaya giden kedi” düşüncesi herkesindir, bu düşünceyle yazılmış belli bir öykü yazarınındır.",
+            "Süre sınırsız değildir. Türkiye'de genel kural, eser sahibinin yaşamı boyunca ve ölümünden sonra 70 yıldır."
+          ]
+        },
+        "Bir görselin internette kolayca indirilebilmesi, onun serbestçe kullanılabileceğini göstermez. Üzerinde uyarı bulunmasa da eser korunuyor olabilir."
+      ]
+    },
+    {
+      "heading": "Sık karşılaşılan üç işaret",
+      "body": [
+        {
+          "table": {
+            "head": ["İşaret", "Anlamı"],
+            "rows": [
+              ["Daire içinde C", "Eserin telif hakkıyla korunduğunu ve sahibini bildirir"],
+              ["TM harfleri", "Bir adın ya da logonun marka olarak kullanıldığını bildirir"],
+              ["Daire içinde R", "Markanın resmî olarak tescil edildiğini gösterir"]
+            ]
+          }
+        },
+        "Telif hakkı eseri, marka ise bir ürünü ötekilerden ayıran adı ve işareti korur. Bir çizgi romanın sayfaları telif, dergi adının logosu marka konusudur."
+      ]
+    },
+    {
+      "heading": "Yazılım lisansları",
+      "body": [
+        "**Lisans**, eser sahibinin “şu koşullarla kullanabilirsin” demesidir. Program kurarken kabul ettiğin metin bu koşulları anlatır.",
+        {
+          "table": {
+            "head": ["Lisans", "Ücret", "Koşul"],
+            "rows": [
+              ["Ticari (ücretli)", "Satın alınır", "Çoğunlukla belirli sayıda cihaz ya da süre içindir, dağıtılamaz"],
+              ["Ücretsiz (freeware)", "Ödenmez", "Kullanabilirsin, ama kodunu göremez ve değiştiremezsin"],
+              ["Deneme (trial)", "Bir süre ödenmez", "Belirli gün sonunda satın alman istenir"],
+              ["Tanıtım (demo)", "Ödenmez", "Yalnız bir bölümü çalışır, örneğin oyunun ilk seviyesi"],
+              ["Açık kaynak", "Çoğunlukla ödenmez", "Kaynak kodu görülebilir, lisans koşullarıyla değiştirilip dağıtılabilir"]
+            ]
+          }
+        },
+        "Ücretsiz ile açık kaynak aynı şey değildir. Ücretsiz bir oyunun kodu kapalı olabilir. LibreOffice, GIMP ve Audacity açık kaynak programlardır.",
+        "“Kırılmış” program kullanmak hem hak ihlalidir hem de güvenliği bozar. Böyle dosyaların içine zararlı yazılım eklenmiş olabilir. Ücretsiz görünen uygulamalarda da oyun içi satın alma bulunabilir. Ödeme düğmesine basmadan önce ailene sor."
+      ]
+    },
+    {
+      "heading": "Creative Commons işaretlerini okuma",
+      "body": [
+        "**Creative Commons (CC)**, eser sahibinin eserini baştan belirlediği koşullarla paylaşmasını sağlayan hazır lisanslardır. Harfler koşulu söyler:",
+        {
+          "table": {
+            "head": ["Kısaltma", "Koşul"],
+            "rows": [
+              ["BY", "Eser sahibinin adını belirt"],
+              ["NC", "Para kazanmak için kullanma"],
+              ["ND", "Değiştirdiğin hâlini paylaşma"],
+              ["SA", "Değiştirip paylaşırsan aynı lisansı kullan"]
+            ]
+          }
+        },
+        "Örneğin CC BY-NC yazan bir fotoğrafı, sahibinin adını yazarak okul afişinde kullanabilirsin. Aynı afişi satamazsın.",
+        "**Kamu malı** eserlerde telif koruması yoktur ya da süresi dolmuştur. İzin istemeden kullanılabilir. Yine de kaynağı yazmak dürüst bir alışkanlıktır."
+      ]
+    },
+    {
+      "heading": "Kaynak gösterme",
+      "body": [
+        "Kaynak satırında dört bilgi yeter: eserin adı, sahibi, bulunduğu yer, lisansı. Örnek: “Göl kıyısı, Fotoğrafçı A, fotoğrafın alındığı site, CC BY”.",
+        {
+          "steps": [
+            "Eserin sayfasında lisans yazısını bul.",
+            "Yapacağın işin koşula uyup uymadığını denetle. Kırpacak mısın? Satacak mısın?",
+            "Uyuyorsa indir ve kaynak satırını hemen not al.",
+            "Lisans yazmıyorsa izin iste ya da başka görsel seç. En kolayı kendi çizimini yapmaktır."
+          ]
+        },
+        { "note": "Kaynak yazmak izin yerine geçmez. Bütün hakları saklı bir şarkıyı “şarkı şu sanatçının” yazarak videona koyman yine izinsiz kullanımdır." }
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Telif hakkı", "meaning": "Eserin çoğaltılması, yayılması ve değiştirilmesi iznini sahibine veren hak." },
+    { "term": "Lisans", "meaning": "Bir eserin ya da programın hangi koşullarla kullanılabileceğini bildiren izin." },
+    { "term": "Açık kaynak", "meaning": "Kaynak kodu görülebilen, lisansına uyarak değiştirilebilen yazılım türü." },
+    { "term": "Creative Commons", "meaning": "Eserin baştan belirlenen koşullarla paylaşılmasını sağlayan lisans ailesi." },
+    { "term": "Kamu malı", "meaning": "Telif koruması bulunmayan ya da koruma süresi dolmuş eser." }
+  ],
+  "activity": {
+    "title": "Lisans danışma bürosu",
+    "duration": "40 dakika",
+    "materials": ["kâğıt", "kalem", "isteğe bağlı olarak internete bağlı bilgisayar"],
+    "steps": [
+      "Üç kişilik gruplar kurun. Telif hakkı hakkında merak ettiğiniz iki soruyu yazın. Örnek: “Öğretmenin hazırladığı çalışma kâğıdı kimin eseridir?”",
+      "Sorularınızdan birini öğretmeninizle birlikte seçtiğiniz iki güvenilir kaynakta araştırın. Kaynakların aynı şeyi söyleyip söylemediğine bakın.",
+      "Şimdi danışman olun. Şu istekleri okuyun: (1) CC BY-ND bir çizimi renklendirip yayımlamak. (2) CC BY bir fotoğrafı sunuma koymak. (3) Açık kaynak bir programı bütün okul bilgisayarlarına kurmak. (4) Bir arkadaşın aldığı ücretli oyunu kopyalamak. (5) Dergiyle gelen oyunun ilk seviyesini oynamak.",
+      "Dört sütunlu tablo çizin: istek, lisans türü, olur mu, koşul ya da neden. Beş satırı doldurun.",
+      "Tabloyu başka bir grupla karşılaştırın. Ayrıldığınız satırı yeniden okuyup ortak karara varın.",
+      "Ses ve video çalışmalarınızda kullandığınız bir görseli ya da müziği seçin. Kaynak satırını yazın, lisansını bilmiyorsanız yerine ne kullanabileceğinizi belirtin."
+    ]
+  },
+  "worksheet": [
+    "Bir fotoğrafın internette bulunması onu neden serbestçe kullanabileceğin anlamına gelmez?",
+    "Deneme ve tanıtım lisansları arasındaki farkı birer örnekle açıkla.",
+    "Ücretsiz program ile açık kaynak program arasındaki iki farkı ya da benzerliği yaz.",
+    "CC BY-NC lisanslı bir çizimi okul gazetesinde ve satılan bir tişörtte kullanmak istiyorsun. Hangisi olur, hangisi olmaz?",
+    "Kendi çizdiğin bir resme hangi CC lisansını verirdin? Nedenini yaz."
+  ],
+  "quiz": [
+    { "question": "Dergiyle gelen oyunun yalnız ilk seviyesi oynanıyor, devamı için satın almak gerekiyor. Bu hangi lisans türüdür?", "options": ["Açık kaynak", "Tanıtım (demo)", "Kamu malı", "Creative Commons"], "answer": 1, "why": "Tanıtım sürümü ürünün yalnızca sınırlı bir bölümünü çalıştırır." },
+    { "question": "CC BY lisanslı bir fotoğrafı sunumunda kullanan öğrenci mutlaka ne yapmalıdır?", "options": ["Fotoğrafı siyah beyaz yapmalı", "Fotoğrafı satın almalı", "Sunumu internette yayımlamalı", "Fotoğraf sahibinin adını belirtmeli"], "answer": 3, "why": "BY koşulu, eser sahibinin adının belirtilmesini ister." },
+    { "question": "Bir programın 30 gün boyunca bütün özellikleri çalışıyor, sonra ücret istiyor. Bu hangi lisanstır?", "options": ["Deneme (trial)", "Ücretsiz (freeware)", "Kamu malı", "Açık kaynak"], "answer": 0, "why": "Deneme lisansında kullanım süreyle sınırlıdır, süre bitince satın almak gerekir." },
+    { "question": "Açık kaynak yazılımı ücretsiz ama kapalı kodlu yazılımdan ayıran özellik nedir?", "options": ["İnternetsiz çalışması", "Yalnızca oyunlardan oluşması", "Kodunun görülüp değiştirilebilmesi", "Her zaman daha pahalı olması"], "answer": 2, "why": "Açık kaynakta kaynak kodu paylaşılır, ücretsiz programların kodu ise kapalı olabilir." },
+    { "question": "Bütün hakları saklı bir şarkıyı izinsiz videosuna koyan Defne, sonuna sanatçının adını yazıyor. Hangisi doğrudur?", "options": ["Ad yazıldığı için izin gerekmez", "Şarkı kısa olduğu için telif kapsamına girmez", "Ad yazmak izin yerine geçmez, kullanım izinsizdir", "Video ücretsizse bütün şarkılar serbesttir"], "answer": 2, "why": "Kaynak göstermek dürüstlüktür, ama eser sahibinin izninin ya da lisansın yerini tutmaz." },
+    { "question": "Aşağıdakilerden hangisi telif hakkıyla korunabilir?", "options": ["Bir yazarın yazdığı öykü", "“Uzayda geçen öykü” düşüncesi", "Toplama işleminin kuralı", "Yağmurun yağması"], "answer": 0, "why": "Telif hakkı düşüncenin kendisini değil, ortaya konmuş özgün eseri korur." }
+  ]
+}

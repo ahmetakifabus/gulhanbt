@@ -1,0 +1,102 @@
+{
+  "summary": "Akıllı saatten sanal gerçeklik gözlüğüne kadar yeni teknolojileri tanıyoruz. Ne işe yaradıklarını konuşuyor, kullanım alanlarına göre grupluyoruz.",
+  "goals": [
+    "Artırılmış gerçeklik, sanal gerçeklik ve giyilebilir teknoloji gibi kavramları birbirinden ayırırsın.",
+    "Yenilikçi bir teknolojinin günlük hayatta hangi işi kolaylaştırdığını açıklarsın.",
+    "Teknolojileri sağlık, eğitim, üretim gibi kullanım alanlarına göre gruplarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Yenilikçi teknoloji ne demek?",
+      "body": [
+        "Bir teknolojiye **yenilikçi** diyebilmek için yeni olması yetmez. Bir işi daha kolay, daha hızlı ya da daha önce mümkün olmayan bir yolla yapmalıdır.",
+        "Rengi değişmiş bir telefon yenilikçi sayılmaz. Buna karşılık düştüğünü algılayıp yakınına haber verebilen bir saat, eskiden saatlerin yapamadığı bir işi yapar.",
+        { "note": "Bir ürünü incelerken şunu sor: Bu ürün hangi sorunu, eskisinden farklı nasıl çözüyor?" }
+      ]
+    },
+    {
+      "heading": "Öne çıkan teknolojiler",
+      "body": [
+        {
+          "table": {
+            "head": ["Teknoloji", "Ne yapar?", "Örnek"],
+            "rows": [
+              ["Yapay zekâ", "Verilerden öğrenip tahmin eder, tanır ya da içerik üretir", "Fotoğraftaki bitkinin türünü tahmin eden uygulama"],
+              ["Giyilebilir teknoloji", "Vücutta taşınır, algılayıcılarla ölçüm yapar", "Adım ve nabız ölçen akıllı saat"],
+              ["Nesnelerin interneti (IoT)", "Eşyalar ağa bağlanıp veri gönderir, komut alır", "Telefondan açılıp kapanan kombi"],
+              ["Bulut depolama", "Dosyaları internetteki sunucularda saklar", "Evde başlanan sunumu okulda açmak"],
+              ["3B yazıcı", "Bilgisayardaki modeli katman katman üretir", "Kırılan bir dolap kulpunun yenisini basmak"]
+            ]
+          }
+        },
+        "Bir ürün birden fazla teknolojiyi birlikte kullanabilir. Akıllı saat giyilebilirdir. Ölçtüğü adım sayısını telefona yollar, bazı modeller uyku düzenini yapay zekâ ile yorumlar."
+      ]
+    },
+    {
+      "heading": "Artırılmış ve sanal gerçeklik farkı",
+      "body": [
+        "Bu iki kavram sık karıştırılır. Ayırmak için gerçek dünyayı görüp görmediğine bak.",
+        {
+          "list": [
+            "**Artırılmış gerçeklik (AR):** Gerçek dünyayı görmeye devam edersin, üstüne dijital görüntü eklenir. Telefonun kamerasını odana tutup bir koltuğun orada nasıl duracağına bakmak buna örnektir.",
+            "**Sanal gerçeklik (VR):** Gözlüğü takınca çevreni görmezsin, bilgisayarın oluşturduğu bir ortamın içinde olursun. Pilotların uçuş benzetiminde çalışması buna örnektir."
+          ]
+        },
+        "Sanal gerçeklik gözlüğü takan kişi önündeki masayı görmez. Bu yüzden çevresi boş olmalı, yanında biri durmalıdır. Bazı kişilerde baş dönmesi yapabilir, o durumda gözlük hemen çıkarılır."
+      ]
+    },
+    {
+      "heading": "Kullanım alanına göre gruplama",
+      "body": [
+        "Aynı teknoloji farklı alanlarda farklı işlere yarar. Gruplarken ürünün adına değil, **hangi işte kullanıldığına** bakılır.",
+        {
+          "table": {
+            "head": ["Alan", "Örnek kullanım", "Kolaylaştırdığı iş"],
+            "rows": [
+              ["Sağlık", "Nabzı izleyen bileklik", "Değişimi erken fark etmek"],
+              ["Eğitim", "AR ile iskeleti üç boyutlu incelemek", "Kitapta görülmesi zor olanı görmek"],
+              ["Tarım", "Toprağın nemini ölçen algılayıcı", "Gerektiği kadar sulamak"],
+              ["Üretim", "Parça taşıyan robot kol", "Ağır ve tekrarlı işi üstlenmek"],
+              ["Ulaşım", "Otobüsün nerede olduğunu gösteren uygulama", "Durakta boşuna beklememek"]
+            ]
+          }
+        },
+        "Her kolaylığın bir bedeli olabilir. Akıllı saat sağlık verini toplar, bulut internet olmadan işini görmeyebilir, robotlar bazı mesleklerin yapılışını değiştirir. Bir teknolojiyi anlatırken iki yanını da söyle."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Artırılmış gerçeklik (AR)", "meaning": "Gerçek dünya görüntüsünün üzerine dijital nesneler ekleyen teknoloji." },
+    { "term": "Sanal gerçeklik (VR)", "meaning": "Kullanıcıyı bilgisayarda oluşturulmuş bir ortamın içinde hissettiren teknoloji." },
+    { "term": "Giyilebilir teknoloji", "meaning": "Saat, bileklik, gözlük gibi vücutta taşınan ve ölçüm yapabilen cihazlar." },
+    { "term": "Nesnelerin interneti", "meaning": "Günlük eşyaların ağa bağlanarak veri alıp göndermesi." },
+    { "term": "Algılayıcı (sensör)", "meaning": "Sıcaklık, hareket, ışık gibi değişimleri ölçüp cihaza bildiren parça." }
+  ],
+  "activity": {
+    "title": "Dört kutuda bir teknoloji",
+    "duration": "35 dakika",
+    "materials": ["A4 kâğıt", "renkli kalem", "isteğe bağlı olarak LibreOffice Impress"],
+    "steps": [
+      "Üç ya da dört kişilik gruplar kurun. Her grup farklı bir teknoloji seçsin: giyilebilir teknoloji, artırılmış gerçeklik, sanal gerçeklik, nesnelerin interneti, bulut depolama, 3B yazıcı, yapay zekâ.",
+      "Kâğıdı dört kutuya bölün, ortasına teknolojinin adını yazın.",
+      "Birinci kutuya kendi cümlenizle tanımını, ikinciye üç özelliğini, üçüncüye üç örneğini, dördüncüye örnek olmayan iki ürünü yazın. Örnek olmayanların nedenini de belirtin.",
+      "Kâğıdın altına teknolojinin en çok işe yaradığı alanı, bir yararını ve bir sakıncasını ekleyin.",
+      "Kâğıtları tahtaya sağlık, eğitim, üretim, ulaşım ve ev başlıkları altına asın. Birden fazla başlığa uyan varsa yerini sınıfça tartışın."
+    ]
+  },
+  "worksheet": [
+    "Artırılmış gerçeklik ile sanal gerçeklik arasındaki farkı bir örnekle açıkla.",
+    "Yeni çıkan ama yenilikçi olmadığını düşündüğün bir ürün yaz. Nedenini belirt.",
+    "Nesnelerin internetine evden ya da okuldan iki örnek ver. Her birinin hangi veriyi gönderdiğini yaz.",
+    "Bir çiftçi, bir doktor ve bir öğretmen için birer yenilikçi teknoloji öner. Hangi işi kolaylaştıracağını yaz.",
+    "Akıllı saatin bir yararını ve dikkat edilmesi gereken bir yanını açıkla."
+  ],
+  "quiz": [
+    { "question": "Telefonun kamerasını odasına tutan Elif, ekranda gerçek odasının içinde dijital bir masa görüyor. Bu hangi teknolojidir?", "options": ["Sanal gerçeklik", "Bulut depolama", "Artırılmış gerçeklik", "3B yazıcı"], "answer": 2, "why": "Gerçek oda görünmeye devam eder ve üzerine dijital nesne eklenir, bu artırılmış gerçekliktir." },
+    { "question": "Sanal gerçeklik gözlüğü kullanan birinin çevresinin boş olması neden gerekir?", "options": ["Gözlük yalnızca boş odada açıldığı için", "Kullanan kişi gerçek çevresini göremediği için", "Eşyalar internet bağlantısını kestiği için", "Gözlük eşyaların fotoğrafını çektiği için"], "answer": 1, "why": "Sanal gerçeklikte kişi bilgisayarın oluşturduğu ortamı görür, bu yüzden gerçek eşyalara çarpabilir." },
+    { "question": "Aşağıdakilerden hangisi giyilebilir teknolojiye örnektir?", "options": ["Nabız ölçen bileklik", "Sınıftaki projeksiyon", "Masaüstü bilgisayar", "Sokaktaki trafik lambası"], "answer": 0, "why": "Giyilebilir teknoloji vücutta taşınır ve üzerindeki algılayıcılarla ölçüm yapar." },
+    { "question": "Toprak kuruyunca bunu telefona bildiren bir saksı hangi teknolojiyi kullanır?", "options": ["Sanal gerçeklik", "3B yazıcı", "Artırılmış gerçeklik", "Nesnelerin interneti"], "answer": 3, "why": "Günlük bir eşyanın ağ üzerinden veri göndermesi nesnelerin internetidir." },
+    { "question": "Hangi değişiklik bir ürünü yenilikçi yapar?", "options": ["Kutusunun daha büyük olması", "Reklamının daha çok gösterilmesi", "Bir sorunu yeni bir yolla çözmesi", "Renginin bu yıl değişmesi"], "answer": 2, "why": "Yenilikçi teknoloji görünüşüyle değil, bir işi daha iyi ya da yeni bir yolla yapmasıyla ayrılır." },
+    { "question": "Yusuf evde başladığı sunumu, bellek taşımadan okuldaki bilgisayarda açıyor. Hangi teknolojiden yararlanmıştır?", "options": ["Bulut depolama", "Giyilebilir teknoloji", "Sanal gerçeklik", "3B yazıcı"], "answer": 0, "why": "Bulut depolamada dosya internetteki sunucularda durur ve başka bir cihazdan da açılabilir." }
+  ]
+}

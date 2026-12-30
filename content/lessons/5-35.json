@@ -1,0 +1,133 @@
+{
+  "summary": "Projemizi ölçütlerle değerlendiriyor, denemelerden çıkan sonuçlarla iyileştiriyor ve sınıfta sergiliyoruz. Kâğıt Avı da ikinci sürümüne kavuşuyor.",
+  "goals": [
+    "Bir yazılımı çalışması, hataları, kullanım kolaylığı ve görünüşü açısından değerlendirirsin.",
+    "Kullanıcı denemesinden gelen geri bildirimle projeni iyileştirirsin.",
+    "Projeni kullandığın yapıları açıklayarak sunarsın."
+  ],
+  "sections": [
+    {
+      "heading": "İyi yazılım nasıl anlaşılır?",
+      "body": [
+        "“Güzel olmuş” demek nazikçedir ama neyin düzeleceğini söylemez. Değerlendirmek için ölçüt gerekir:",
+        {
+          "table": {
+            "head": ["Ölçüt", "Bakılacak şey", "Kâğıt Avı'ndaki durum"],
+            "rows": [
+              ["Çalışıyor mu?", "Planda yazan işler yapılıyor mu?", "Kutu gidiyor, puan artıyor, süre bitiyor"],
+              ["Hata var mı?", "Beklenmedik bir şey oluyor mu?", "İkinci oyunda da puan 0'dan başlıyor, sorun yok"],
+              ["Kullanması kolay mı?", "Yeni biri anlatılmadan oynayabiliyor mu?", "Hayır, hangi tuşların çalıştığı yazmıyor"],
+              ["Görünüşü anlaşılır mı?", "Yazılar okunuyor, kuklalar seçiliyor mu?", "Beyaz kâğıt açık renkli dekorda zor görünüyor"]
+            ]
+          }
+        },
+        "Ölçütler kişiyi değil, ürünü değerlendirir. Eksik bulmak başarısızlık değildir, ikinci sürümün listesidir."
+      ]
+    },
+    {
+      "heading": "Kullanıcıyla dene",
+      "body": [
+        "Projeyi yapan kişi nereye tıklayacağını zaten bilir. Bu yüzden projeyi hiç görmemiş birine denetiriz.",
+        {
+          "steps": [
+            "Deneyen kişiye yalnızca projenin adını söyle, nasıl oynanacağını anlatma.",
+            "Yanında dur ama yardım etme. Nerede durakladığını not al.",
+            "Bitince üç soru sor: Ne yapman gerektiğini anladın mı? En zor yer neresiydi? Neyi değiştirirdin?",
+            "En az iki kişiyle daha dene. Birden fazla kişinin takıldığı yeri önce düzelt."
+          ]
+        },
+        "Kâğıt Avı'nı üç kişi denediğini düşünelim. Notlar şöyle olsun: İkisi hangi tuşa basacağını sordu. İkisi oyunun bir süre sonra kolaylaştığını söyledi. Biri yakalayınca ses istedi.",
+        { "note": "Geri bildirim verirken önce iyi çalışan bir şeyi söyle, sonra tek bir öneri ver: “Kutunun hareketi çok akıcı. Kâğıt koyu dekorda daha iyi görünür.”" }
+      ]
+    },
+    {
+      "heading": "Kâğıt Avı'nın ikinci sürümü",
+      "body": [
+        "Önce tuş sorununu çözelim. `Kutu` kuklasına ayrı bir dizi ekliyoruz. Hareket dizisinden ayrı olduğu için kutu konuşurken de hareket eder:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "looks", "text": "3 saniye boyunca “Beni sağ ve sol ok tuşlarıyla oynat” de" }
+          ]
+        },
+        "Şimdi kâğıdı hızlandıralım. `hız` adında bir değişken oluşturduk. Aşağı doğru gittiği için değeri eksidir. `Kâğıt` kuklasının dizisi şu hâle geldi:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "data", "text": "puan değişkenini 0 yap" },
+            { "kind": "data", "text": "hız değişkenini -5 yap" },
+            { "kind": "motion", "text": "x konumunu -200 ile 200 arasında rastgele bir sayı seç yap" },
+            { "kind": "motion", "text": "y konumunu 160 yap" },
+            { "kind": "control", "text": "sürekli tekrarla" },
+            { "kind": "motion", "text": "y konumunu hız değiştir", "depth": 1 },
+            { "kind": "control", "text": "eğer Kutu e değiyor mu? ise", "depth": 1 },
+            { "kind": "data", "text": "puan i 1 kadar değiştir", "depth": 2 },
+            { "kind": "sound", "text": "pop sesini başlat", "depth": 2 },
+            { "kind": "control", "text": "eğer hız > -10 ise", "depth": 2 },
+            { "kind": "data", "text": "hız i -1 kadar değiştir", "depth": 3 },
+            { "kind": "motion", "text": "x konumunu -200 ile 200 arasında rastgele bir sayı seç yap", "depth": 2 },
+            { "kind": "motion", "text": "y konumunu 160 yap", "depth": 2 },
+            { "kind": "control", "text": "eğer y konumu < -160 ise", "depth": 1 },
+            { "kind": "motion", "text": "x konumunu -200 ile 200 arasında rastgele bir sayı seç yap", "depth": 2 },
+            { "kind": "motion", "text": "y konumunu 160 yap", "depth": 2 }
+          ]
+        },
+        "Hız -5'ten başlar, her yakalamada 1 azalır: -6, -7, -8, -9, -10. Beş yakalamadan sonra `hız > -10` koşulu yanlış olur ve hız sabit kalır. Bu sınır olmasa oyun oynanamayacak kadar hızlanırdı.",
+        "Son olarak dekoru koyu yeşile çevirdik, beyaz kâğıt belirginleşti. Her değişiklikten sonra eski özellikleri de yeniden denedik, çünkü yeni bir parça eskisini bozabilir."
+      ]
+    },
+    {
+      "heading": "Sergide anlat",
+      "body": [
+        "Sunum iki dakika sürsün ve şu sırayı izlesin:",
+        {
+          "list": [
+            "Projenin adı, amacı ve kimin için yapıldığı",
+            "Kısa bir gösterim",
+            "Kullandığınız bir değişken, bir karar ve bir döngü, her birinin görevi",
+            "Karşılaştığınız bir hata ve onu nasıl çözdüğünüz",
+            "Üçüncü sürümde ekleyeceğiniz bir şey"
+          ]
+        },
+        "Örnek cümle: “Kâğıdın düşmesi için sürekli tekrarla döngüsünü kullandık. Döngünün içindeki karar, kâğıdın kutuya değip değmediğine bakıyor.”",
+        "Hazır bir kukla, ses ya da görsel kullandıysan kaynağını söyle. Projeyi internette paylaşmak ayrı bir karardır, bunu öğretmenin ve ailen olmadan yapma. Sergi için sınıftaki bilgisayarlar yeterlidir."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Ölçüt", "meaning": "Bir ürünün iyi olup olmadığına karar verirken bakılan özellik." },
+    { "term": "Kullanıcı denemesi", "meaning": "Projeyi yapmamış birinin onu kullanmasını izleyerek eksikleri bulma." },
+    { "term": "Geri bildirim", "meaning": "Bir çalışmanın iyi yanlarını ve geliştirilecek yerlerini bildiren görüş." },
+    { "term": "İyileştirme", "meaning": "Geri bildirime göre projeyi değiştirip yeniden deneme." }
+  ],
+  "activity": {
+    "title": "Sınıf sergisi",
+    "duration": "70 dakika",
+    "materials": ["Scratch yüklü bilgisayarlar", "kâğıt", "kalem", "yapışkanlı not kâğıdı"],
+    "steps": [
+      "Projenizi dört ölçüte göre kendiniz değerlendirin. Her ölçüte “tamam” ya da “geliştirilecek” yazın.",
+      "Başka gruptan iki kişiye projenizi anlatmadan denetin. Biriniz izleyip not alsın.",
+      "Gelen notlardan 15 dakikada yapılabilecek bir ya da iki iyileştirme seçin. Projeyi yeni sürüm adıyla kaydedip değiştirin.",
+      "Eski özellikleri yeniden deneyin. Yeni sürüm bozulduysa önceki sürümü sergileyin.",
+      "Bilgisayarın yanına tanıtım kartı koyun: proje adı, grup adı, amaç, kontrol tuşları, kullanılan kaynaklar.",
+      "Grubun yarısı projenin başında kalsın, yarısı sergiyi gezsin. On dakika sonra yer değiştirin.",
+      "Gezdiğiniz her projeye bir not bırakın: iyi çalışan bir şey ve bir öneri.",
+      "Yerinize dönüp notları okuyun. Defterinize projede öğrendiğiniz bir şeyi ve bir dahaki sefere farklı yapacağınız bir şeyi yazın."
+    ]
+  },
+  "worksheet": [
+    "Projeni dört ölçüte göre değerlendir. Her ölçüt için bir cümle yaz.",
+    "“Oyunun kötü” yerine nasıl bir geri bildirim verilebilir? Bir iyi yan ve bir öneri içeren örnek yaz.",
+    "Kâğıt Avı'nın ikinci sürümünde oyuncu 3 kâğıt yakaladı. Hız değişkeni kaç olur? 8 kâğıt yakalarsa kaç olur? Nedenini açıkla.",
+    "Projeni deneyen kişiye oyunu önceden anlatırsan hangi bilgiyi kaçırırsın?",
+    "Projende kullandığın bir değişkeni, bir kararı ve bir döngüyü sergide anlatacağın gibi yaz."
+  ],
+  "quiz": [
+    { "question": "Bir oyunu deneyen üç kişi de hangi tuşa basacağını sordu. En çok hangi ölçütte eksik vardır?", "options": ["Projenin dosya boyutu", "Kullanım kolaylığı", "Ses kalitesi", "Dekor sayısı"], "answer": 1, "why": "Yeni bir kullanıcı ne yapacağını kendi başına anlayamıyorsa kullanım kolaylığı geliştirilmelidir." },
+    { "question": "Aşağıdakilerden hangisi en yararlı geri bildirimdir?", "options": ["Çok güzel olmuş, eline sağlık.", "Bence hiç olmamış, baştan yap.", "Bizim grubun oyunu bundan daha iyi.", "Hareket akıcı, ama puan yazısı çok küçük."], "answer": 3, "why": "Bu görüş hem iyi çalışan yanı hem de düzeltilecek yeri açıkça söyler." },
+    { "question": "Kullanıcı denemesi yaparken projeyi yapan kişi nasıl davranmalıdır?", "options": ["Yardım etmeden izleyip not almalı", "Her adımda ne yapılacağını söylemeli", "Kullanıcının yerine oynamalı", "Takılan kişiyi eleştirmeli"], "answer": 0, "why": "Yardım edilirse kullanıcının nerede zorlandığı görülmez." },
+    { "question": "hız -5 ile başlıyor. Her yakalamada “eğer hız > -10 ise hız i -1 kadar değiştir” çalışıyor. 7 yakalamadan sonra hız kaçtır?", "options": ["-12", "-5", "-10", "-7"], "answer": 2, "why": "Beş yakalamada hız -10 olur. Bundan sonra koşul yanlış olduğu için hız değişmez." },
+    { "question": "Projeye ses eklendi ve ses çalışıyor. Bundan sonra neden diğer özellikler de yeniden denenir?", "options": ["Yeni parça, çalışan eski bir parçayı bozmuş olabilir.", "Sesler her denemede kendiliğinden silinir.", "Scratch aynı projeyi yalnızca bir kez çalıştırır.", "Deneme sayısı arttıkça puan da artar."], "answer": 0, "why": "Bir değişiklik beklenmedik bir yeri etkileyebilir, bu ancak her şey yeniden denenince görülür." },
+    { "question": "Sergide “Bu projede kararı nerede kullandınız?” sorusuna hangi cevap uygundur?", "options": ["Dekoru koyu yeşile boyadık.", "Projeyi üç kişi birlikte hazırladık.", "Kâğıt kutuya değdiyse puanı artırdık.", "Kutuya “Kutu” adını verdik."], "answer": 2, "why": "Karar, bir koşula göre ne yapılacağını seçer. Burada koşul kâğıdın kutuya değmesidir." }
+  ]
+}

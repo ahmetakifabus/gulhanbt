@@ -1,0 +1,134 @@
+{
+  "summary": "Geçen hafta hazırladığımız yaprak modelini yeni kartlarla sınıyoruz. Doğruluk oranını hesaplıyor, yanlışın nedenini buluyor ve modeli iyileştiriyoruz.",
+  "goals": [
+    "Bir modeli test verisiyle dener, doğruluk oranını hesaplarsın.",
+    "Yanlış tahminlerin nedenini veride ararsın.",
+    "Modeli iyileştirir ve sınırlarını açıkça yazarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Modeli sınava sokmak",
+      "body": [
+        "Geçen hafta sekiz yaprak kartından bir kural çıkardık. Birçok grubun kuralı şuna benzer: “Genişlik 4 cm'den azsa söğüt, değilse ıhlamur.” Bu kural eğitim kartlarının sekizini de doğru bilir.",
+        "Şimdi modelin hiç görmediği altı kart var. Kuralı **değiştirmeden** uyguluyoruz:",
+        {
+          "table": {
+            "head": ["Test kartı", "Uzunluk (cm)", "Genişlik (cm)", "Modelin tahmini", "Gerçek etiket"],
+            "rows": [
+              ["A", "8", "1", "söğüt", "söğüt"],
+              ["B", "8", "6", "ıhlamur", "ıhlamur"],
+              ["C", "11", "2", "söğüt", "söğüt"],
+              ["D", "9", "7", "ıhlamur", "ıhlamur"],
+              ["E", "3", "3", "söğüt", "ıhlamur"],
+              ["F", "14", "3", "söğüt", "söğüt"]
+            ]
+          }
+        },
+        "Model E kartında yanıldı. Senin kuralındaki sınır farklıysa sonucun da farklı olabilir, bu normaldir."
+      ]
+    },
+    {
+      "heading": "Doğruluk oranı",
+      "body": [
+        "**Doğruluk oranı**, doğru tahmin sayısının bütün tahminlere bölünmesiyle bulunur. Yüzdeye çevirmek için 100 ile çarpılır.",
+        {
+          "list": [
+            "Eğitim kartları: 8 karttan 8'i doğru, oran %100.",
+            "Test kartları: 6 karttan 5'i doğru, 5 bölü 6 yaklaşık 0,83 eder, oran yaklaşık %83."
+          ]
+        },
+        "Modelin başarısı söylenirken test sonucu kullanılır. Yalnız “%100 doğru” diyen birine “Hangi veride?” diye sor.",
+        "Oran tek başına her şeyi anlatmaz. 100 yaprağın 95'i söğütse, her yaprağa söğüt diyen bir model %95 doğru görünür, ama ıhlamuru hiç tanımaz. Bu yüzden her grup için kaç doğru, kaç yanlış olduğuna ayrı ayrı bak."
+      ]
+    },
+    {
+      "heading": "Yanlışın nedenini aramak",
+      "body": [
+        "E kartı küçük, genç bir ıhlamur yaprağı. Eğitim kartlarında böyle küçük yaprak hiç yoktu. Model “dar yaprak söğüttür” diye öğrendi, küçük yaprağın da dar olabileceğini öğrenmedi.",
+        {
+          "table": {
+            "head": ["Yanlışın olası nedeni", "Ne yapılabilir?"],
+            "rows": [
+              ["Eğitimde benzer örnek yok", "Eksik türden yeni örnekler ekle"],
+              ["Bir etiket yanlış yazılmış", "Etiketleri yeniden kontrol et"],
+              ["Bakılan özellik yetersiz", "Yeni özellik ekle ya da özellikleri birlikte kullan"],
+              ["Gruplardan biri çok az", "Örnek sayılarını dengele"]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Modeli iyileştirmek",
+      "body": [
+        "Eğitim verisine dört küçük yaprak ekleyelim:",
+        {
+          "table": {
+            "head": ["Yeni eğitim kartı", "Uzunluk (cm)", "Genişlik (cm)", "Etiket"],
+            "rows": [
+              ["9", "4", "3", "ıhlamur"],
+              ["10", "5", "4", "ıhlamur"],
+              ["11", "4", "1", "söğüt"],
+              ["12", "5", "1", "söğüt"]
+            ]
+          }
+        },
+        "Şimdi iki özelliği birlikte kullanalım. Söğüt yapraklarının uzunluğu genişliğinin çok üstünde, ıhlamurda ise ikisi yakın. Yeni kural: **“Uzunluk, genişliğin iki katından fazlaysa söğüt, değilse ıhlamur.”**",
+        "Bu kural on iki eğitim kartının hepsini doğru bilir. E kartında uzunluk 3, genişliğin iki katı 6'dır. Uzunluk daha küçük olduğu için cevap ıhlamur olur.",
+        { "note": "Kuralı E kartına bakarak düzelttik. Artık eski test kartları “yeni” sayılmaz. İyileşen modeli ölçmek için daha önce görülmemiş kartlar gerekir." }
+      ]
+    },
+    {
+      "heading": "Modelin sınırını yazmak",
+      "body": [
+        "Eline 15 cm uzunluğunda, 18 cm genişliğinde bir çınar yaprağı geçti. Yeni kural buna ıhlamur der. Çünkü model yalnız iki cevap biliyor, “bunu tanımıyorum” demeyi öğrenmedi. Gerçek modeller de öğrenmedikleri bir şeyi bildikleri gruplardan birine koyabilir.",
+        "Bu yüzden her modelin yanında kısa bir tanıtım yazısı bulunmalıdır:",
+        {
+          "list": [
+            "Ne için yapıldı?",
+            "Hangi veriyle eğitildi, kaç örnek var?",
+            "Test sonucu ne?",
+            "Nerede kullanılmamalı?"
+          ]
+        },
+        "Yaprak ayırırken yapılan hata küçük bir sorundur. Aynı hata ilaç ya da trafik işareti tanımada tehlikeli olur. Hatanın bedeli büyüdükçe daha çok deneme ve insan denetimi gerekir."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Tahmin", "meaning": "Modelin yeni bir örnek için verdiği cevap." },
+    { "term": "Doğruluk oranı", "meaning": "Doğru tahminlerin bütün tahminlere oranı." },
+    { "term": "İyileştirme", "meaning": "Veriyi, özellikleri ya da kuralı değiştirerek modelin yanlışlarını azaltma." },
+    { "term": "Modelin sınırı", "meaning": "Modelin güvenilir sonuç vermediği durumlar." }
+  ],
+  "activity": {
+    "title": "Test, düzelt, yeniden test",
+    "duration": "50 dakika",
+    "materials": ["geçen haftanın kartları ve kuralı", "yeni kartlar için kâğıt", "kalem", "isteğe bağlı olarak öğretmen bilgisayarı ve etkileşimli tahta"],
+    "steps": [
+      "Geçen hafta sakladığınız kuralı açın. A, B, C, D, E ve F test kartlarının ölçülerini kâğıda yazın. Gerçek etiket sütununu kapatın.",
+      "Kuralınızı değiştirmeden altı tahmin yapın. Sonra gerçek etiketleri açıp doğruları sayın ve oranı hesaplayın.",
+      "Yanlış olan her kart için bir neden yazın. Nedeni eğitim kartlarına bakarak gösterin.",
+      "9, 10, 11 ve 12 numaralı eğitim kartlarını ekleyin. Kuralınızı düzeltin ve on iki eğitim kartında deneyin.",
+      "Şimdi ilk kez görülecek kartları kullanın: (6, 1), (3, 2), (13, 3), (11, 10). İlk sayı uzunluk, ikinci sayı genişliktir. Tahminlerinizi yazın.",
+      "Öğretmen cevapları okusun: söğüt, ıhlamur, söğüt, ıhlamur. Yeni oranınızı bulup ilk test sonucunuzla karşılaştırın.",
+      "Öğretmen isterse tahtada bir görüntü sınıflandırma aracıyla iki eşyayı, örneğin kalem ve silgiyi tanıtsın. Yalnız eşya gösterilir, yüz ve ses kullanılmaz, öğrenciler hesap açmaz. Araca hiç öğretilmemiş bir eşya gösterip ne dediğine bakın.",
+      "Modeliniz için dört satırlık tanıtım yazısı hazırlayın: amacı, verisi, test sonucu, kullanılmaması gereken yer."
+    ]
+  },
+  "worksheet": [
+    "Bir model 20 test örneğinin 17'sini doğru bildi. Doğruluk oranını yüzde olarak hesapla.",
+    "Yalnız gündüz çekilmiş fotoğraflarla eğitilen bir araç, gece fotoğraflarında yanılıyor. Nedenini ve çözümünü yaz.",
+    "Model düzeltildikten sonra neden yeni test örnekleri gerekir?",
+    "“Uzunluk, genişliğin iki katından fazlaysa söğüt” kuralını 10 cm uzunluğunda, 5 cm genişliğinde bir yaprağa uygula. Sonucu ve kararını açıkla.",
+    "Yaprak modelin için tanıtım yazısı hazırla: amacı, verisi, sonucu ve sınırı."
+  ],
+  "quiz": [
+    { "question": "Bir model 10 test örneğinden 8'ini doğru tahmin etti. Doğruluk oranı yüzde kaçtır?", "options": ["%18", "%20", "%80", "%108"], "answer": 2, "why": "8 bölü 10 işleminin sonucu 0,8'dir, yüzde olarak 80 eder." },
+    { "question": "Model küçük yapraklarda hep yanılıyor. Eğitim verisinde ise hiç küçük yaprak yok. En uygun ilk adım hangisidir?", "options": ["Eğitime küçük yaprak örnekleri eklemek", "Test sonuçlarını gizlemek", "Küçük yaprakların etiketini silmek", "Aynı büyük yaprakları iki kez eklemek"], "answer": 0, "why": "Yanlışın nedeni eksik örnektir, model bu durumu görerek öğrenmelidir." },
+    { "question": "Yalnız kedi ve köpek öğrenen bir modele tavşan fotoğrafı verildi. Hangi sonuç beklenir?", "options": ["Tavşanı kesinlikle doğru tanır", "Fotoğrafı kendiliğinden siler", "Tavşan hakkında bilgi arar", "Kedi ya da köpek diyebilir"], "answer": 3, "why": "Model yalnız öğrendiği grupları bilir, yeni bir türü bu gruplardan birine koyabilir." },
+    { "question": "100 mesajın 98'i normal, 2'si zararlı. Her mesaja “normal” diyen model için hangisi doğrudur?", "options": ["Doğruluk oranı %2'dir, hiçbir normal mesajı bilmez", "Doğruluk oranı %98'dir ama zararlı mesajları hiç bulamaz", "Doğruluk oranı %100'dür, geliştirmeye gerek yoktur", "Doğruluk oranı hesaplanamaz, çünkü mesajlar metindir"], "answer": 1, "why": "Oran yüksek görünse de model asıl aranan grubu hiç bulmadığı için işe yaramaz." },
+    { "question": "Bir grup, modelini test kartlarına bakarak düzeltti ve aynı kartlarla yeniden ölçtü. Buradaki sorun nedir?", "options": ["Kartlar artık model için yeni değildir", "Kart sayısı çift olmamalıdır", "Test yalnızca bir kez yazdırılabilir", "Düzeltilen model hiç ölçülmemelidir"], "answer": 0, "why": "Düzeltme sırasında görülen örnekler gerçek başarıyı göstermez, görülmemiş yeni örnekler gerekir." },
+    { "question": "Bir modelin tanıtım yazısında hangi bilginin bulunması kullanıcıyı yanlış kullanımdan en çok korur?", "options": ["Yazının yazı tipi", "Grubun en sevdiği renk", "Modelin hangi durumlarda yanıldığı", "Kartların kaç dakikada kesildiği"], "answer": 2, "why": "Sınırlarını bilen kullanıcı, modeli güvenilir olmadığı işlerde kullanmaz." }
+  ]
+}

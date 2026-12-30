@@ -1,0 +1,202 @@
+{
+  "summary": "Ürün fikri hazır. Şimdi hangi araçları kullanacağımızı seçiyor, modeli eğitmek için dengeli ve çeşitli bir veri seti planlıyoruz.",
+  "goals": [
+    "Araçları yaş sınırı, gizlilik ve internet ihtiyacına göre karşılaştırırsın.",
+    "Her sınıf için dengeli ve çeşitli örnekler planlarsın.",
+    "Eğitim ve test verisini neden ayırdığını açıklarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Ürünün parçaları",
+      "body": [
+        "Yapay zekâ destekli bir ürün tek parçadan oluşmaz. Trafik İşareti Yardımcısı için gerekenleri görevlerine göre ayıralım:",
+        {
+          "table": {
+            "head": ["Parça", "Görevi", "Örnek"],
+            "rows": [
+              ["Veri", "Modelin öğreneceği örnekleri sağlar", "İşaret kartlarının görüntüleri"],
+              ["Görüntü alma aracı", "Kartı bilgisayara aktarır", "Kamera ya da hazır resim dosyası"],
+              ["Model eğitme aracı", "Örneklerden model oluşturur", "Öğretmenin seçtiği eğitim aracı"],
+              [
+                "Blok tabanlı ortam",
+                "Modelin sonucunu kullanıp ürünü çalıştırır",
+                "Yapay zekâ eklentili Scratch tabanlı ortam"
+              ],
+              ["Çıktı", "Sonucu kullanıcıya bildirir", "Ekran yazısı, ses"]
+            ]
+          }
+        },
+        "Teachable Machine, Machine Learning for Kids ve PictoBlox bu iş için kullanılabilen araçlara örnektir. Hangisinin uygun olduğuna, kurulumuna ve sınıfta nasıl kullanılacağına **öğretmenin** karar verir. Kendi başına hesap açma."
+      ]
+    },
+    {
+      "heading": "Araç seçerken sorulacak sorular",
+      "body": [
+        {
+          "steps": [
+            "**Yaşımıza uygun mu?** Kullanım koşullarında yaş sınırı ya da öğretmen hesabı şartı var mı?",
+            "**Kişisel bilgi istiyor mu?** Ad, e-posta ya da fotoğraf isteyen bir araçta öğretmenin onayı olmadan ilerleme.",
+            "**Verimiz nereye gidiyor?** Görüntüler bilgisayarda mı kalıyor, bir sunucuya mı gönderiliyor?",
+            "**İnternetsiz çalışıyor mu?** Laboratuvarda bağlantı koparsa planımız ne?",
+            "**Bilgisayarımızda açılıyor mu?** Pardus'ta çalışan bir sürümü ya da tarayıcıdan kullanımı var mı?"
+          ]
+        },
+        "Bir araç çok yetenekli olabilir, ama bu sorulardan birine uygun cevap veremiyorsa sınıf için doğru seçim değildir."
+      ]
+    },
+    {
+      "heading": "Veri setini planla",
+      "body": [
+        "Modelin ayıracağı her gruba **sınıf** denir. Üç işaretin yanına bir de `işaret yok` sınıfı ekliyoruz. Çünkü model her görüntüyü bildiği sınıflardan birine benzetir. Boş masayı gösterdiğinde söyleyebileceği bir seçenek yoksa masaya da \"dur\" diyebilir.",
+        {
+          "table": {
+            "head": ["Sınıf", "Eğitim görüntüsü", "Test görüntüsü"],
+            "rows": [
+              ["dur", "20", "5"],
+              ["yol ver", "20", "5"],
+              ["okul geçidi", "20", "5"],
+              ["işaret yok", "20", "5"]
+            ]
+          }
+        },
+        "Toplam 80 eğitim, 20 test görüntüsü olur. İyi bir veri setinde şunlara bakılır:",
+        {
+          "list": [
+            "**Denge:** Her sınıfta yaklaşık aynı sayıda örnek olsun.",
+            "**Çeşitlilik:** Kartı farklı uzaklıkta, farklı ışıkta ve farklı zeminlerde göster.",
+            "**Doğru etiket:** \"Yol ver\" klasöründe yanlışlıkla başka kart kalmasın.",
+            "**Gizlilik:** Görüntüde yüz, ad ya da okul numarası bulunmasın."
+          ]
+        },
+        {
+          "note": "Yol ver işareti ters duran bir üçgendir. Kartı baş aşağı çevirirsen tehlike uyarı işaretlerine benzer. Bu kartların görüntüsünü alırken kartı döndürme, yalnızca biraz sağa ya da sola eğ."
+        }
+      ]
+    },
+    {
+      "heading": "Test verisini neden saklıyoruz?",
+      "body": [
+        "Öğretmenin sınavda, derste çözdüğünüz soruların tıpatıp aynısını sorsaydı konuyu anlayan ile cevabı ezberleyen ayrılamazdı. Model için de böyledir. Eğitimde kullanılan görüntüyle test yaparsan sonuç gerçekte olduğundan iyi görünür.",
+        "Bu yüzden 5 test görüntüsünü baştan ayır ve eğitime hiç koyma. Bir de gizli ipuçlarına dikkat et. Bütün dur kartlarını sarı masada, ötekileri beyaz masada çektiysen model işareti değil **masanın rengini** öğrenebilir."
+      ]
+    },
+    {
+      "heading": "İnternetsiz yol: özellik tablosu",
+      "body": [
+        "B yolunu seçen gruplar görüntü yerine **özellik tablosu** hazırlar. Tablo, işaretleri şekil, renk ve sembole göre ayırır:",
+        {
+          "table": {
+            "head": ["İşaret", "Şekil", "Ağırlıklı renk", "Sembol"],
+            "rows": [
+              ["Dur", "Sekizgen", "Kırmızı", "Yazı"],
+              ["Yol ver", "Ters üçgen", "Kırmızı kenar", "Yok"],
+              ["Okul geçidi", "Düz üçgen", "Kırmızı kenar", "Çocuklar"],
+              ["Bisiklet giremez", "Daire", "Kırmızı kenar", "Bisiklet"],
+              ["Mecburi bisiklet yolu", "Daire", "Mavi", "Bisiklet"]
+            ]
+          }
+        },
+        "Son iki satırda şekil ve sembol aynıdır, onları yalnızca renk ayırır. Bir satırın öteki satırlardan en az bir farkı yoksa program onları ayıramaz. Tabloyu gelecek hafta koşul bloklarına çevireceksin."
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Veri seti", "meaning": "Modeli eğitmek ve denemek için toplanan örneklerin tamamı."},
+    {"term": "Sınıf", "meaning": "Modelin ayırmayı öğrendiği gruplardan her biri."},
+    {"term": "Etiket", "meaning": "Bir örneğin hangi sınıfa ait olduğunu gösteren ad."},
+    {"term": "Eğitim verisi", "meaning": "Modelin öğrenirken gördüğü örnekler."},
+    {
+      "term": "Test verisi",
+      "meaning": "Modelin daha önce görmediği, başarısını ölçmek için ayrılan örnekler."
+    },
+    {"term": "Özellik", "meaning": "Bir nesneyi ötekilerden ayırmaya yarayan şekil ya da renk gibi bilgi."}
+  ],
+  "activity": {
+    "title": "Kart atölyesi",
+    "duration": "40 dakika",
+    "materials": ["kalın kâğıt", "renkli kalemler", "makas", "kâğıt ve kalem"],
+    "steps": [
+      "Gruplar hâlinde her işaretten ikişer kart çizin: dur, yol ver, okul geçidi, bisiklet giremez, mecburi bisiklet yolu. Çizim örneklerini öğretmeninizin gösterdiği kaynaktan alın, yola çıkıp fotoğraf çekmeyin.",
+      "Ürününüz için bir araç listesi yazın. Her aracın yanına görevini ve internet gerekip gerekmediğini not edin.",
+      "A yolunu seçen gruplar veri planı tablosunu çizsin: sınıflar, eğitim ve test sayıları, kullanılacak zeminler.",
+      "B yolunu seçen gruplar kartlara bakarak özellik tablosunu çıkarsın ve aynı görünen iki satır olup olmadığını denetlesin.",
+      "Kartları başka bir gruba verin. Kartı görmeden, yalnızca şekil, renk ve sembol sorarak hangi işaret olduğunu bulabiliyorlar mı?",
+      "Bulamadıkları kart varsa veri planınıza ya da tablonuza eksik bilgiyi ekleyin."
+    ]
+  },
+  "worksheet": [
+    "Trafik İşareti Yardımcısı'nın beş parçasını ve görevlerini yaz.",
+    "Bir model eğitme aracı seçerken soracağın üç soruyu yaz.",
+    "Veri setinde 50 dur, 5 yol ver görüntüsü var. Bunun sakıncası nedir, nasıl düzeltirsin?",
+    "Test görüntüleri neden eğitimde kullanılmaz? Sınav örneğiyle açıkla.",
+    "Bildiğin başka bir trafik işaretini özellik tablosuna ekle. Hangi özelliği onu ötekilerden ayırıyor?"
+  ],
+  "quiz": [
+    {
+      "question": "Kedi ve köpek ayıran bir model için 100 kedi, 8 köpek fotoğrafı toplandı. Bu veri setinin en önemli sorunu nedir?",
+      "options": [
+        "Fotoğraf sayısı çok fazla",
+        "Hayvanlar birbirine benziyor",
+        "Sınıflar arasında denge yok",
+        "Sınıf adları çok kısa"
+      ],
+      "answer": 2,
+      "why": "Az örnekli sınıfı model yeterince öğrenemez ve çoğu görüntüye kedi diyebilir."
+    },
+    {
+      "question": "Bütün elma fotoğrafları yeşil masada, bütün portakal fotoğrafları beyaz masada çekildi. Model beyaz masadaki elmaya portakal dedi. En olası neden nedir?",
+      "options": [
+        "Model masanın rengini ipucu saydı.",
+        "Model elma sözcüğünü bilmiyordu.",
+        "Kamera beyaz masayı göremedi.",
+        "Portakal elmadan daha büyüktü."
+      ],
+      "answer": 0,
+      "why": "Zemin her sınıfta aynıysa model meyve yerine zemini öğrenebilir. Çeşitli zeminler kullanılmalıdır."
+    },
+    {
+      "question": "Bir modelin başarısı neden daha önce görmediği örneklerle ölçülür?",
+      "options": [
+        "Eğitimin daha kısa sürmesini sağlamak için",
+        "Görüntülerin daha az yer kaplaması için",
+        "Sınıfların adlarını gizli tutmak için",
+        "Yeni durumlarda da çalıştığını görmek için"
+      ],
+      "answer": 3,
+      "why": "Eğitim örnekleriyle test edilen model ezberlemiş olabilir. Yeni örnekler gerçek başarıyı gösterir."
+    },
+    {
+      "question": "Sınıfta kullanılacak bir yapay zekâ aracı, öğrencilerden adlarını ve e-postalarını istiyor. İlk yapılacak iş nedir?",
+      "options": [
+        "Bir arkadaşın bilgilerini yazıp devam etmek",
+        "Öğretmene danışmak ve koşullara bakmak",
+        "Bilgileri yazıp hesabı sonra silmek",
+        "Farklı bir e-posta adresi uydurup girmek"
+      ],
+      "answer": 1,
+      "why": "Kişisel bilgi isteyen araçlarda yaş sınırı ve gizlilik koşulları öğretmenle birlikte incelenir."
+    },
+    {
+      "question": "Üç işareti tanıyan bir modele neden bir de `işaret yok` sınıfı eklenir?",
+      "options": [
+        "Kartların renkleri daha canlı olsun diye",
+        "Eğitim için internet gerekmesin diye",
+        "Kart yokken yanlış ad söylemesin diye",
+        "Sınıfların sayısı çift olsun diye"
+      ],
+      "answer": 2,
+      "why": "Model her görüntüyü bildiği bir sınıfa benzetir. Boş görüntü için de bir seçeneği olmalıdır."
+    },
+    {
+      "question": "Özellik tablosunda iki işaretin şekli, rengi ve sembolü aynı yazılmış. Bu tabloyu kullanan program ne yaşar?",
+      "options": [
+        "İki işareti birbirinden ayıramaz.",
+        "İkisini de hatasız tanır.",
+        "Üçüncü bir işaret üretir.",
+        "Soruları sormadan sonuç verir."
+      ],
+      "answer": 0,
+      "why": "Kurallar yalnızca tablodaki farklara dayanır. Fark yoksa iki işaret için aynı sonuç çıkar."
+    }
+  ]
+}

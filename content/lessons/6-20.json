@@ -1,0 +1,187 @@
+{
+  "summary": "Sahnenin bir haritası var ve her noktanın bir adresi. Bu adresleri kullanarak kuklayı istediğin yere götürüyor, klavyeyle yönetiyoruz.",
+  "goals": [
+    "Sahnedeki bir noktanın x ve y değerini söylersin.",
+    "Konumu ayarlayan blok ile konumu değiştiren bloğu birbirinden ayırırsın.",
+    "Kuklayı ok tuşlarıyla akıcı biçimde hareket ettirirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Sahnenin haritası",
+      "body": [
+        "Sahnedeki her noktanın iki sayılık bir adresi vardır. **x** sağa ve sola, **y** yukarı ve aşağı olan yeri gösterir. Bu iki sayıya **koordinat** denir. Sahnenin tam ortası x: 0, y: 0 noktasıdır.",
+        {
+          "table": {
+            "head": ["Yer", "x", "y"],
+            "rows": [
+              ["Orta", "0", "0"],
+              ["Sağ kenar", "240", "0"],
+              ["Sol kenar", "-240", "0"],
+              ["Üst kenar", "0", "180"],
+              ["Alt kenar", "0", "-180"],
+              ["Sağ üst köşe", "240", "180"]
+            ]
+          }
+        },
+        "Sahne 480 birim genişliğinde, 360 birim yüksekliğindedir. Ortanın solunda x eksi, ortanın altında y eksi olur.",
+        {
+          "note": "Adresi okurken önce x'e, sonra y'ye bak. x: -100, y: 50 demek, ortadan 100 birim sola ve 50 birim yukarı demektir."
+        }
+      ]
+    },
+    {
+      "heading": "Git, kay, değiştir",
+      "body": [
+        "Hareket blokları birbirine benzer, ama aynı işi yapmaz.",
+        {
+          "table": {
+            "head": ["Blok", "Ne yapar?"],
+            "rows": [
+              ["`x: 100 y: 50 konumuna git`", "Kuklayı o noktaya bir anda götürür."],
+              ["`1 saniyede x: 100 y: 50 konumuna git`", "Kuklayı o noktaya kaydırarak götürür."],
+              ["`x konumunu 30 yap`", "Kukla nerede olursa olsun x değeri 30 olur."],
+              ["`x konumunu 30 değiştir`", "Şimdiki x değerine 30 ekler."]
+            ]
+          }
+        },
+        "Bir örneği adım adım izleyelim:",
+        {
+          "blocks": [
+            {"kind": "motion", "text": "x: -100 y: 0 konumuna git"},
+            {"kind": "motion", "text": "x konumunu 30 değiştir"},
+            {"kind": "motion", "text": "x konumunu 50 yap"},
+            {"kind": "motion", "text": "x konumunu -20 değiştir"}
+          ]
+        },
+        "x değeri sırasıyla -100, -70, 50 ve **30** olur. y hiç değişmez. Sola gitmek için eksi sayı eklenir."
+      ]
+    },
+    {
+      "heading": "Yön ve adım",
+      "body": [
+        "`10 adım git` bloğu kuklayı baktığı yöne götürür. Yönler dereceyle verilir: **90 sağ**, **-90 sol**, **0 yukarı**, **180 aşağı**.",
+        "Aşağıdaki kodda balık sahnede kendi kendine yüzer ve kenara gelince geri döner:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "motion", "text": "x: 0 y: 0 konumuna git"},
+            {"kind": "motion", "text": "90 yönüne dön"},
+            {"kind": "motion", "text": "dönüş stilini [sol-sağ] yap"},
+            {"kind": "control", "text": "sürekli tekrarla"},
+            {"kind": "motion", "text": "5 adım git", "depth": 1},
+            {"kind": "motion", "text": "kenara geldiyse sek", "depth": 1},
+            {"kind": "control", "text": "0.05 saniye bekle", "depth": 1}
+          ]
+        },
+        "`dönüş stilini [sol-sağ] yap` olmasaydı balık sola dönerken baş aşağı görünürdü. Ondalık sayıları virgülle değil, noktayla yazarsın: `0.05`."
+      ]
+    },
+    {
+      "heading": "Klavyeyle yönetmek",
+      "body": [
+        "Kuklayı ok tuşuyla hareket ettirmenin iki yolu vardır. Birincisi `[sağ ok] tuşuna basılınca` şapka bloğudur. Kısa işler için uygundur, ama tuşu basılı tuttuğunda hareket önce biraz bekler, sonra takılarak sürer.",
+        "Oyunlarda ikinci yol daha akıcıdır. Program tuşu sürekli denetler:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "motion", "text": "x: 0 y: 0 konumuna git"},
+            {"kind": "control", "text": "sürekli tekrarla"},
+            {"kind": "control", "text": "eğer ([sağ ok] tuşuna basıldı mı?) ise", "depth": 1},
+            {"kind": "motion", "text": "x konumunu 5 değiştir", "depth": 2},
+            {"kind": "control", "text": "eğer ([sol ok] tuşuna basıldı mı?) ise", "depth": 1},
+            {"kind": "motion", "text": "x konumunu -5 değiştir", "depth": 2},
+            {"kind": "control", "text": "eğer ([yukarı ok] tuşuna basıldı mı?) ise", "depth": 1},
+            {"kind": "motion", "text": "y konumunu 5 değiştir", "depth": 2},
+            {"kind": "control", "text": "eğer ([aşağı ok] tuşuna basıldı mı?) ise", "depth": 1},
+            {"kind": "motion", "text": "y konumunu -5 değiştir", "depth": 2}
+          ]
+        },
+        "Sağ ve yukarı oka birlikte basarsan iki koşul da doğru olur, kukla çapraz gider. Hızı artırmak için 5 yerine 8, yavaşlatmak için 3 yazabilirsin."
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Koordinat", "meaning": "Bir noktanın sahnedeki yerini gösteren x ve y sayıları."},
+    {
+      "term": "x değeri",
+      "meaning": "Noktanın ortaya göre ne kadar sağda ya da solda olduğunu gösteren sayı."
+    },
+    {
+      "term": "y değeri",
+      "meaning": "Noktanın ortaya göre ne kadar yukarıda ya da aşağıda olduğunu gösteren sayı."
+    },
+    {"term": "Yön", "meaning": "Kuklanın baktığı tarafı dereceyle gösteren değer. 90 sağ demektir."},
+    {
+      "term": "Dönüş stili",
+      "meaning": "Kukla yön değiştirince görüntüsünün nasıl döneceğini belirleyen ayar."
+    }
+  ],
+  "activity": {
+    "title": "Üç duraklı servis",
+    "duration": "35 dakika",
+    "materials": ["kareli kâğıt", "kalem", "Scratch 3 kurulu bilgisayar"],
+    "steps": [
+      "Kareli kâğıda yatay x ve dikey y çizgilerini çiz. Her kare 20 birim olsun. Sağa 240, yukarı 180 birime kadar işaretle.",
+      "Üç durak belirle: Ev x: -160, y: 100. Park x: 140, y: 100. Okul x: 0, y: -120. Kâğıtta bu noktaları bul.",
+      "Scratch'te bir araç kuklası seç, boyutunu yüzde 40 yap. Evden başlayıp parka, sonra okula kayarak giden kodu yaz.",
+      "Her durakta araca durağın adını 1 saniye söylet.",
+      "Aynı aracı ok tuşlarıyla yöneten bir kod daha yaz ama ayrı bir projede. Hızı 3, 6 ve 12 yapıp dene. Hangi hızda durağa tam yanaşmak daha kolay?",
+      "Yanındaki arkadaşına bir koordinat söyle. Arkadaşın parmağıyla sahnedeki yerini göstersin, sonra fareyle kontrol edin."
+    ]
+  },
+  "worksheet": [
+    "Kareli bir alana sahneyi çiz ve şu noktaları işaretle: (120, 60), (-120, 60), (0, -90).",
+    "Bir kukla x: 40 noktasında. Önce `x konumunu -60 değiştir`, sonra `x konumunu 10 değiştir` çalışıyor. Yeni x kaç olur?",
+    "`x konumunu 50 yap` ile `x konumunu 50 değiştir` arasındaki farkı bir örnekle açıkla.",
+    "Kuklan sola dönünce baş aşağı duruyor. Hangi blokla düzeltirsin?",
+    "Bir oyunda neden tuşu sürekli denetleyen kodu seçersin?"
+  ],
+  "quiz": [
+    {
+      "question": "Scratch sahnesinde x: -150, y: 100 noktası nerededir?",
+      "options": ["Sağ üstte", "Sağ altta", "Sol üstte", "Sol altta"],
+      "answer": 2,
+      "why": "x eksiyse nokta ortanın solunda, y artıysa ortanın üstündedir."
+    },
+    {
+      "question": "Bir kukla x: 20 noktasında duruyor. `x konumunu -50 değiştir` bloğu çalışınca x kaç olur?",
+      "options": ["-30", "-50", "70", "30"],
+      "answer": 0,
+      "why": "Değiştir bloğu şimdiki değere ekleme yapar: 20 + (-50) = -30."
+    },
+    {
+      "question": "Kukla nerede olursa olsun sahnenin üst kenarına yakın, y: 150 yüksekliğine gelsin istiyorsun. Hangi blok yeterlidir?",
+      "options": ["y konumunu 150 değiştir", "x konumunu 150 yap", "150 adım git", "y konumunu 150 yap"],
+      "answer": 3,
+      "why": "Yap bloğu eski değere bakmadan yeni değeri yazar. Yükseklik de y ile belirlenir."
+    },
+    {
+      "question": "Scratch'te bir kukla 180 yönüne bakıyor ve `10 adım git` çalışıyor. Kukla nereye gider?",
+      "options": ["Yukarı", "Aşağı", "Sağa", "Sola"],
+      "answer": 1,
+      "why": "Scratch'te 0 yukarı, 90 sağ, 180 aşağı, -90 sol yönüdür."
+    },
+    {
+      "question": "Ok tuşuna basılı tutulduğunda kuklanın takılmadan ilerlemesi için en uygun yol hangisidir?",
+      "options": [
+        "Her tuş için ayrı bir kukla eklemek",
+        "Kuklanın boyutunu iki katına çıkarmak",
+        "Tuşu sürekli tekrarla içinde denetlemek",
+        "Kodun sonuna bekle bloğu koymak"
+      ],
+      "answer": 2,
+      "why": "Sürekli tekrarla döngüsü tuşu her turda yeniden denetler, bu yüzden hareket akıcı olur."
+    },
+    {
+      "question": "Bir araba kuklası kenardan sekip sola dönünce ters duruyor. Hangi ayar bunu düzeltir?",
+      "options": [
+        "Dönüş stilini sol-sağ yapmak",
+        "Boyutunu yüzde 50 küçültmek",
+        "x konumunu 0 yapmak",
+        "Arabayı arka katmana göndermek"
+      ],
+      "answer": 0,
+      "why": "Sol-sağ dönüş stilinde görüntü yalnızca sağa ya da sola çevrilir, baş aşağı olmaz."
+    }
+  ]
+}

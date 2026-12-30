@@ -1,0 +1,239 @@
+{
+  "summary": "Fidan Nöbeti'nin iskeleti hazır. Şimdi damlaları düşürüyor, su, can ve süreyi ekliyor, oyunu baştan sona oynanır hâle getiriyoruz.",
+  "goals": [
+    "Oyunun kodunu küçük parçalar hâlinde ekler ve her parçayı denersin.",
+    "Düşen nesne, puan, can ve süre için gereken blokları kurarsın.",
+    "Kazanma ve kaybetme koşullarını tek bir bitiş haberine bağlarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Küçük adımlarla ilerle",
+      "body": [
+        "Bütün kodu yazıp en sonda çalıştırırsan hatanın hangi parçada olduğunu bulmak zorlaşır. Bunun yerine bir parça ekle, dene, sonra ötekine geç:",
+        {
+          "steps": [
+            "Başlangıç değerleri",
+            "Düşen damla ve su sayısı",
+            "Düşen yaprak ve can",
+            "Büyüyen fidan",
+            "Süre ve oyunun bitişi"
+          ]
+        },
+        "`su`, `can` ve `süre` değişkenlerini `Tüm kuklalar için` oluştur. Başlangıç değerlerini Başla düğmesi versin. Değerler, haber salınmadan **önce** ayarlanmalı:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "bu kuklaya tıklandığında"},
+            {"kind": "looks", "text": "gizle"},
+            {"kind": "data", "text": "[su] değişkenini 0 yap"},
+            {"kind": "data", "text": "[can] değişkenini 3 yap"},
+            {"kind": "data", "text": "[süre] değişkenini 45 yap"},
+            {"kind": "event", "text": "[oyun başladı] haberini sal"}
+          ]
+        },
+        "Haberi alan diziler çalıştığında üç değişken de hazır olur. Sıra ters olsaydı bir dizi eski oyundan kalan değeri okuyabilirdi."
+      ]
+    },
+    {
+      "heading": "Damla düşsün, su artsın",
+      "body": [
+        "Damla iki yerde yukarı dönecek: kovaya düşünce ve yere düşünce. Aynı iş iki kez gerektiği için bir fonksiyon yapıyoruz. Damla kuklasının tanımı:",
+        {
+          "blocks": [
+            {"kind": "own", "text": "başa dön i tanımla"},
+            {
+              "kind": "motion",
+              "text": "x: (-200 ile 200 arasında rastgele bir sayı seç) y: 160 konumuna git"
+            }
+          ]
+        },
+        "Damlanın oyun kodu:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "[oyun başladı] haberini aldığımda"},
+            {"kind": "own", "text": "başa dön"},
+            {"kind": "looks", "text": "göster"},
+            {"kind": "control", "text": "sürekli tekrarla"},
+            {"kind": "motion", "text": "y konumunu -5 değiştir", "depth": 1},
+            {"kind": "control", "text": "eğer ([Kova] e değiyor mu?) ise", "depth": 1},
+            {"kind": "data", "text": "[su] i 1 kadar değiştir", "depth": 2},
+            {"kind": "own", "text": "başa dön", "depth": 2},
+            {"kind": "control", "text": "eğer (y konumu < -160) ise", "depth": 1},
+            {"kind": "own", "text": "başa dön", "depth": 2}
+          ]
+        },
+        "Damla kovaya değer değmez yukarı gittiği için su yalnızca 1 artar. Oyun bitince damla durup gizlenmeli:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "[oyun bitti] haberini aldığımda"},
+            {"kind": "control", "text": "durdur [kukladaki diğer dizileri]"},
+            {"kind": "looks", "text": "gizle"}
+          ]
+        },
+        "Bu bitiş dizisini Kova, Yaprak ve Fidan kuklalarına da ekle."
+      ]
+    },
+    {
+      "heading": "Yaprak ve fidan",
+      "body": [
+        "Damla kuklasına sağ tıklayıp kopyasını çıkarırsan kodu da kopyalanır. Kopyanın adını `Yaprak` yap, kostümünü değiştir ve oyun kodunda üç yeri düzelt:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "[oyun başladı] haberini aldığımda"},
+            {"kind": "own", "text": "başa dön"},
+            {"kind": "control", "text": "3 saniye bekle"},
+            {"kind": "looks", "text": "göster"},
+            {"kind": "control", "text": "sürekli tekrarla"},
+            {"kind": "motion", "text": "y konumunu -4 değiştir", "depth": 1},
+            {"kind": "control", "text": "eğer ([Kova] e değiyor mu?) ise", "depth": 1},
+            {"kind": "data", "text": "[can] i -1 kadar değiştir", "depth": 2},
+            {"kind": "own", "text": "başa dön", "depth": 2},
+            {"kind": "control", "text": "eğer (y konumu < -160) ise", "depth": 1},
+            {"kind": "own", "text": "başa dön", "depth": 2}
+          ]
+        },
+        "Yaprak 3 saniye geç başlar ve biraz daha yavaş düşer. Fidan ise su miktarına bakıp kostüm değiştirir:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "[oyun başladı] haberini aldığımda"},
+            {"kind": "motion", "text": "x: -200 y: -40 konumuna git"},
+            {"kind": "looks", "text": "göster"},
+            {"kind": "control", "text": "sürekli tekrarla"},
+            {"kind": "control", "text": "eğer (su > 6) ise", "depth": 1},
+            {"kind": "looks", "text": "[fidan] kılığına geç", "depth": 2},
+            {"kind": "control", "text": "değilse", "depth": 1},
+            {"kind": "control", "text": "eğer (su > 3) ise", "depth": 2},
+            {"kind": "looks", "text": "[filiz] kılığına geç", "depth": 3},
+            {"kind": "control", "text": "değilse", "depth": 2},
+            {"kind": "looks", "text": "[tohum] kılığına geç", "depth": 3}
+          ]
+        },
+        "0 ile 3 arasında tohum, 4 ile 6 arasında filiz, 7 ve üstünde fidan görünür."
+      ]
+    },
+    {
+      "heading": "Süre ve oyunun bitişi",
+      "body": [
+        "Süreyi ve sonucu sahne yönetsin. Geçen haftaki `oyun başladı` dizisini şöyle büyüt:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "[oyun başladı] haberini aldığımda"},
+            {"kind": "looks", "text": "[Bahçe] dekoruna geç"},
+            {"kind": "control", "text": "((su > 9) veya ((can < 1) veya (süre < 1))) olana kadar tekrarla"},
+            {"kind": "control", "text": "1 saniye bekle", "depth": 1},
+            {"kind": "data", "text": "[süre] i -1 kadar değiştir", "depth": 1},
+            {"kind": "event", "text": "[oyun bitti] haberini sal"}
+          ]
+        },
+        "Üç koşuldan biri doğru olunca döngü biter ve haber salınır. Sahne kendi haberini de duyar, sonuca göre dekoru seçer:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "[oyun bitti] haberini aldığımda"},
+            {"kind": "control", "text": "eğer (su > 9) ise"},
+            {"kind": "looks", "text": "[Kazandın] dekoruna geç", "depth": 1},
+            {"kind": "control", "text": "değilse"},
+            {"kind": "looks", "text": "[Kaybettin] dekoruna geç", "depth": 1}
+          ]
+        },
+        {
+          "note": "Oyunu şimdi baştan sona oyna. Çok küçük bir gecikme fark edebilirsin: Su 10 olunca oyun hemen bitmiyor. Nedenini düşün, gelecek hafta testte bunu düzelteceğiz."
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Parça parça geliştirme",
+      "meaning": "Koda küçük bir özellik ekleyip denedikten sonra ötekine geçme."
+    },
+    {"term": "Başlangıç değeri", "meaning": "Bir değişkenin oyun başlarken aldığı değer."},
+    {
+      "term": "Çarpışma",
+      "meaning": "İki kuklanın birbirine değmesi. Oyunda puan ya da can değişimini başlatır."
+    },
+    {"term": "Bitiş haberi", "meaning": "Oyun sona erince bütün kuklalara gönderilen haber."},
+    {"term": "Kopyasını çıkarma", "meaning": "Bir kuklayı kostümü ve koduyla birlikte çoğaltma."}
+  ],
+  "activity": {
+    "title": "Parça ekle, dene, kaydet",
+    "duration": "40 dakika",
+    "materials": ["proje planınız", "geçen haftaki proje dosyası", "Scratch 3 kurulu bilgisayar"],
+    "steps": [
+      "Kendi oyununuz için eklenecek beş parçayı sıraya koyun ve kâğıda yazın.",
+      "İlk parçayı kodlayın. Bayrağa basın ve yalnızca o parçayı deneyin. Çalışınca yanına işaret koyun.",
+      "Her çalışan parçadan sonra projeyi yeni sürüm adıyla kaydedin: `oyun-2.sb3`, `oyun-3.sb3`. Bir şey bozulursa önceki sürüme dönersiniz.",
+      "Bilgisayarı kullanan kişiyi her on dakikada bir değiştirin. Diğerleri plana bakıp sıradaki bloğu söylesin.",
+      "Oyunda aynı diziyi ikinci kez kuruyorsanız onu fonksiyona çevirin.",
+      "Dersin sonunda oyunu bir kez kazanarak, bir kez kaybederek bitirin. İkisi de çalışıyorsa ilk sürüm hazırdır."
+    ]
+  },
+  "worksheet": [
+    "Fidan Nöbeti'nde değişkenler neden haber salınmadan önce ayarlanıyor?",
+    "Damla kodunda `başa dön` neden iki ayrı yerde çağrılıyor?",
+    "Su 5 iken fidanın hangi kostümü görünür? Koşulları sırayla izleyerek göster.",
+    "Kendi oyunundaki bir çarpışmayı yaz: Hangi kukla hangisine değiyor, ne değişiyor?",
+    "Yaprak kovaya değince yukarı gönderilmeseydi can değişkenine ne olurdu?"
+  ],
+  "quiz": [
+    {
+      "question": "Bir düşen top oyununda top sepete girince puan bir kez artmalı. Puanı artırdıktan hemen sonra ne yapılmalıdır?",
+      "options": [
+        "Sepetin rengi değiştirilmeli",
+        "Oyunun süresi sıfırlanmalı",
+        "Topun adı değiştirilmeli",
+        "Top yukarıya geri gönderilmeli"
+      ],
+      "answer": 3,
+      "why": "Top sepetin içinde kalırsa koşul her turda doğru olur ve puan artmaya devam eder."
+    },
+    {
+      "question": "Su 12, can 0 iken oyun bitti. Sonuç kodu: eğer (su > 9) ise Kazandın, değilse Kaybettin. Hangi ekran açılır?",
+      "options": ["Kaybettin", "Kazandın", "Giriş", "İki ekran birden"],
+      "answer": 1,
+      "why": "Kod yalnızca suya bakar. 12, 9'dan büyük olduğu için birinci bölüm çalışır."
+    },
+    {
+      "question": "Yeni oyunda can, süre ve puanın hazır olması için en güvenli sıra hangisidir?",
+      "options": [
+        "Başlama haberini sal, sonra değerleri ayarla",
+        "Değerleri oyun bittikten sonra ayarla",
+        "Değerleri ayarla, sonra başlama haberini sal",
+        "Değerleri her kuklada ayrı ayrı ayarla"
+      ],
+      "answer": 2,
+      "why": "Haberi alan diziler çalışmaya başladığında değerlerin doğru olması gerekir."
+    },
+    {
+      "question": "Bir oyun parçasını ekledikten hemen sonra denemenin yararı nedir?",
+      "options": [
+        "Hatanın hangi parçada olduğunu anlamak",
+        "Oyunun daha hızlı çalışmasını sağlamak",
+        "Kuklaların boyutunu küçültmek",
+        "Değişken sayısını azaltmak"
+      ],
+      "answer": 0,
+      "why": "Son eklenen parçadan önce her şey çalışıyorsa hata büyük olasılıkla o parçadadır."
+    },
+    {
+      "question": "Bir oyun, süre bitince ya da 5 anahtar toplanınca sona erecek. Döngünün bitiş koşulu hangisidir?",
+      "options": [
+        "(süre < 1) ve (anahtar > 4)",
+        "(süre > 1) veya (anahtar < 4)",
+        "(süre < 1) veya (anahtar > 4)",
+        "(süre = 5) veya (anahtar = 0)"
+      ],
+      "answer": 2,
+      "why": "İki durumdan birinin gerçekleşmesi oyunu bitirir. En az 5 anahtar, 4'ten büyük demektir."
+    },
+    {
+      "question": "Oyun bitti haberi gelince düşen taş durmalı ve kaybolmalı. Taşın koduna hangi iki blok yazılır?",
+      "options": [
+        "Sürekli tekrarla ve göster",
+        "Bir saniye bekle ve göster",
+        "Başa dön ve sonraki kostüm",
+        "Diğer dizileri durdur ve gizle"
+      ],
+      "answer": 3,
+      "why": "Taşın düşme döngüsü durdurulur, sonra kukla gizlenir."
+    }
+  ]
+}

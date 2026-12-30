@@ -1,0 +1,119 @@
+{
+  "summary": "Telefon, bankamatik ve etkileşimli tahta hangi ortak işi yapıyor? Bilişim teknolojilerini tanıyor, eskilerle karşılaştırıyor ve kullanım alanlarına göre gruplandırıyoruz.",
+  "goals": [
+    "Bir aracın bilişim teknolojisi olup olmadığını nedenini söyleyerek ayırırsın.",
+    "Eski ve yeni bilişim teknolojilerinin benzer ve farklı yönlerini bulursun.",
+    "Bilişim teknolojilerini kullanıldıkları alanlara göre gruplandırırsın."
+  ],
+  "sections": [
+    {
+      "heading": "Veri, bilgi ve bilişim",
+      "body": [
+        "Hemşire ateşini ölçtü ve kâğıda 36,5 - 37,2 - 38,4 yazdı. Bu sayılar tek başına **veridir**. Sayılara bakıp “Ateşin yükseliyor” derse artık elinde bir **bilgi** vardır. Bilgi, anlam kazanmış veridir.",
+        "**Bilişim**, bilginin elektronik araçlarla toplanması, işlenmesi, saklanması ve iletilmesidir. Bu işleri yapan araçlara ve programlara **bilişim teknolojileri** denir. Bilgi ve iletişim teknolojileri adının kısaltması olan **BİT** ile de karşılaşabilirsin.",
+        "Teknoloji daha geniş bir kelimedir. Bisiklet, makas ve buzdolabı da teknoloji ürünüdür. Bir aracın bilişim teknolojisi olup olmadığını anlamak için dört işe bak:",
+        {
+          "table": {
+            "head": ["İş", "Örnek"],
+            "rows": [
+              ["Bilgiyi toplar", "Kamera fotoğraf çeker, barkod okuyucu ürünün kodunu okur."],
+              ["Bilgiyi işler", "Hesap makinesi iki sayıyı çarpar."],
+              ["Bilgiyi saklar", "USB bellek ödevini tutar."],
+              ["Bilgiyi iletir", "Telefon sesini uzaktaki birine ulaştırır."]
+            ]
+          }
+        },
+        { "note": "Bu işlerden en az birini elektronik olarak yapıyorsa o araç bir bilişim teknolojisidir. Çekiç hiçbirini yapmaz." }
+      ]
+    },
+    {
+      "heading": "Dünün araçları, bugünün araçları",
+      "body": [
+        "İnsanların ihtiyacı pek değişmedi: yazmak, haberleşmek, müzik dinlemek, belge saklamak. Değişen, bu ihtiyacı karşılayan araçlar oldu.",
+        {
+          "table": {
+            "head": ["İhtiyaç", "Eskiden", "Şimdi", "Benzerlik", "Fark"],
+            "rows": [
+              ["Yazı yazmak", "Daktilo", "Kelime işlemci programı", "İkisinde de tuşlara basılır.", "Bilgisayarda hata iz bırakmadan düzelir."],
+              ["Haberleşmek", "Mektup, sabit telefon", "Akıllı telefon", "Mesaj bir kişiden ötekine gider.", "Mesaj saniyeler içinde ulaşır, telefon cepte taşınır."],
+              ["Müzik dinlemek", "Teyp ve kaset", "Telefondaki müzik uygulaması", "İkisi de kayıtlı sesi çalar.", "İstenen şarkıya beklemeden geçilir."],
+              ["Belge saklamak", "Disket", "USB bellek, bulut", "Dosya sonradan yeniden açılır.", "Yenileri çok daha fazla dosya alır."]
+            ]
+          }
+        },
+        "**Bulut**, dosyalarını internet üzerinden ulaştığın başka bir bilgisayarda saklamaktır. Böylece aynı dosyayı okuldaki bilgisayardan da evdeki tabletten de açabilirsin.",
+        "İlk elektronik bilgisayarlar bir odayı dolduracak kadar büyüktü. Bugün cebindeki telefon onlardan çok daha hızlı çalışır."
+      ]
+    },
+    {
+      "heading": "Kullanım alanlarına göre gruplama",
+      "body": [
+        "Okuldan eve giderken çevrene dikkatle bakarsan bilişim teknolojilerini pek çok yerde görürsün.",
+        {
+          "table": {
+            "head": ["Alan", "Örnekler"],
+            "rows": [
+              ["Eğitim", "Etkileşimli tahta, EBA, bilişim laboratuvarı"],
+              ["Sağlık", "Dijital tansiyon aleti, hastane randevu sistemi"],
+              ["Ulaşım", "Navigasyon, otobüs durağındaki dijital ekran"],
+              ["Alışveriş ve bankacılık", "Bankamatik, kart okuyucu, barkod okuyucu"],
+              ["Tarım", "Tarlayı havadan görüntüleyen dron, nem ölçen sulama sistemi"],
+              ["Sinema ve eğlence", "Oyun konsolu, yeşil ekran, bilgisayarla yapılan çizgi film"]
+            ]
+          }
+        },
+        "**Yeşil ekran** şöyle çalışır: Oyuncu düz yeşil bir perdenin önünde oynar. Bilgisayar görüntüdeki yeşil kısmı siler, yerine başka bir arka plan koyar. Oyuncu stüdyodayken filmde dağın tepesinde görünür.",
+        "Bir araç birden fazla gruba girebilir. Tabletle derste test çözersen eğitim, evde film izlersen eğlence alanında kullanmış olursun. Bu yüzden gruplarken araca değil, **ne için kullanıldığına** bak."
+      ]
+    },
+    {
+      "heading": "Bize ne kazandırır?",
+      "body": [
+        {
+          "list": [
+            "**Hız:** Kasadaki barkod okuyucu, fiyatları tek tek yazmaktan daha çabuktur.",
+            "**Uzaklığı aşma:** Başka şehirdeki dedenle görüntülü konuşabilirsin.",
+            "**Yer kazanma:** Raflar dolusu kitap küçük bir belleğe sığar.",
+            "**Tekrar kullanma:** Bir kez hazırladığın dosyayı yeniden açıp geliştirebilirsin."
+          ]
+        },
+        "Bu araçların elektriğe, çoğu zaman da internete ihtiyacı vardır. Kâğıt ve kalem ise elektrik kesildiğinde de çalışır. İyi seçim, işe uygun aracı bulmaktır."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Veri", "meaning": "Tek başına yorumlanmamış sayı, yazı, ses ya da görüntü." },
+    { "term": "Bilgi", "meaning": "Verinin işlenip anlam kazanmış hâli." },
+    { "term": "Bilişim", "meaning": "Bilginin elektronik araçlarla toplanması, işlenmesi, saklanması ve iletilmesi." },
+    { "term": "Bilişim teknolojileri", "meaning": "Bilişim işlerini yapan araçların ve programların tümü." },
+    { "term": "Bulut", "meaning": "Dosyaları internet üzerinden ulaşılan başka bir bilgisayarda saklama ve kullanma yolu." }
+  ],
+  "activity": {
+    "title": "Teknoloji kartları",
+    "duration": "30 dakika",
+    "materials": ["grup başına 12 küçük kâğıt", "kalem", "yapıştırıcı", "büyük bir kâğıt"],
+    "steps": [
+      "Dört kişilik gruplar kurun. On iki kâğıdın her birine farklı bir araç yazın. En az üçü eski bir araç olsun, ikisi de bilişim teknolojisi olmasın.",
+      "Kartları karıştırıp yan gruptakilerle değiştirin.",
+      "Size gelen kartlardan bilişim teknolojisi olmayanları ayırın. Her biri için nedenini bir cümleyle söyleyin.",
+      "Kalan kartları büyük kâğıtta kullanım alanlarına göre gruplayıp yapıştırın. İki alana giren kart varsa ortaya koyup ok çizin.",
+      "Eski araçlardan birini seçin, bugünkü karşılığını, bir benzerliğini ve bir farkını yanına yazın.",
+      "Kâğıdınızı asın. Kartları yazan grup, yaptığınız ayrımı kontrol etsin."
+    ]
+  },
+  "worksheet": [
+    "Bir gün içinde karşılaştığın beş bilişim teknolojisini yaz. Her birinin hangi alanda kullanıldığını belirt.",
+    "Hava durumu ile ilgili bir veri örneği, bir de o veriden çıkan bilgi örneği yaz.",
+    "Sabit telefon ile akıllı telefonun iki benzerliğini ve iki farkını yaz.",
+    "Bisiklet neden bilişim teknolojisi sayılmaz? Bisiklete ne eklersen üzerinde bir bilişim teknolojisi olur?",
+    "Büyüklerinden birinin çocukken kullandığı bir aracı düşün. Bugün aynı işi hangi araç yapıyor?"
+  ],
+  "quiz": [
+    { "question": "Aşağıdakilerden hangisi bir bilişim teknolojisidir?", "options": ["Cam bardak", "Çekiç", "Barkod okuyucu", "Bisiklet pompası"], "answer": 2, "why": "Barkod okuyucu ürünün kodunu elektronik olarak toplar ve bilgisayara iletir." },
+    { "question": "Ece bir hafta boyunca sıcaklıkları 12, 9, 14 diye not etti. Sonra “En soğuk gün salıydı” dedi. Ece'nin bu cümlesi neye örnektir?", "options": ["Bilgi", "Veri", "Yazılım", "Donanım"], "answer": 0, "why": "Sayılar veriydi. Ece onları karşılaştırıp anlam çıkarınca bilgi oluştu." },
+    { "question": "Daktilo ile bilgisayarda yazı yazmanın ortak yönü nedir?", "options": ["Yazıyı internetle göndermek", "Tuşlara basarak yazmak", "Hatayı iz bırakmadan silmek", "Yazının rengini sonradan değiştirmek"], "answer": 1, "why": "İkisinde de harfler tuşlarla yazılır. Silme, renk değiştirme ve gönderme bilgisayarın getirdiği farklardır." },
+    { "question": "İnternetten hastane randevusu alan bir kişi, bilişim teknolojisini hangi alanda kullanmış olur?", "options": ["Tarım", "Sinema", "Ulaşım", "Sağlık"], "answer": 3, "why": "Gruplama yaparken aracın ne için kullanıldığına bakılır. Burada amaç sağlık hizmeti almaktır." },
+    { "question": "Ödevini bulutta saklayan bir öğrenci için hangisi doğrudur?", "options": ["Ödevi yalnızca tek bir bilgisayardan açabilir.", "Ödevi başka bir cihazdan da açabilir.", "Ödevi internete bağlanmadan paylaşabilir.", "Ödevi kapatınca dosya kendiliğinden silinir."], "answer": 1, "why": "Buluttaki dosya internetteki bir bilgisayarda durur, bu yüzden farklı cihazlardan ulaşılabilir." },
+    { "question": "Aynı tablet derste test çözmek, evde film izlemek için kullanılıyor. Bundan hangi sonuç çıkar?", "options": ["Tablet bilişim teknolojisi değildir.", "Tablet yalnızca eğitim aracıdır.", "Bir araç birden çok alana girebilir.", "Film izlemek eğitim alanına girer."], "answer": 2, "why": "Alanı belirleyen kullanım amacıdır. Amaç değişince aynı aracın grubu da değişir." }
+  ]
+}

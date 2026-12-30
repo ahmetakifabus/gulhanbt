@@ -1,0 +1,104 @@
+{
+  "summary": "Yapay zekâ haksızlık yapabilir mi, özel bilgini ele verebilir mi? Riskleri örnek olaylarla tanıyor, etik ilkelerle değerlendiriyoruz.",
+  "goals": [
+    "Bir yapay zekâ uygulamasındaki etik ve gizlilik risklerini bulursun.",
+    "Adalet, açıklık, gizlilik ve sorumluluk ilkelerini örnek olaylarda ayırt edersin.",
+    "Bir risk için uygulanabilir bir önlem önerirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Verideki haksızlık sonuca geçer",
+      "body": [
+        "Model örneklerden öğrenir. Örnekler eksik ya da taraflıysa sonuç da taraflı olur. Buna **önyargı** (bias) denir.",
+        "Şöyle bir durum düşün: Bir okul, sesle çalışan kütüphane kapısı yaptırıyor. Sistem yalnızca yetişkin sesleriyle eğitilmiş. Öğretmenler kapıyı hemen açıyor, öğrenciler defalarca denemek zorunda kalıyor. Kimse öğrencilere bilerek haksızlık etmedi, ama sonuç adil değil.",
+        {
+          "list": [
+            "Sorunun kaynağı: Veride çocuk sesi yok.",
+            "Kimler etkileniyor: Bütün öğrenciler.",
+            "Önlem: Farklı yaşlardan, izin alınarak toplanmış seslerle yeniden eğitmek ve kapıya kart gibi ikinci bir yol koymak."
+          ]
+        },
+        "Oyunda yenilmek can sıkar, o kadar. Ama işe alma ya da hastalık belirleme gibi konularda taraflı bir sonuç insanların hayatını etkiler."
+      ]
+    },
+    {
+      "heading": "Bilgin nereye gidiyor?",
+      "body": [
+        "Yapay zekâ uygulamaları veriyle çalıştığı için senden de veri isteyebilir. Fotoğrafın, sesin, konumun ve yazdıkların bunlara girer. Seni belirleyen ya da belirlenmeni sağlayan bilgilere **kişisel veri** denir.",
+        "Türkiye'de bu bilgileri koruyan yasa, 6698 sayılı **Kişisel Verilerin Korunması Kanunu'dur** (KVKK). Bu yasa, kişisel verilerin hangi durumlarda kullanılabileceğini ve verisi kullanılan kişinin haklarını düzenler. Örneğin kişi, hakkında hangi verinin işlendiğini sorabilir ve koşulları oluşmuşsa silinmesini isteyebilir.",
+        {
+          "table": {
+            "head": ["Uygulamanın isteği", "Sorulacak soru"],
+            "rows": [
+              ["El feneri uygulaması konumunu istiyor", "Işık yakmak için konuma gerek var mı?"],
+              ["Fotoğraf süsleme uygulaması yüzünü yüklemeni istiyor", "Fotoğraf nerede saklanacak, kim görecek?"],
+              ["Sohbet robotu adını ve okulunu soruyor", "Bu soruya cevap vermeden de yardım alabilir miyim?"]
+            ]
+          }
+        },
+        { "note": "Bir arkadaşının fotoğrafı onun kişisel verisidir. Onu bir uygulamaya yüklemek senin tek başına vereceğin bir karar değildir." }
+      ]
+    },
+    {
+      "heading": "Yanlış bilgi, sahte görüntü ve emek",
+      "body": [
+        "Yapay zekâ hiç yaşanmamış bir olayın fotoğrafını üretebilir, bir kişinin sesini taklit edebilir. Gerçek gibi görünen bu sahte görüntü ve seslere **deepfake** denir. Birini söylemediği bir sözü söylemiş gibi göstermek ona zarar verir ve suç oluşturabilir.",
+        "Sohbet robotları da kendinden emin bir dille yanlış bilgi verebilir. Bunu bilerek yapmazlar, doğruyu yanlıştan insan gibi ayırt etmezler.",
+        "Bir başka konu **telif hakkıdır**. Telif hakkı, bir eseri üreten kişinin o eser üzerindeki hakkıdır. Bir ressamın çizimlerini izinsiz kullanmak ya da yapay zekânın hazırladığı ödevi kendin yazmış gibi vermek dürüst değildir.",
+        "Fazla kullanım da bir risktir. Öneri sistemleri ilgini çekecek yeni videoyu sürekli karşına getirir. Ekran başından kalkmak zorlaşıyorsa süreyi sen belirlemelisin."
+      ]
+    },
+    {
+      "heading": "Dört ilkeyle tart",
+      "body": [
+        "Bir uygulamanın doğru kullanılıp kullanılmadığını anlamak için şu ilkelere bakabilirsin:",
+        {
+          "table": {
+            "head": ["İlke", "Sor", "İlkeye uymayan örnek"],
+            "rows": [
+              ["Adalet", "Herkese eşit davranıyor mu?", "Yalnızca yetişkin sesini anlayan kapı"],
+              ["Açıklık", "Yapay zekâ kullanıldığı söyleniyor mu?", "Yapay görseli gerçek fotoğraf diye paylaşmak"],
+              ["Gizlilik", "Yalnızca gereken veriyi, izinle mi alıyor?", "Konum isteyen el feneri"],
+              ["Sorumluluk", "Hata olursa kim düzeltecek?", "“Bilgisayar öyle dedi” deyip yanlışı bırakmak"]
+            ]
+          }
+        },
+        "Yapay zekâ bir araçtır, suçu üstlenemez. Sorumluluk onu geliştiren, işleten ve kullanan insanlardadır."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Önyargı", "meaning": "Eksik ya da taraflı veri yüzünden modelin bazı kişilere haksız sonuç vermesi." },
+    { "term": "Kişisel veri", "meaning": "Ad, fotoğraf, ses, konum gibi bir kişiyi belirleyen ya da belirlemeye yarayan bilgi." },
+    { "term": "KVKK", "meaning": "Kişisel verilerin nasıl kullanılacağını düzenleyen Kişisel Verilerin Korunması Kanunu." },
+    { "term": "Deepfake", "meaning": "Yapay zekâyla üretilen ve gerçek sanılabilen sahte görüntü, video ya da ses." },
+    { "term": "Telif hakkı", "meaning": "Bir eseri üreten kişinin o eser üzerindeki hakkı." }
+  ],
+  "activity": {
+    "title": "Karar masası",
+    "duration": "35 dakika",
+    "materials": ["kâğıt", "kalem", "tahtaya yazılmış dört ilke"],
+    "steps": [
+      "Beş kişilik gruplar kurun. Her gruba bir olay düşsün: (1) Yemekhane kapısı öğrencileri yüzünden tanıyor. (2) Bir uygulama ödev kâğıtlarına not veriyor. (3) Bir öğrenci, arkadaşının sesini taklit eden kayıt üretiyor. (4) Oyun, oyuncuyu uzun süre ekranda tutacak bölümü seçiyor. (5) Bir site, yapay zekâyla çizilmiş resimleri el çizimi diye satıyor.",
+      "Kâğıdı dört bölüme ayırın: yarar, risk, etkilenen kişiler, önlem.",
+      "Olayınızı adalet, açıklık, gizlilik ve sorumluluk ilkeleriyle değerlendirin. Hangi ilke çiğneniyor, işaretleyin.",
+      "Bir karar verin: Bu hâliyle kullanılsın, değiştirilerek kullanılsın ya da kullanılmasın. Kararın altına iki cümle gerekçe yazın.",
+      "Kararı sınıfa okuyun. Diğer gruplar bir soru sorsun ya da eksik kalan bir önlemi eklesin."
+    ]
+  },
+  "worksheet": [
+    "Yalnızca yetişkin sesiyle eğitilen kapı örneğinde sorun nedir? Çözüm için iki öneri yaz.",
+    "Bir hava durumu uygulaması rehberindeki kişileri görmek istiyor. İzin verir misin? Nedenini açıkla.",
+    "Bir arkadaşın, sınıf arkadaşınızın yüzünü komik bir videoya yerleştirmek istiyor. Ona ne söylersin? En az iki neden yaz.",
+    "Adalet, açıklık, gizlilik ve sorumluluk ilkelerinden birini seç. Ona uyan ve uymayan birer örnek yaz.",
+    "Yapay zekâ yanlış bir karar verirse sorumluluk neden makinede değil, insandadır?"
+  ],
+  "quiz": [
+    { "question": "Yalnızca yetişkin sesleriyle eğitilen bir sistem çocukların sesini tanımıyor. En çok hangi ilke zarar görür?", "options": ["Hız", "Adalet", "Tasarruf", "Telif hakkı"], "answer": 1, "why": "Sistem bir gruba iyi, diğerine kötü çalışıyorsa herkese eşit davranmıyor demektir." },
+    { "question": "KVKK neyi düzenleyen bir yasadır?", "options": ["Bilgisayarların satış fiyatını", "Oyunların süresini", "Kişisel verilerin kullanılmasını", "İnternetin hızını"], "answer": 2, "why": "Kişisel Verilerin Korunması Kanunu, kişisel verilerin hangi koşullarda kullanılabileceğini ve kişilerin haklarını düzenler." },
+    { "question": "Bir el feneri uygulaması konum izni istiyor. En doğru davranış hangisidir?", "options": ["İşiyle ilgisi olmadığı için izin vermemek", "Uygulama bozulmasın diye izin vermek", "Konumunu elle yazıp göndermek", "Telefonu bir arkadaşına vermek"], "answer": 0, "why": "Işık yakmak için konum gerekmez. Uygulamaya yalnızca işini yapması için gereken izinler verilir." },
+    { "question": "Yapay zekâyla üretilmiş, gerçek sanılabilen sahte videolara ne ad verilir?", "options": ["Etiket", "Yedek", "Ekran görüntüsü", "Deepfake"], "answer": 3, "why": "Deepfake, bir kişiyi hiç yapmadığı ya da söylemediği bir şeyi yapmış gibi gösterebilir." },
+    { "question": "Bir öğrenci, yapay zekâyla ürettiği görseli “Bunu ben fotoğrafladım” diyerek paylaşıyor. Hangi ilkeye aykırı davranıyor?", "options": ["Açıklık", "Hız", "Erişim", "Yedekleme"], "answer": 0, "why": "Açıklık ilkesi, yapay zekâ kullanıldığının dürüstçe söylenmesini gerektirir." },
+    { "question": "Bir uygulama ödevlere yanlış not verdi. Bu hatanın düzeltilmesinden kim sorumludur?", "options": ["Uygulamanın çalıştığı bilgisayar", "Kimse, çünkü makineler yanılmaz", "Uygulamayı geliştiren ve kullanan insanlar", "Ödevi yazan öğrenciler"], "answer": 2, "why": "Yapay zekâ bir araçtır, sonucu denetlemek ve hatayı düzeltmek insanların görevidir." }
+  ]
+}

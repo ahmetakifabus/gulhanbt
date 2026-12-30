@@ -1,0 +1,125 @@
+{
+  "summary": "Üç hafta sürecek projemize başlıyoruz. Fikri seçiyor, planı yazıyor, sahneyi ve akışı kâğıda çiziyoruz. Örnek projemiz Kâğıt Avı da bizimle birlikte büyüyecek.",
+  "goals": [
+    "Yazılım geliştirmenin adımlarını sırasıyla açıklarsın.",
+    "Projenin amacını, kullanıcısını, kuklalarını, kontrollerini ve kurallarını yazarsın.",
+    "Sahne taslağını ve ana akışı kâğıt üzerinde tasarlarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Bir yazılım nasıl ortaya çıkar?",
+      "body": [
+        "Bilgisayarı açıp hemen blok dizmek cazip gelir, ama plansız projeler çoğu zaman yarım kalır. Biz şu yolu izleyeceğiz:",
+        {
+          "table": {
+            "head": ["Adım", "Ne yapılır?", "Hangi hafta?"],
+            "rows": [
+              ["Planla", "Ne yapacağına ve kimin için yapacağına karar verirsin", "Bu hafta"],
+              ["Tasarla", "Ekranı, kuklaları ve akışı çizersin", "Bu hafta"],
+              ["Programla", "Tasarımı parça parça bloklara çevirirsin", "Gelecek hafta"],
+              ["Değerlendir", "Dener, geri bildirim alır, iyileştirirsin", "Son hafta"]
+            ]
+          }
+        },
+        "Test etmek yalnızca sona bırakılmaz. Programlarken her parçayı ekledikçe deneriz.",
+        "Projen oyun olmak zorunda değil. Bilgi yarışması, tıklayınca konuşan bir müze haritası ya da canlandırılmış bir hikâye de olabilir."
+      ]
+    },
+    {
+      "heading": "Plan: Kâğıt Avı",
+      "body": [
+        "Örnek projemizde okuldaki atık kâğıtlar yukarıdan düşüyor, oyuncu bunları geri dönüşüm kutusuyla yakalıyor. Planı altı soruyla yazdık:",
+        {
+          "table": {
+            "head": ["Soru", "Kâğıt Avı'nın cevabı"],
+            "rows": [
+              ["Amacı ne?", "Eğlenirken geri dönüşümü hatırlatmak"],
+              ["Kim kullanacak?", "Okulumuzdaki 4. ve 5. sınıflar"],
+              ["Kuklalar neler?", "Kutu ve Kâğıt"],
+              ["Nasıl kontrol edilecek?", "Kutu, sağ ve sol ok tuşlarıyla"],
+              ["Kurallar neler?", "Yakalanan her kâğıt 1 puan, kaçan kâğıt yukarıdan yeniden düşer"],
+              ["Ne zaman bitecek?", "30 saniye dolunca"]
+            ]
+          }
+        },
+        "Aklımıza başka fikirler de geldi: hızlanan kâğıtlar, sesler, puan götüren çöpler. Bunları “sonra” listesine yazdık. Önce yakalama işi çalışmalı.",
+        { "note": "İlk sürümü bir ders saatinde bitirebileceğin kadar küçük tut. Çalışan küçük bir proje, yarım kalmış büyük bir projeden iyidir." }
+      ]
+    },
+    {
+      "heading": "Tasarım: sahne ve kuklalar",
+      "body": [
+        "Sahnenin taslağını kâğıda çiz ve ölçüleri yanına yaz. Scratch sahnesinde x değeri -240 ile 240, y değeri -180 ile 180 arasındadır.",
+        {
+          "table": {
+            "head": ["Parça", "Görünüşü", "Yeri ve davranışı"],
+            "rows": [
+              ["Kutu", "Mavi, üstü açık kutu", "Altta durur (y: -140), sağa ve sola gider"],
+              ["Kâğıt", "Buruşturulmuş küçük beyaz kâğıt", "Üstten (y: 160) düşer, x'i her seferinde rastgeledir"],
+              ["oyun dekoru", "Okul bahçesi, sade renkler", "Oyun boyunca görünür"],
+              ["bitti dekoru", "Üzerinde “Süre doldu” yazar", "Süre bitince görünür"]
+            ]
+          }
+        },
+        "Kuklaları kendin çizersen telif sorunu yaşamazsın. İnternetten görsel alacaksan kullanım izni verilmiş olmalı ve kaynağını yazmalısın.",
+        "İki değişken gerekiyor: **puan** 0'dan başlar ve artar, **süre** 30'dan başlar ve azalır."
+      ]
+    },
+    {
+      "heading": "Tasarım: ana akış",
+      "body": [
+        "Oyunun en önemli parçası kâğıdın düşmesi. Onun akış şeması şöyle:",
+        {
+          "flow": [
+            { "shape": "start", "text": "Başla" },
+            { "shape": "process", "text": "Puanı 0 yap, kâğıdı yukarı koy" },
+            { "shape": "process", "text": "Kâğıdı biraz indir" },
+            { "shape": "decision", "text": "Kutuya değdi mi?", "yes": "“Puanı 1 artır, kâğıdı yukarı koy” adımına geç.", "no": "“Yere indi mi?” sorusuna geç." },
+            { "shape": "process", "text": "Puanı 1 artır, kâğıdı yukarı koy" },
+            { "shape": "decision", "text": "Yere indi mi?", "yes": "“Kâğıdı yukarı koy” adımına geç.", "no": "“Süre bitti mi?” sorusuna geç." },
+            { "shape": "process", "text": "Kâğıdı yukarı koy" },
+            { "shape": "decision", "text": "Süre bitti mi?", "yes": "Bitir.", "no": "“Kâğıdı biraz indir” adımına dön." },
+            { "shape": "end", "text": "Bitir" }
+          ]
+        },
+        "Şemada tekrar eden bir bölüm ve üç karar var. Demek ki gelecek hafta bir döngüye ve karar bloklarına ihtiyacımız olacak. Şemayı çizmek, hangi blokları kullanacağını önceden gösterir."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Yazılım geliştirme süreci", "meaning": "Bir yazılımı planlama, tasarlama, programlama ve değerlendirme adımlarının tümü." },
+    { "term": "Plan", "meaning": "Projenin amacını, kullanıcısını ve kurallarını belirleyen yazılı karar." },
+    { "term": "Taslak", "meaning": "Ekranın nasıl görüneceğini gösteren hızlı çizim." },
+    { "term": "İlk sürüm", "meaning": "Projenin yalnızca en gerekli özelliklerini içeren, çalışan ilk hâli." }
+  ],
+  "activity": {
+    "title": "Proje dosyanı hazırla",
+    "duration": "50 dakika",
+    "materials": ["kâğıt", "kalem", "boya kalemi"],
+    "steps": [
+      "Üç ya da dört kişilik gruplar kurun ve gerçek adlarınızı içermeyen bir grup adı seçin.",
+      "Herkes bir fikir söylesin. Her fikri iki soruyla tartın: Bunu üç haftada bitirebilir miyiz? Öğrendiğimiz bloklar yeter mi?",
+      "Bir fikir seçip altı soruluk plan tablosunu kendi projeniz için doldurun: amaç, kullanıcı, kuklalar, kontrol, kurallar, bitiş.",
+      "Fikirlerinizi iki listeye ayırın: ilk sürümde olacaklar ve sonra eklenecekler. İlk listede en çok beş madde kalsın.",
+      "Sahne taslağını çizin. Her kuklanın adını, başlangıç yerini ve ne yapacağını yanına yazın.",
+      "Gereken değişkenleri başlangıç değerleriyle yazın ve en önemli parçanın akış şemasını çizin.",
+      "Görevleri paylaşın: çizim, programlama, test, sunum. Herkes her işe dokunsun diye görevleri haftaya değiştireceğinizi unutmayın.",
+      "Planınızı başka bir gruba iki dakikada anlatın. Anlamadıkları yeri not edin ve planı düzeltin."
+    ]
+  },
+  "worksheet": [
+    "Yazılım geliştirme adımlarını sırasıyla yaz ve her birini bir cümleyle açıkla.",
+    "Projenin amacını ve kullanıcısını iki cümleyle anlat.",
+    "“Müthiş bir oyun olacak, her şey olacak” diyen bir gruba planı için hangi üç soruyu sorarsın?",
+    "Kâğıt Avı'nda kâğıt yerine yağmur damlası, kutu yerine saksı kullanılsa planın hangi satırları değişir, hangileri aynı kalır?",
+    "Projendeki bir değişkeni yaz. Hangi değerle başlıyor, ne olunca değişiyor?"
+  ],
+  "quiz": [
+    { "question": "Bir yazılım projesinde blok dizmeye başlamadan önce ne yapılmalıdır?", "options": ["Projenin sergisi düzenlenmelidir.", "Amaç, kullanıcı ve kurallar belirlenmelidir.", "Kullanıcılardan puan toplanmalıdır.", "Program dosyası silinip yeniden açılmalıdır."], "answer": 1, "why": "Plan olmadan neyin yapılacağı belli olmaz ve proje kolayca dağılır." },
+    { "question": "Projenin ilk sürümü nasıl olmalıdır?", "options": ["Akla gelen bütün fikirleri içermeli", "Kuralları olmadan yayımlanmalı", "Çalışmasa da çok süslü görünmeli", "Küçük olmalı ama çalışmalı"], "answer": 3, "why": "Küçük ve çalışan bir ilk sürüm denenebilir, sonra üstüne yeni özellik eklenebilir." },
+    { "question": "Plandaki “Kutu, ok tuşlarıyla hareket eder” cümlesi hangi soruya cevap verir?", "options": ["Nasıl kontrol edilecek?", "Kim kullanacak?", "Ne zaman bitecek?", "Amacı ne?"], "answer": 0, "why": "Kullanıcının kuklayı hangi tuşlarla yöneteceği, projenin kontrol bölümüdür." },
+    { "question": "Ekranda neyin nerede duracağını gösteren hızlı çizime ne denir?", "options": ["Yedek", "Hata", "Taslak", "Eklenti"], "answer": 2, "why": "Taslak, ekranın görünüşünü programlamadan önce denemeye ve tartışmaya yarar." },
+    { "question": "Bir oyunun akış şemasında “Süre bitti mi?” sorusunun “Hayır” oku yukarıdaki bir adıma dönüyor. Programda bunun için ne gerekir?", "options": ["Yeni bir dekor", "Bir döngü", "Bir ses dosyası", "İkinci bir kukla"], "answer": 1, "why": "Okun yukarı dönmesi adımların tekrarlandığını gösterir, tekrar da döngüyle yapılır." },
+    { "question": "Projede süre 30'dan geriye sayacak. Bu değişkenin başlangıç değeri ne olmalıdır?", "options": ["0", "1", "30", "-30"], "answer": 2, "why": "Geri sayım en büyük değerden başlar ve her saniye 1 azalarak 0'a iner." }
+  ]
+}

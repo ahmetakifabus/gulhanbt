@@ -1,0 +1,105 @@
+{
+  "summary": "Okuldaki bilgisayarlar birbirine nasıl bağlanıyor? Ağları büyüklüklerine göre ayırıyor, kablolu ve kablosuz bağlantıyı karşılaştırıyoruz.",
+  "goals": [
+    "Ağları kapladıkları alana göre PAN, LAN ve WAN diye ayırırsın.",
+    "Kablolu ve kablosuz bağlantının güçlü ve zayıf yanlarını söylersin.",
+    "Verilen bir durum için uygun bağlantıyı seçer, nedenini açıklarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Ağın büyüklüğü neye göre değişir?",
+      "body": [
+        "Telefonunla kulaklığın arasındaki bağlantı bir ağdır. Okuldaki bütün bilgisayarların bağlantısı da ağdır, dünyayı saran internet de. Aralarındaki en belirgin fark **kapladıkları alandır**.",
+        {
+          "table": {
+            "head": ["Ağ türü", "Ne kadar yer kaplar?", "Örnek"],
+            "rows": [
+              ["PAN (kişisel alan ağı)", "Birkaç metre", "Telefon ile kablosuz kulaklık"],
+              ["LAN (yerel alan ağı)", "Ev, sınıf, okul binası", "Bilişim laboratuvarındaki bilgisayarlar"],
+              ["WAN (geniş alan ağı)", "Şehirler, ülkeler", "Bir bankanın farklı şehirlerdeki şubeleri"]
+            ]
+          }
+        },
+        "İnternet, dünyadaki sayısız ağın birbirine bağlanmasıyla oluşur ve en bilinen geniş alan ağıdır.",
+        { "note": "Bir ağın türünü bulmak için şunu sor: Bağlanan cihazlar birbirinden ne kadar uzakta?" }
+      ]
+    },
+    {
+      "heading": "Kablolu bağlantı",
+      "body": [
+        "Kablolu ağlarda cihazlar çoğunlukla **Ethernet kablosu** ile bağlanır. Kablonun bir ucu bilgisayara, öbür ucu modeme ya da ağ anahtarına (switch) takılır.",
+        {
+          "list": [
+            "Bağlantı kararlıdır; duvar ve mesafe daha az sorun olur.",
+            "Dışarıdan birinin ağa girmesi için genellikle kabloya ulaşması gerekir.",
+            "Buna karşılık kablo çekmek gerekir ve cihazı istediğin yere taşıyamazsın."
+          ]
+        },
+        "Uzun mesafelerde **fiber optik kablo** kullanılır. Fiber kablo veriyi ışıkla taşır."
+      ]
+    },
+    {
+      "heading": "Kablosuz bağlantı",
+      "body": [
+        "Kablosuz bağlantıda veri radyo dalgalarıyla taşınır. Her teknolojinin kullanım yeri farklıdır:",
+        {
+          "table": {
+            "head": ["Teknoloji", "Nerede işe yarar?"],
+            "rows": [
+              ["Wi-Fi", "Evde ve okulda internete bağlanırken"],
+              ["Bluetooth", "Kulaklık, klavye ve fare gibi yakındaki cihazlarda"],
+              ["Mobil veri (4.5G, 5G)", "Dışarıda, baz istasyonu üzerinden internete bağlanırken"],
+              ["NFC", "Temassız kartı cihaza yaklaştırırken"]
+            ]
+          }
+        },
+        "Wi-Fi ile internet aynı şey değildir. Wi-Fi, cihazını modeme bağlar. Modemin internet bağlantısı kesikse telefonda Wi-Fi işareti görünür, ama sayfalar açılmaz."
+      ]
+    },
+    {
+      "heading": "Hangisini seçmeli?",
+      "body": [
+        "Karar verirken üç soru yeter:",
+        {
+          "steps": [
+            "Cihaz yer değiştiriyor mu? Değiştiriyorsa kablosuz daha uygundur.",
+            "Bağlantının hiç kopmaması gerekiyor mu? Gerekiyorsa kablo daha güvenlidir.",
+            "Ağa kimler bağlanabilecek? Kablosuz ağda mutlaka güçlü bir şifre olmalıdır."
+          ]
+        },
+        "Örneğin sınava girilen masaüstü bilgisayarlar için kablo, sınıfta elden ele dolaşan tabletler için Wi-Fi mantıklıdır."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "LAN", "meaning": "Ev ya da okul gibi sınırlı bir alandaki cihazları bağlayan yerel ağ." },
+    { "term": "WAN", "meaning": "Şehirler ve ülkeler arasında kurulan geniş ağ." },
+    { "term": "Ethernet", "meaning": "Cihazları kabloyla ağa bağlamak için en çok kullanılan teknoloji." },
+    { "term": "Wi-Fi", "meaning": "Cihazları radyo dalgalarıyla yerel ağa bağlayan teknoloji." }
+  ],
+  "activity": {
+    "title": "Okulun ağ dedektifleri",
+    "duration": "25 dakika",
+    "materials": ["kâğıt", "kalem", "öğretmenin izni"],
+    "steps": [
+      "Üç kişilik gruplar kurun ve laboratuvardaki cihazları listeleyin.",
+      "Her cihazın yanına kablolu mu, kablosuz mu bağlandığını yazın. Kablolara dokunmayın, yalnızca gözle izleyin.",
+      "Laboratuvarın krokisini çizin. Kablolu bağlantıyı düz, kablosuz bağlantıyı kesik çizgiyle gösterin.",
+      "Bir cihazın bağlantısını değiştirecek olsanız hangisini seçerdiniz? Nedenini sınıfa anlatın."
+    ]
+  },
+  "worksheet": [
+    "Evindeki ya da okulundaki üç cihazı yaz. Her birinin hangi yolla bağlandığını belirt.",
+    "PAN, LAN ve WAN için derste geçmeyen birer örnek bul.",
+    "Telefonda Wi-Fi işareti var ama sayfa açılmıyor. Bunun olası nedenini açıkla.",
+    "Bir kütüphane hem masaüstü bilgisayar hem tablet kullanacak. Hangi cihaz için hangi bağlantıyı önerirsin?"
+  ],
+  "quiz": [
+    { "question": "Bir okulun laboratuvarındaki bilgisayarları birbirine bağlayan ağ hangi türdür?", "options": ["LAN", "WAN", "PAN", "NFC"], "answer": 0, "why": "Tek bir bina ya da sınıf gibi sınırlı alandaki ağlara yerel alan ağı, yani LAN denir." },
+    { "question": "Telefonun ile kablosuz kulaklığın arasındaki bağlantı hangi ağ türüne örnektir?", "options": ["WAN", "PAN", "LAN", "Fiber"], "answer": 1, "why": "Birkaç metrelik, kişisel cihazlar arasındaki ağ PAN'dır." },
+    { "question": "Fiber optik kablo veriyi nasıl taşır?", "options": ["Sesle", "Radyo dalgasıyla", "Işıkla", "Mıknatısla"], "answer": 2, "why": "Fiber kablonun içinde veri ışık olarak ilerler." },
+    { "question": "Telefonda Wi-Fi bağlı görünüyor ama hiçbir sayfa açılmıyor. En olası neden hangisidir?", "options": ["Telefonun ekranı kirlidir.", "Modemin internet bağlantısı kesiktir.", "Kulaklık bağlı değildir.", "Klavye dili yanlıştır."], "answer": 1, "why": "Wi-Fi yalnızca modeme kadar olan bağlantıdır. Modem internete çıkamıyorsa sayfa açılmaz." },
+    { "question": "Aşağıdakilerden hangisi kablolu bağlantının üstün yanıdır?", "options": ["Cihazı her yere taşıyabilmek", "Kablo çekmeye gerek kalmaması", "Bağlantının daha kararlı olması", "Pil harcamaması için cihazın kapanması"], "answer": 2, "why": "Kablolu bağlantı duvar ve uzaklıktan daha az etkilenir, bu yüzden daha kararlıdır." },
+    { "question": "Temassız kartı okuyucuya yaklaştırınca hangi teknoloji çalışır?", "options": ["NFC", "Ethernet", "Fiber", "WAN"], "answer": 0, "why": "NFC, birkaç santimetre uzaklıkta çalışan kablosuz bir teknolojidir." }
+  ]
+}

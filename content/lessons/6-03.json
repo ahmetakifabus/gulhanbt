@@ -1,0 +1,130 @@
+{
+  "summary": "Tablolama programının ekranını tanıyor, veri giriyor ve tabloyu okunur hâle getiriyoruz. Sonra tabloyla cevaplanabilecek sorular yazıyoruz.",
+  "goals": [
+    "Hücre, satır, sütun ve hücre adını LibreOffice Calc ekranında gösterirsin.",
+    "Bir tabloya veri girer, biçimlendirir ve uygun dosya türüyle kaydedersin.",
+    "Günlük hayattan bir durum seçip veriyle cevaplanabilecek sorular yazarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Tablolama programı ne işe yarar?",
+      "body": [
+        "Harçlığını deftere yazdığını düşün. Bir sayıyı değiştirince toplamı yeniden hesaplaman gerekir. **Tablolama programı** veriyi satır ve sütunlarda tutar, hesabı kendisi yapar ve sayı değişince sonucu yeniler.",
+        {
+          "list": [
+            "Not ortalaması ve harçlık takibi",
+            "Sınıf kitaplığındaki kitapların listesi",
+            "Maç sonuçları ve puan durumu",
+            "Bir haftanın sıcaklık ölçümleri"
+          ]
+        },
+        "Bu derste **LibreOffice Calc** kullanıyoruz. Pardus'ta bulunur, ücretsizdir ve internetsiz çalışır. Tarayıcıda çalışan tablolama araçları da vardır. Onlarda birden fazla kişi aynı tabloya yazabilir, ama internet ve çoğunlukla hesap gerekir. Bazıları yapay zekâ ile öneri de verir. Öneriyi kabul etmeden önce sayıları kontrol etmek yine senin işindir."
+      ]
+    },
+    {
+      "heading": "Calc ekranını tanıyalım",
+      "body": [
+        {
+          "table": {
+            "head": ["Bölüm", "Görevi"],
+            "rows": [
+              ["Sütun", "Yukarıdan aşağı iner, harfle adlandırılır: A, B, C"],
+              ["Satır", "Soldan sağa gider, sayıyla adlandırılır: 1, 2, 3"],
+              ["Hücre", "Satır ile sütunun kesiştiği kutudur"],
+              ["İsim Kutusu", "Seçili hücrenin adını gösterir"],
+              ["Giriş satırı", "Hücrenin içindeki asıl veriyi ya da formülü gösterir"],
+              ["Sayfa sekmeleri", "Aynı dosyadaki farklı tablolar arasında geçiş yapar"]
+            ]
+          }
+        },
+        "**Hücre adı** önce sütun harfi, sonra satır sayısı yazılarak söylenir. B sütunu ile 3. satırın kesiştiği hücre `B3` hücresidir.",
+        "Yan yana ya da alt alta hücrelerin hepsine **aralık** denir. `A1:A5` yazımı A1'den A5'e kadar beş hücreyi anlatır."
+      ]
+    },
+    {
+      "heading": "Veri girme ve biçimlendirme",
+      "body": [
+        {
+          "steps": [
+            "Hücreye tıkla, veriyi yaz. `Enter` aşağıdaki, `Tab` sağdaki hücreye geçirir.",
+            "İlk satıra sütun başlıklarını yaz: Gün, Kitap adı, Sayfa sayısı.",
+            "Bir hücreye “Pazartesi” yaz. Hücrenin sağ alt köşesindeki küçük kareyi aşağı sürükle, günler sırayla dolsun.",
+            "Başlıkları seçip kalın yap, arka plan rengi ver.",
+            "Yazılar sığmıyorsa sütun harfinin sağ kenarını sürükleyerek genişlet.",
+            "Tarih, para ve yüzde için `Biçim` menüsünden `Hücreler` penceresini aç, uygun türü seç."
+          ]
+        },
+        "Calc sayıları sağa, yazıları sola yaslar. Bu küçük ayrıntı hatayı bulmana yarar. “12 sayfa” yazarsan Calc onu yazı sayar ve toplayamaz. Hücreye yalnız `12` yaz, birimi sütun başlığına koy.",
+        { "note": "Ondalık sayıları virgülle yaz: `3,5`. Nokta koyarsan Calc bunu tarih sanabilir. Hücrede ### görürsen sayı silinmemiştir, sütun dardır." }
+      ]
+    },
+    {
+      "heading": "Dosyayı hangi türde kaydetmeli?",
+      "body": [
+        {
+          "table": {
+            "head": ["Uzantı", "Özelliği", "Ne zaman?"],
+            "rows": [
+              [".ods", "Calc'ın kendi türü, bütün biçimleri saklar", "Çalışmaya devam edeceksen"],
+              [".xlsx", "Başka tablolama programlarında da yaygındır", "Dosyayı başka program kullanan birine vereceksen"],
+              [".csv", "Yalnızca tek sayfanın verisini düz yazı olarak tutar", "Veriyi başka bir programa aktaracaksan"]
+            ]
+          }
+        },
+        ".csv dosyasında renk, grafik ve formül kalmaz. Asıl çalışmanı önce .ods olarak kaydet, gerekirse ayrıca .csv kopyası çıkar."
+      ]
+    },
+    {
+      "heading": "Tabloyla cevaplanacak soru yazma",
+      "body": [
+        "Tablolama programını açmadan önce ne öğrenmek istediğine karar ver. İyi bir soru **ölçülebilir** olmalıdır. Yani cevabı saymayla, ölçmeyle ya da karşılaştırmayla bulunabilir.",
+        {
+          "table": {
+            "head": ["Belirsiz soru", "Ölçülebilir soru"],
+            "rows": [
+              ["Çok kitap okuyor muyuz?", "Sınıfta bir haftada kişi başına kaç sayfa okunuyor?"],
+              ["Kantin iyi mi?", "Kantinde en çok hangi ürün satılıyor?"],
+              ["Hava nasıldı?", "Bu hafta en sıcak gün hangisiydi?"]
+            ]
+          }
+        },
+        "Soruyu yazdıktan sonra hangi sütunlara ihtiyacın olduğunu söyleyebilirsin. “En sıcak gün hangisi?” için iki sütun yeter: gün ve sıcaklık."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Hücre", "meaning": "Bir satır ile bir sütunun kesiştiği, veri yazılan kutu." },
+    { "term": "Hücre adı", "meaning": "Hücrenin yerini bildiren harf ve sayı, örneğin C4." },
+    { "term": "Aralık", "meaning": "İki nokta ile gösterilen hücre grubu, örneğin A1:A5." },
+    { "term": "Veri", "meaning": "Sayma, ölçme ya da gözlemle elde edilen ham sayı veya bilgi." },
+    { "term": "Ölçülebilir soru", "meaning": "Cevabı sayarak, ölçerek ya da karşılaştırarak bulunabilen soru." }
+  ],
+  "activity": {
+    "title": "Okuma çizelgesi",
+    "duration": "35 dakika",
+    "materials": ["bilgisayar", "LibreOffice Calc"],
+    "steps": [
+      "Calc'ı aç. `A1` hücresine Gün, `B1` hücresine Okunan sayfa, `C1` hücresine Süre (dakika) yaz.",
+      "`A2` hücresine Pazartesi yaz ve sağ alt köşeden `A8` hücresine kadar sürükle.",
+      "B ve C sütunlarını uydurma ama gerçeğe yakın sayılarla doldur. Birim yazma, yalnızca sayı yaz.",
+      "Başlıkları kalın yap ve renklendir. Tabloyu seçip kenarlık ekle, sütun genişliklerini ayarla.",
+      "Dosyayı Belgeler klasörüne okuma-cizelgesi.ods adıyla kaydet.",
+      "Yanındaki arkadaşınla birbirinize üç hücre adı söyleyin. Hücrede yazan değeri bulun.",
+      "Bu tabloyla cevaplanabilecek üç ölçülebilir soru yaz. Gelecek derste cevaplarını formülle bulacağız."
+    ]
+  },
+  "worksheet": [
+    "D sütunu ile 7. satırın kesiştiği hücrenin adı nedir? `B2:B6` aralığında kaç hücre vardır?",
+    "Hücreye “15 TL” yazmak neden sorun çıkarabilir? Doğrusu nasıl olmalı?",
+    ".ods ve .csv dosyaları arasındaki iki farkı yaz.",
+    "“Arkadaşlarım spor yapmayı seviyor mu?” sorusunu ölçülebilir hâle getir ve gereken sütun başlıklarını yaz."
+  ],
+  "quiz": [
+    { "question": "C sütunu ile 5. satırın kesiştiği hücrenin adı nedir?", "options": ["5C", "C:5", "C5", "5:C"], "answer": 2, "why": "Hücre adında önce sütunun harfi, sonra satırın sayısı yazılır." },
+    { "question": "`A2:A6` aralığında kaç hücre vardır?", "options": ["2", "5", "6", "8"], "answer": 1, "why": "A2, A3, A4, A5 ve A6 olmak üzere beş hücre vardır, iki uç da sayılır." },
+    { "question": "Zeynep hücreye `20 dakika` yazdı ama program bu değeri toplama katmadı. Neden?", "options": ["20 sayısı toplama için çok küçük olduğu için", "Hücrenin arka planı renksiz olduğu için", "Dosya adını Türkçe harflerle yazdığı için", "Yazı eklenince hücre metin sayıldığı için"], "answer": 3, "why": "Hücrede yalnız sayı olmalı, birim sütun başlığına yazılmalıdır." },
+    { "question": "Sayı yazdığın hücrede ### işaretleri görünüyor. Ne yapmalısın?", "options": ["Sütunu genişletmelisin", "Sayıyı silip yeniden yazmalısın", "Bilgisayarı kapatmalısın", "Yeni bir dosya açmalısın"], "answer": 0, "why": "Bu işaretler sayının sütuna sığmadığını gösterir, veri yerinde durmaktadır." },
+    { "question": "Hangisi tabloyla cevaplanabilecek ölçülebilir bir sorudur?", "options": ["Kantin güzel mi?", "En iyi renk hangisidir?", "Bu hafta kantinde kaç ayran satıldı?", "Teneffüsler neden eğlencelidir?"], "answer": 2, "why": "Satılan ayran sayılabilir, diğer sorular kişiden kişiye değişen görüş ister." },
+    { "question": "Renkli ve grafikli tablosunda yarın çalışmaya devam edecek bir öğrenci dosyayı hangi türde kaydetmelidir?", "options": [".csv", ".ods", ".txt", ".mp3"], "answer": 1, "why": ".ods Calc'ın kendi türüdür, biçimleri ve grafikleri saklar. .csv ve .txt yalnızca düz veriyi tutar." }
+  ]
+}

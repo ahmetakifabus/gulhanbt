@@ -1,0 +1,212 @@
+{
+  "summary": "Programda bir şeyi başlatan işarete olay denir. Olayları tanıyor, kuklaların birbirine haber göndererek sırayla çalışmasını sağlıyoruz.",
+  "goals": [
+    "Bir kodun hangi olayla başladığını söylersin.",
+    "Haber göndererek bir kuklanın başka bir kuklayı harekete geçirmesini sağlarsın.",
+    "Bir başla düğmesiyle giriş ekranından oyun ekranına geçersin."
+  ],
+  "sections": [
+    {
+      "heading": "Kodu ne başlatır?",
+      "body": [
+        "Zil çalınca teneffüse çıkarsın. Zil burada bir **olaydır**, sınıftan çıkman ise ona verilen tepki. Scratch'te de şapka bloklar bir olayı bekler.",
+        {
+          "table": {
+            "head": ["Olay bloğu", "Ne zaman çalışır?"],
+            "rows": [
+              ["`yeşil bayrağa tıklandığında`", "Program başlatıldığında"],
+              ["`[boşluk] tuşuna basılınca`", "Seçilen tuşa basıldığında"],
+              ["`bu kuklaya tıklandığında`", "Kuklanın üstüne tıklandığında"],
+              ["`dekor [Oyun] olduğunda`", "Sahnenin arka planı seçilen dekora geçtiğinde"],
+              ["`[haber1] haberini aldığımda`", "Başka bir kod bu haberi gönderdiğinde"]
+            ]
+          }
+        },
+        "Bir kuklada birden fazla şapka blok olabilir. Aynı olayı bekleyen bütün diziler, olay gerçekleşince birlikte başlar."
+      ]
+    },
+    {
+      "heading": "Haber salmak",
+      "body": [
+        "Kuklalar birbirinin kodunu göremez, ama **haber** gönderebilir. Okul hoparlöründen yapılan duyuru gibi düşün. Duyuruyu herkes duyar, yalnızca ilgili olan harekete geçer.",
+        {
+          "list": [
+            "`[soru bitti] haberini sal` bloğu haberi bütün kuklalara ve sahneye gönderir. Gönderen kukla da duyar.",
+            "`[soru bitti] haberini aldığımda` bloğu olan her dizi çalışmaya başlar.",
+            "Haber gönderilir gönderilmez sıradaki bloğa geçilir. `haberini sal ve bekle` ise haberi alan dizilerin bitmesini bekler."
+          ]
+        },
+        "Habere ne olduğunu anlatan bir ad ver. `haber1` yerine `soru bitti` yazarsan bir hafta sonra kodu açtığında da anlarsın."
+      ]
+    },
+    {
+      "heading": "Sırayla konuşan iki kukla",
+      "body": [
+        "Kedi soruyor, köpek cevap veriyor. Kedinin kodu iki dizidir:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "looks", "text": "2 saniye boyunca [Satranç kulübü bugün mü?] de"},
+            {"kind": "event", "text": "[soru bitti] haberini sal"}
+          ]
+        },
+        {
+          "blocks": [
+            {"kind": "event", "text": "[cevap bitti] haberini aldığımda"},
+            {"kind": "looks", "text": "2 saniye boyunca [O zaman görüşürüz.] de"}
+          ]
+        },
+        "Köpeğin kodu tek dizidir:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "[soru bitti] haberini aldığımda"},
+            {"kind": "looks", "text": "2 saniye boyunca [Evet, saat üçte.] de"},
+            {"kind": "event", "text": "[cevap bitti] haberini sal"}
+          ]
+        },
+        "Aynı konuşma köpeğe `2 saniye bekle` koyarak da yapılabilirdi. Ama kedinin sorusunu 4 saniyeye çıkarırsan ikisi üst üste konuşur. Haber kullanınca süre değişse de sıra bozulmaz."
+      ]
+    },
+    {
+      "heading": "Başla düğmesi",
+      "body": [
+        "Giriş ekranı olan bir oyunda sahnenin iki dekoru olur: `Giriş` ve `Oyun`. Düğme kuklasının kodu:",
+        {
+          "blocks": [{"kind": "event", "text": "yeşil bayrağa tıklandığında"}, {"kind": "looks", "text": "göster"}]
+        },
+        {
+          "blocks": [
+            {"kind": "event", "text": "bu kuklaya tıklandığında"},
+            {"kind": "looks", "text": "gizle"},
+            {"kind": "event", "text": "[oyun başladı] haberini sal"}
+          ]
+        },
+        "Sahnenin kodu:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "looks", "text": "[Giriş] dekoruna geç"}
+          ]
+        },
+        {
+          "blocks": [
+            {"kind": "event", "text": "[oyun başladı] haberini aldığımda"},
+            {"kind": "looks", "text": "[Oyun] dekoruna geç"}
+          ]
+        },
+        "Oyundaki karakterin kodu:",
+        {
+          "blocks": [{"kind": "event", "text": "yeşil bayrağa tıklandığında"}, {"kind": "looks", "text": "gizle"}]
+        },
+        {
+          "blocks": [
+            {"kind": "event", "text": "[oyun başladı] haberini aldığımda"},
+            {"kind": "motion", "text": "x: 0 y: -100 konumuna git"},
+            {"kind": "looks", "text": "göster"}
+          ]
+        },
+        {
+          "note": "Sahnenin kodunu yazmak için kukla listesinin yanındaki `Sahne` alanını seç. Sahne yerinden oynamaz, bu yüzden onun hareket blokları yoktur."
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Olay", "meaning": "Tuşa basmak ya da tıklamak gibi, bir kodu başlatan durum."},
+    {
+      "term": "Haber",
+      "meaning": "Bir kodun bütün kuklalara ve sahneye gönderdiği adlandırılmış işaret. İngilizcesi broadcast."
+    },
+    {"term": "Dekor", "meaning": "Sahnenin arka plan resmi. Bir projede birden fazla dekor olabilir."},
+    {"term": "Sal ve bekle", "meaning": "Haberi gönderip onu alan diziler bitene kadar bekleyen blok."},
+    {"term": "Dizi", "meaning": "Birbirine takılı bloklardan oluşan tek parça kod."}
+  ],
+  "activity": {
+    "title": "Perde açılıyor",
+    "duration": "35 dakika",
+    "materials": ["boş kâğıt kartlar", "kalem", "Scratch 3 kurulu bilgisayar"],
+    "steps": [
+      "Dört kişilik gruplar kurun. Kartlara şu haberleri yazın: `perde açıldı`, `soru bitti`, `cevap bitti`, `alkış`.",
+      "Bilgisayarsız prova yapın: Bir öğrenci kartı kaldırıp haberi söyler, o haberi bekleyen kişi rolünü yapar ve sıradaki kartı kaldırır.",
+      "Şimdi ikişer kişi Scratch'e geçin. İki kukla ve iki dekor ekleyin.",
+      "Başla düğmesine basınca dekor değişsin, kuklalar en az dört cümlelik bir konuşma yapsın. Sırayı yalnızca haberlerle sağlayın.",
+      "Bir cümlenin süresini 2 saniyeden 5 saniyeye çıkarın. Konuşma sırası hâlâ doğru mu?",
+      "Başka bir gruba projenizdeki haber adlarını okuyun. Adlardan ne olacağını anlayabiliyorlar mı?"
+    ]
+  },
+  "worksheet": [
+    "Günlük hayattan iki olay ve her birine verilen tepkiyi yaz.",
+    "`haberini sal` ile `haberini sal ve bekle` arasındaki fark nedir?",
+    "İki kukla üst üste konuşuyor. Bunu haber kullanarak nasıl çözersin? Blokları sırayla yaz.",
+    "Bir yarışma oyunu için üç haber adı bul. Her birini hangi kuklanın göndereceğini yaz.",
+    "Başla düğmesine basılınca düğmenin, sahnenin ve karakterin ne yapacağını ayrı ayrı yaz."
+  ],
+  "quiz": [
+    {
+      "question": "Bir kukla `kapı açıldı` haberini saldı. Bu haberi kimler alabilir?",
+      "options": [
+        "Yalnızca en yakındaki kukla",
+        "Bütün kuklalar ve sahne",
+        "Yalnızca haberi salan kukla",
+        "Yalnızca sahnenin kendisi"
+      ],
+      "answer": 1,
+      "why": "Haber okul duyurusu gibidir, herkese gider. Yalnızca o haberi bekleyen diziler çalışır."
+    },
+    {
+      "question": "Tilki konuşmasını bitirince kuş konuşmaya başlasın istiyorsun. Tilkinin konuşma süresi sık sık değişiyor. En sağlam yol hangisidir?",
+      "options": [
+        "Kuşun koduna 2 saniye bekle koymak",
+        "Kuşu tilkinin yanına taşımak",
+        "İki kuklayı da bayrakla başlatmak",
+        "Tilkinin konuşma sonunda haber salması"
+      ],
+      "answer": 3,
+      "why": "Haber, konuşma gerçekten bitince gönderilir. Süre değişse bile sıra bozulmaz."
+    },
+    {
+      "question": "Scratch'te `bu kuklaya tıklandığında` bloğu en çok hangisi için uygundur?",
+      "options": [
+        "Başla düğmesi yapmak",
+        "Kuklanın hızını ölçmek",
+        "Arka plan resmi çizmek",
+        "Projeyi bilgisayara kaydetmek"
+      ],
+      "answer": 0,
+      "why": "Düğme, tıklanınca iş yapan bir kukladır. Bu şapka blok tam olarak o tıklamayı bekler."
+    },
+    {
+      "question": "`haberini sal ve bekle` bloğu neyi bekler?",
+      "options": [
+        "Yeşil bayrağa yeniden basılmasını",
+        "Projenin kaydedilmesini",
+        "Haberi alan dizilerin bitmesini",
+        "Bir tuşa basılmasını"
+      ],
+      "answer": 2,
+      "why": "Bu blok, haberi alan bütün diziler tamamlanınca bir alttaki bloğa geçer."
+    },
+    {
+      "question": "Düğme `oyun başladı` haberini salıyor, ama karakter görünmüyor. Karakterin kodunda `başla` haberini bekleyen bir dizi var. Sorun nedir?",
+      "options": [
+        "Karakterin boyutu yanlıştır.",
+        "İki haberin adı farklıdır.",
+        "Düğmeye çift tıklanmamıştır.",
+        "Dekor sayısı yetersizdir."
+      ],
+      "answer": 1,
+      "why": "Bir dizi yalnızca kendi beklediği haberle başlar. Salınan ve beklenen haber aynı olmalıdır."
+    },
+    {
+      "question": "Bir projede üç ayrı dizi `yeşil bayrağa tıklandığında` ile başlıyor. Bayrağa basılınca ne olur?",
+      "options": [
+        "Yalnızca ilk eklenen dizi başlar.",
+        "Program hata verip kapanır.",
+        "Diziler birer dakika arayla başlar.",
+        "Üç dizi de birlikte başlar."
+      ],
+      "answer": 3,
+      "why": "Aynı olayı bekleyen bütün diziler o olayla birlikte çalışmaya başlar."
+    }
+  ]
+}

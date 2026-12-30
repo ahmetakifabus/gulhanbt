@@ -1,0 +1,187 @@
+{
+  "summary": "Ürün çalışıyor, ama ne kadar iyi? Sonuçları tabloya yazıyor, hatanın kaynağını buluyor ve ürünü ölçütleri karşılayana kadar düzeltiyoruz.",
+  "goals": [
+    "Deneme sonuçlarını tabloya yazıp doğruluk oranını hesaplarsın.",
+    "Hatanın veriden mi, koddan mı kaynaklandığını ayırt edersin.",
+    "Yanlış girişlere karşı ürüne hata kontrolü eklersin."
+  ],
+  "sections": [
+    {
+      "heading": "Neyi ölçeceğiz?",
+      "body": [
+        "Ürün fikrini seçerken yazdığın gereksinimler şimdi test ölçütü oluyor. Dört başlıkta bakacağız:",
+        {
+          "table": {
+            "head": ["Ölçüt", "Nasıl denenir?"],
+            "rows": [
+              ["Doğru çalışma", "15 kart gösterilir, en az 12'si doğru olmalı"],
+              ["Hata kontrolü", "Boş masa, bilinmeyen kart ve yanlış giriş denenir"],
+              ["Kullanıcı deneyimi", "Ürünü bilmeyen biri yardım almadan kullanır"],
+              ["Yapay zekâ kullanımı", "Model gerçekten gerekli mi, emin olmadığını söylüyor mu?"]
+            ]
+          }
+        },
+        "Denemede eğitimde kullanılmamış görüntüler ve kartlar kullan. B yolunda ise kartı ilk kez gören bir arkadaşın soruları cevaplasın."
+      ]
+    },
+    {
+      "heading": "Sonuç tablosunu oku",
+      "body": [
+        "Yalnızca \"12 doğru\" yazmak hatayı bulmaya yetmez. Hangi kartın neyle karıştırıldığını da yazmalısın. Aşağıdaki sayılar örnek bir denemeye aittir:",
+        {
+          "table": {
+            "head": ["Gösterilen kart", "\"dur\" dedi", "\"yol ver\" dedi", "\"okul geçidi\" dedi", "Doğru"],
+            "rows": [
+              ["Dur (5 deneme)", "5", "0", "0", "5"],
+              ["Yol ver (5 deneme)", "0", "3", "2", "3"],
+              ["Okul geçidi (5 deneme)", "0", "1", "4", "4"]
+            ]
+          }
+        },
+        "Toplam 5 + 3 + 4 = 12 doğru var. 12 bölü 15, yani **yüzde 80**. Ölçüt tam sınırda karşılandı, ama tablo bir sorunu gösteriyor: Yol ver ile okul geçidi birbirine karışıyor. İkisi de kırmızı kenarlı üçgendir, yalnızca duruşları ve sembolleri farklıdır.",
+        "Çözüm için bu iki sınıfa, sembolün ve üçgenin yönünün açıkça göründüğü yeni eğitim görüntüleri eklenir. Sonra model yeniden eğitilir ve **aynı test** tekrarlanır."
+      ]
+    },
+    {
+      "heading": "Hata modelde mi, programda mı?",
+      "body": [
+        {
+          "table": {
+            "head": ["Belirti", "Bakılacak yer", "Ne yapılır?"],
+            "rows": [
+              [
+                "Model ekranında tahmin doğru, üründe yazı yanlış",
+                "Program",
+                "Etiket adlarını ve koşulları kontrol et"
+              ],
+              ["Belirli bir kart hep karıştırılıyor", "Veri", "O sınıfa çeşitli örnekler ekle"],
+              ["Loş ışıkta tahminler bozuluyor", "Veri", "Farklı ışıklarda örnek ekle"],
+              ["Sık sık \"Emin değilim\" diyor", "Eşik ya da veri", "Eşiği biraz düşür, sonucu yeniden ölç"],
+              [
+                "Yanlış adı kesinmiş gibi söylüyor",
+                "Eşik ya da veri",
+                "Eşiği yükselt, zayıf sınıfı güçlendir"
+              ]
+            ]
+          }
+        },
+        "Eşiğin iki yanı vardır. Yükseltirsen ürün daha az yanlış söyler, ama daha sık \"emin değilim\" der. Düşürürsen tersi olur. En iyi değeri tahminle değil, denemeyle bulursun."
+      ]
+    },
+    {
+      "heading": "Yanlış girişe hazırlıklı ol",
+      "body": [
+        "B yolunda kullanıcı 7 yazabilir ya da yanlışlıkla harfe basabilir. Program soruyu geçerli bir cevap gelene kadar yinelesin:",
+        {
+          "blocks": [
+            {
+              "kind": "sensing",
+              "text": "[Şekli ne? 1 sekizgen, 2 ters üçgen, 3 düz üçgen, 4 daire] diye sor ve bekle"
+            },
+            {"kind": "control", "text": "((yanıt > 0) ve (yanıt < 5)) olana kadar tekrarla"},
+            {"kind": "sensing", "text": "[Lütfen 1, 2, 3 ya da 4 yaz.] diye sor ve bekle", "depth": 1},
+            {"kind": "data", "text": "[şekil] değişkenini (yanıt) yap"}
+          ]
+        },
+        "Soru önce bir kez döngünün **dışında** sorulur. Bunu yapmazsan `yanıt` bloğunda önceki sorunun cevabı durur ve döngü hiç çalışmadan geçebilir.",
+        "Renk sorusunda sınır 3, sembol sorusunda 4 olur: `(yanıt > 0) ve (yanıt < 3)`, `(yanıt > 0) ve (yanıt < 4)`.",
+        {
+          "note": "Her düzeltmeden sonra deneme tablosunu yeniden doldur ve eski sonucun yanına yaz. İlerlemeyi ancak böyle gösterebilirsin."
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Doğruluk oranı", "meaning": "Doğru sonuç sayısının toplam deneme sayısına bölümü."},
+    {"term": "Karışıklık tablosu", "meaning": "Hangi sınıfın hangi sınıfla karıştırıldığını gösteren tablo."},
+    {
+      "term": "Hata kontrolü",
+      "meaning": "Programın yanlış ya da beklenmeyen girişlerde düzgün davranmasını sağlama."
+    },
+    {"term": "Yeniden eğitme", "meaning": "Veri setini düzelttikten sonra modeli baştan oluşturma."},
+    {"term": "Kullanıcı deneyimi", "meaning": "Kullanıcının ürünü ne kadar kolay ve rahat kullandığı."}
+  ],
+  "activity": {
+    "title": "On beş deneme",
+    "duration": "40 dakika",
+    "materials": ["işaret kartları", "ürün dosyası", "kâğıt", "kalem"],
+    "steps": [
+      "Üç işaret seçin ve her biri için beş deneme yapacak biçimde boş bir sonuç tablosu çizin.",
+      "Bir kişi kart göstersin ya da soruları cevaplasın, bir kişi sonucu okusun, bir kişi tabloya yazsın. Yanlış sonuçları silmeyin.",
+      "Doğruluk oranını hesaplayın. En çok karışan iki işareti bulun ve nedenini tartışın.",
+      "Ürünü zorlayın. A yolunda boş masa ve bilinmeyen kart gösterin. B yolunda 0, 9, bir harf ve 2,5 yazın. Ne oluyor?",
+      "Yalnızca bir düzeltme yapın: veri eklemek, eşiği değiştirmek, koşulu düzeltmek ya da giriş kontrolü koymak.",
+      "Aynı on beş denemeyi yeniden yapın. İki oranı yan yana yazın ve tek cümleyle yorumlayın."
+    ]
+  },
+  "worksheet": [
+    "20 denemenin 17'si doğru. Doğruluk oranı yüzde kaçtır?",
+    "Bir sonuç tablosunda \"yol ver\" kartının 5 denemesinden 2'si \"okul geçidi\" çıkmış. Olası nedeni ve çözümü yaz.",
+    "Model doğru tahmin ediyor ama ekranda yanlış yazı çıkıyor. İlk olarak neye bakarsın?",
+    "Güven eşiğini 70'ten 90'a çıkarırsan üründe hangi iki değişikliği beklersin?",
+    "Renk sorusunun yalnızca 1 ya da 2 kabul etmesi için gereken blokları sırayla yaz."
+  ],
+  "quiz": [
+    {
+      "question": "Bir ürün 20 denemenin 15'inde doğru sonuç verdi. Doğruluk oranı yüzde kaçtır?",
+      "options": ["75", "80", "15", "50"],
+      "answer": 0,
+      "why": "15 bölü 20 = 0,75 eder, yani yüzde 75."
+    },
+    {
+      "question": "Bir model gündüz iyi çalışıyor, loş ışıkta sürekli yanılıyor. En uygun düzeltme hangisidir?",
+      "options": [
+        "Ürünün yazı tipini büyütmek",
+        "Test sonuçlarından yanlışları silmek",
+        "Loş ışıkta alınmış örnekler eklemek",
+        "Bütün gündüz örneklerini çıkarmak"
+      ],
+      "answer": 2,
+      "why": "Model, eğitimde hiç görmediği koşullarda zorlanır. Veri setine o koşuldan örnekler eklenmelidir."
+    },
+    {
+      "question": "Güven eşiği 60'tan 90'a yükseltilirse ne beklenir?",
+      "options": [
+        "Model yeni sınıflar öğrenmeye başlar.",
+        "Tahminlerin tamamı doğru çıkar.",
+        "Program artık soru soramaz.",
+        "Ürün daha sık emin olmadığını söyler."
+      ],
+      "answer": 3,
+      "why": "Eşik yükselince 60 ile 90 arasındaki güven değerleri artık kesin cevap sayılmaz."
+    },
+    {
+      "question": "Eğitim aracında tahmin doğru görünüyor, Scratch tabanlı programda ise başka bir işaretin adı yazılıyor. Hata büyük olasılıkla nerededir?",
+      "options": [
+        "Eğitim görüntülerinin sayısında",
+        "Programdaki koşul ya da etiketlerde",
+        "Kameranın markası ve modelinde",
+        "Kartların kesilme biçiminde"
+      ],
+      "answer": 1,
+      "why": "Model doğru tahmin ettiğine göre sorun, tahmini kullanan kod bölümündedir."
+    },
+    {
+      "question": "1 ile 4 arası bir sayı isteyen soruya kullanıcı 9 yazıyor. İyi tasarlanmış program ne yapar?",
+      "options": [
+        "Rastgele bir işaret adı söyleyip devam eder.",
+        "9 sayısını hiç uyarmadan 4 olarak kabul eder.",
+        "Geçerli bir sayı girene kadar yeniden sorar.",
+        "Bütün projeyi durdurup sahneyi temizler."
+      ],
+      "answer": 2,
+      "why": "Hata kontrolü, yanlış girişi fark edip kullanıcıya düzeltme fırsatı verir."
+    },
+    {
+      "question": "Bir grup, düzeltme öncesi 10, düzeltme sonrası 13 doğru buldu. Karşılaştırmanın adil olması için ne gerekir?",
+      "options": [
+        "İki testin de aynı denemelerle yapılması",
+        "İkinci testte daha kolay kartlar seçilmesi",
+        "İkinci testin iki kat uzun sürmesi",
+        "Yanlış çıkan kartların testten çıkarılması"
+      ],
+      "answer": 0,
+      "why": "Koşullar aynı kalırsa artışın düzeltmeden geldiği söylenebilir."
+    }
+  ]
+}

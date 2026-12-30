@@ -1,0 +1,179 @@
+{
+  "summary": "Program bazen seçim yapmalı: değdi mi, bitti mi, doğru mu? Koşul bloklarıyla karar veren kodlar kuruyoruz.",
+  "goals": [
+    "`eğer` ve `eğer değilse` bloklarını duruma göre seçersin.",
+    "Karşılaştırma, ve, veya, değil bloklarıyla koşul yazarsın.",
+    "Koşulun ne zaman ve kaç kez denetlendiğini açıklarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Bir yol mu, iki yol mu?",
+      "body": [
+        "**Koşul**, cevabı doğru ya da yanlış olan bir sorudur. `eğer ... ise` bloğu, koşul doğruysa içindeki blokları çalıştırır, yanlışsa onları atlar.",
+        "Koşul yanlış olduğunda da bir şey yapılacaksa `eğer ... ise, değilse` bloğu seçilir. İki yoldan yalnızca biri çalışır:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "sensing", "text": "[Türkiye'nin başkenti neresi?] diye sor ve bekle"},
+            {"kind": "control", "text": "eğer (yanıt = [Ankara]) ise"},
+            {"kind": "looks", "text": "2 saniye boyunca [Doğru.] de", "depth": 1},
+            {"kind": "control", "text": "değilse"},
+            {"kind": "looks", "text": "2 saniye boyunca [Bir daha düşün.] de", "depth": 1}
+          ]
+        },
+        "`yanıt`, kutuya en son yazılan cevabı saklayan bloktur.",
+        {
+          "note": "Scratch yazıları karşılaştırırken büyük ve küçük harfi ayırmaz, `ANKARA` da doğru sayılır. Ama Türkçe `İ` ve `I` harflerinde sorun çıkar: `İzmir` ile `izmir` eşit sayılmaz. Sorunun cevabında bu harfler varsa tek bir yazım iste."
+        }
+      ]
+    },
+    {
+      "heading": "Koşul yazmak",
+      "body": [
+        "Altıgen boşluğa giren bloklar `Algılama` ve `Operatörler` gruplarındadır.",
+        {
+          "table": {
+            "head": ["Koşul", "Ne zaman doğru olur?"],
+            "rows": [
+              ["`[kenar] e değiyor mu?`", "Kukla sahnenin kenarına değdiğinde"],
+              ["`puan > 9`", "Puan 10 ya da daha büyük bir tam sayı olduğunda"],
+              ["`can = 0`", "Can tam 0 olduğunda"],
+              ["`(puan > 9) ve (can > 0)`", "İki koşul da doğru olduğunda"],
+              ["`(süre = 0) veya (can = 0)`", "En az biri doğru olduğunda"],
+              ["`([kenar] e değiyor mu?) değil`", "Kukla kenara değmediğinde"]
+            ]
+          }
+        },
+        "Scratch'te büyük eşit bloğu yoktur. Tam sayılarda \"en az 10\" demek için `puan > 9` yazmak yeterlidir."
+      ]
+    },
+    {
+      "heading": "Üç sonuçlu karar",
+      "body": [
+        "Bir `eğer` bloğunun içine başka bir `eğer` konabilir. Oyun sonunda puana göre üç ayrı mesaj verelim:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "[süre bitti] haberini aldığımda"},
+            {"kind": "control", "text": "eğer (puan > 19) ise"},
+            {"kind": "looks", "text": "2 saniye boyunca [Harika oynadın.] de", "depth": 1},
+            {"kind": "control", "text": "değilse"},
+            {"kind": "control", "text": "eğer (puan > 9) ise", "depth": 1},
+            {"kind": "looks", "text": "2 saniye boyunca [İyi gidiyorsun.] de", "depth": 2},
+            {"kind": "control", "text": "değilse", "depth": 1},
+            {"kind": "looks", "text": "2 saniye boyunca [Bir daha dene.] de", "depth": 2}
+          ]
+        },
+        "Puan 25 ise ilk koşul doğrudur, yalnızca birinci mesaj görünür. Puan 12 ise ilk koşul yanlış, ikincisi doğrudur.",
+        "Aynı iş iki ayrı `eğer` bloğuyla yapılsaydı 25 puan alan oyuncu iki mesaj birden görürdü, çünkü 25 hem 19'dan hem 9'dan büyüktür. Büyük sınırı önce sormak da önemlidir."
+      ]
+    },
+    {
+      "heading": "Koşul kaç kez sorulur?",
+      "body": [
+        "Tek başına duran bir `eğer`, program ona geldiğinde **yalnızca bir kez** denetlenir. Oyun boyunca denetim istiyorsan onu `sürekli tekrarla` içine koyarsın.",
+        "Bir labirent oyunu düşün. Kukla ok tuşlarıyla hareket ediyor, duvarların hepsi aynı renkte. Kuklaya şu diziyi ekleriz:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "motion", "text": "x: -210 y: 150 konumuna git"},
+            {"kind": "control", "text": "sürekli tekrarla"},
+            {"kind": "control", "text": "eğer ([duvarın rengi] rengine değiyor mu?) ise", "depth": 1},
+            {"kind": "motion", "text": "x: -210 y: 150 konumuna git", "depth": 2},
+            {"kind": "control", "text": "eğer ([Kapı] e değiyor mu?) ise", "depth": 1},
+            {"kind": "looks", "text": "2 saniye boyunca [Çıkışı buldum.] de", "depth": 2},
+            {"kind": "control", "text": "durdur [tümü]", "depth": 2}
+          ]
+        },
+        "Duvara değen kukla başa döner, kapıya ulaşan oyunu bitirir. Başlangıç noktasında duvar olmamasına dikkat et, yoksa kukla oraya geldiği anda yine duvara değmiş olur."
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Koşul", "meaning": "Cevabı doğru ya da yanlış olan soru."},
+    {"term": "Eğer değilse", "meaning": "Koşul doğruysa bir yolu, yanlışsa öteki yolu çalıştıran blok."},
+    {"term": "Karşılaştırma", "meaning": "İki değerin büyük, küçük ya da eşit olup olmadığını sorma."},
+    {
+      "term": "Mantık operatörü",
+      "meaning": "Koşulları birleştiren ya da tersine çeviren ve, veya, değil blokları."
+    },
+    {"term": "İç içe koşul", "meaning": "Bir koşul bloğunun içinde başka bir koşul bloğu bulunması."}
+  ],
+  "activity": {
+    "title": "Labirentten çıkış",
+    "duration": "40 dakika",
+    "materials": ["Scratch 3 kurulu bilgisayar", "kâğıt", "kalem"],
+    "steps": [
+      "Kâğıda basit bir labirent çiz. Sol üstte başlangıç, başka bir köşede kapı olsun.",
+      "Scratch'te `Dekorlar` sekmesinde labirenti çiz. Bütün duvarlar tek renk, yollar başka renk olsun.",
+      "Kuklanın boyutunu yüzde 20 ile 30 arasında seç, yollardan rahat geçsin. Geçen haftalardaki ok tuşu kodunu ekle.",
+      "Duvara değince başa dönme ve kapıya ulaşınca bitirme koşullarını yaz. Duvar rengini seçerken renk kutusundaki damlalıkla sahnedeki duvara tıkla.",
+      "Denetimi `sürekli tekrarla` dışına çıkar ve oyunu çalıştır. Ne değişti? Sonra geri koy.",
+      "Labirentine bir tuzak ekle: Kukla tuzağa değince `can` 1 azalsın ve kukla başa dönsün."
+    ]
+  },
+  "worksheet": [
+    "`eğer` ile `eğer değilse` bloğunu hangi durumlarda seçersin? Birer örnek ver.",
+    "\"Puan en az 50 ve süre bitmemiş\" koşulunu Scratch'teki gibi yaz.",
+    "Puanı 22 olan oyuncuya hem \"Harika\" hem \"İyi\" mesajı çıkıyor. Kodda ne yanlış olabilir?",
+    "Kapıya değince oyun bitmiyor. Koşul doğru yazılmış ama döngünün dışında. Ne olduğunu açıkla.",
+    "Okul çıkışında şemsiye alıp almama kararını eğer, değilse biçiminde yaz."
+  ],
+  "quiz": [
+    {
+      "question": "Bir oyunda oyuncu ya süresi bitince ya da canı tükenince kaybediyor. Hangi koşul doğrudur?",
+      "options": [
+        "(süre = 0) ve (can = 0)",
+        "(süre > 0) veya (can > 0)",
+        "(süre = 0) değil",
+        "(süre = 0) veya (can = 0)"
+      ],
+      "answer": 3,
+      "why": "Kaybetmek için iki durumdan birinin olması yeter. Bunu veya operatörü anlatır."
+    },
+    {
+      "question": "Bir kukla program boyunca duvara değince başa dönsün istiyorsun. Koşul bloğu nereye konur?",
+      "options": [
+        "Sürekli tekrarla bloğunun içine",
+        "Bayrak bloğunun hemen altına, tek başına",
+        "Başka bir projenin içine",
+        "Bekle bloğunun içine"
+      ],
+      "answer": 0,
+      "why": "Döngü dışında kalan koşul bir kez denetlenir. Oyun boyunca denetim için döngünün içinde olmalıdır."
+    },
+    {
+      "question": "Scratch'te puan tam sayı. \"Puan en az 20\" koşulu nasıl yazılır?",
+      "options": ["puan > 20", "puan < 20", "puan > 19", "puan = 20"],
+      "answer": 2,
+      "why": "En az 20 demek 20 ve üstüdür. Tam sayılarda bu, 19'dan büyük olmakla aynıdır."
+    },
+    {
+      "question": "Kodda şu var: eğer (puan > 9) ise \"İyi\" de, değilse \"Tekrar dene\" de. Puan 9 iken ne görünür?",
+      "options": ["İyi", "Tekrar dene", "Önce İyi, sonra Tekrar dene", "Mesaj görünmez"],
+      "answer": 1,
+      "why": "9, 9'dan büyük değildir. Koşul yanlış olduğu için değilse bölümü çalışır."
+    },
+    {
+      "question": "Eğer değilse bloğunda koşul doğru çıkarsa ne olur?",
+      "options": [
+        "Yalnızca değilse bölümü çalışır.",
+        "İki bölüm de sırayla çalışır.",
+        "Program baştan başlar.",
+        "Yalnızca birinci bölüm çalışır."
+      ],
+      "answer": 3,
+      "why": "Bu blokta iki yoldan biri seçilir. Koşul doğruysa değilse bölümü atlanır."
+    },
+    {
+      "question": "`([Işık] e değiyor mu?) değil` koşulu ne zaman doğrudur?",
+      "options": [
+        "Kukla ışığa değmediğinde",
+        "Kukla ışığa değdiğinde",
+        "Işık gizlendiğinde ve kukla durduğunda",
+        "Işık kenara geldiğinde"
+      ],
+      "answer": 0,
+      "why": "Değil operatörü cevabı tersine çevirir. Değiyor mu yanlışsa koşulun bütünü doğru olur."
+    }
+  ]
+}

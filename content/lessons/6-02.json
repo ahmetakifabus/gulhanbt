@@ -1,0 +1,111 @@
+{
+  "summary": "Bilgisayarların dünden bugüne nasıl değiştiğine bakıyoruz. Bu değişimdeki örüntülerden yola çıkarak gelecek için gerekçeli tahminler yapıyoruz.",
+  "goals": [
+    "Bilişim teknolojilerinin geçmişten bugüne nasıl değiştiğini örneklerle anlatırsın.",
+    "Değişimdeki örüntüleri bulup gelecek için gerekçeli bir tahmin yazarsın.",
+    "Bir teknolojinin topluma olası yararını ve zararını birlikte değerlendirirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Oda büyüklüğünden cebe",
+      "body": [
+        "Geleceği tahmin etmenin en iyi yolu geçmişe bakmaktır. Bilişim teknolojilerinin bazı durakları şunlardır:",
+        {
+          "table": {
+            "head": ["Dönem", "Ne oldu?"],
+            "rows": [
+              ["1840'lar", "Ada Lovelace, yapımı tamamlanmamış bir hesap makinesi için işlem adımları yazdı. Çoğu kişi onu ilk programcı sayar."],
+              ["1930'lar", "Alan Turing, adım adım komut izleyerek hesap yapan bir makine fikrini ortaya koydu."],
+              ["1940'lar", "İlk elektronik bilgisayarlar yapıldı. Koca bir odayı dolduruyorlardı."],
+              ["1970 ve 1980'ler", "Bilgisayarlar küçüldü, evlere ve okullara girmeye başladı."],
+              ["1990'lar", "Web sayfaları yayıldı. Türkiye internete 1993'te bağlandı."],
+              ["2000'lerin sonu", "Dokunmatik ekranlı akıllı telefonlar yaygınlaştı."]
+            ]
+          }
+        },
+        "Alan Turing, 1950'de “Makineler düşünebilir mi?” sorusunu da tartıştı. Bu soru bugün yapay zekâ konuşulurken hâlâ soruluyor."
+      ]
+    },
+    {
+      "heading": "Değişimin içindeki örüntüler",
+      "body": [
+        "**Örüntü**, tekrar eden düzendir. Zaman çizelgesine dikkatle bakınca aynı yönde giden değişimler görünür:",
+        {
+          "list": [
+            "**Küçülme:** Oda, masa, çanta, cep, bilek. Cihazlar giderek küçüldü.",
+            "**Bağlanma:** Önce tek başına çalışan bilgisayarlar vardı, şimdi saatler ve lambalar bile ağa bağlanıyor.",
+            "**Kolay kullanım:** Delikli kartlardan klavyeye, fareye, dokunmaya ve sesle komuta gelindi.",
+            "**Birleşme:** Kamera, harita, müzik çalar ve telefon tek cihazda toplandı."
+          ]
+        },
+        "Örüntü bir kural değildir. Bazı ürünler büyük umutla çıktı ama tutulmadı. Pahalı olması, kullanımının zor olması ya da insanların ona ihtiyaç duymaması bir teknolojiyi durdurabilir."
+      ]
+    },
+    {
+      "heading": "Gerekçeli tahmin yazma",
+      "body": [
+        "“Gelecekte robotlar her şeyi yapacak” bir tahmindir ama dayanağı yoktur. İyi bir tahmin üç parçadan oluşur:",
+        {
+          "steps": [
+            "**Kanıt:** Geçmişte ya da bugün ne görüyorsun?",
+            "**Tahmin:** Bu değişim sürerse ne olabilir?",
+            "**Koşul:** Tahminin gerçekleşmesi için ne gerekir, onu ne engelleyebilir?"
+          ]
+        },
+        "Örnek: Ekranlar inceldi ve bazıları katlanabiliyor (kanıt). İleride rulo yapılan bir ders defteri ekranı olabilir (tahmin). Ucuzlaması ve kolay kırılmaması gerekir (koşul).",
+        { "note": "Gelecek hakkında konuşurken “kesin olacak” yerine “olabilir” de. Kimse geleceği kesin bilemez." }
+      ]
+    },
+    {
+      "heading": "Topluma etkisini tartmak",
+      "body": [
+        "Yeni bir teknoloji herkesi aynı biçimde etkilemez. Bir işi kolaylaştırırken başka bir yerde sorun çıkarabilir.",
+        {
+          "table": {
+            "head": ["Olası gelişme", "Yararı ne olabilir?", "Sorunu ne olabilir?"],
+            "rows": [
+              ["Derslerde sanal gerçeklik", "Bir gezegenin yüzeyi incelenebilir", "Pahalı olduğu için her okula ulaşmayabilir"],
+              ["Ev işi yapan robotlar", "Yaşlılara ve engelli bireylere destek olur", "Bozulduğunda ya da yanıldığında zarar verebilir"],
+              ["Kendi kendine giden araçlar", "Araç kullanamayanlar kolay yolculuk yapar", "Şoförlerin işi değişir, kazada sorumluluk tartışılır"]
+            ]
+          }
+        },
+        "Değerlendirirken üç soru sor: Kimler yararlanır? Kimler zarar görebilir? Zararı azaltmak için ne yapılabilir?"
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Örüntü", "meaning": "Tekrar eden ya da aynı yönde ilerleyen düzen." },
+    { "term": "Çıkarım", "meaning": "Eldeki bilgilerden yola çıkarak ulaşılan sonuç." },
+    { "term": "Varsayım", "meaning": "Doğruluğu henüz kanıtlanmamış, deneme ya da tartışma için kabul edilen düşünce." },
+    { "term": "Otomasyon", "meaning": "Bir işin insan eli az değerek makineler ve programlarla yapılması." }
+  ],
+  "activity": {
+    "title": "2050'den bir ürün",
+    "duration": "40 dakika",
+    "materials": ["kâğıt", "renkli kalem", "isteğe bağlı olarak LibreOffice Impress"],
+    "steps": [
+      "Üç ya da dört kişilik gruplar kurun ve bir ürün seçin: telefon, okul çantası, ders kitabı, ev lambası, bisiklet.",
+      "Kâğıdı üç sütuna bölün: dün, bugün, 2050. İlk iki sütuna ürünün geçmişte ve bugün nasıl olduğunu yazın.",
+      "İki sütun arasındaki örüntüyü bir cümleyle söyleyin. Örneğin: küçüldü, ağa bağlandı, daha çok iş yapıyor.",
+      "Bu örüntüye dayanarak 2050 sütununa tahmininizi çizin. Ürününüz yaşlıların hayatını kolaylaştırsın ya da çevreyi korusun.",
+      "Altına kanıt, tahmin ve koşul cümlelerini, ardından bir yarar ve bir risk yazın.",
+      "Ürününüzü iki dakikada tanıtın. Dinleyen gruplar tahminin kanıtını yeterli bulup bulmadığını söylesin."
+    ]
+  },
+  "worksheet": [
+    "Bilgisayarların geçirdiği değişimden iki örüntü yaz. Her birine bir örnek ver.",
+    "Telefonların geleceği için kanıt, tahmin ve koşul içeren üç cümlelik bir çıkarım yaz.",
+    "Ders kitaplarının tamamen dijital olması kimlere yarar sağlar, kimleri zorlar? Açıkla.",
+    "Alan Turing ya da Ada Lovelace'ın bilişime katkısını kendi cümlenle anlat.",
+    "Büyüklerinden birinin çocukken kullandığı bir cihazı sor. Bugün o işi hangi cihaz yapıyor?"
+  ],
+  "quiz": [
+    { "question": "Bilgisayarların oda, masa, çanta ve cep büyüklüğüne inmesi hangi örüntüyü gösterir?", "options": ["Küçülme", "Pahalılaşma", "Yavaşlama", "Bağlantının kesilmesi"], "answer": 0, "why": "Her adımda cihazın kapladığı yer azalmıştır, bu küçülme örüntüsüdür." },
+    { "question": "Hangisi gerekçesi olan bir gelecek tahminidir?", "options": ["Gelecekte her şey çok farklı olacak.", "Bence robotlar yakında dünyayı kesin yönetecek, bunu herkes biliyor.", "Pillerin ömrü yıllar içinde uzadı, ileride saatler daha seyrek şarj edilebilir.", "Yeni telefonlar çok güzel olacak, bu yüzden herkes onları çok sevecek."], "answer": 2, "why": "Bu cümle bugünkü bir kanıta dayanır ve olasılık bildirir, diğerleri dayanak göstermez." },
+    { "question": "Alan Turing bilişim tarihinde neyle tanınır?", "options": ["Dokunmatik ekranlı telefonu üretmesiyle", "Komutları izleyerek hesap yapan makine fikriyle", "İlk sosyal medya sitesini kurmasıyla", "Kablosuz kulaklığı icat etmesiyle"], "answer": 1, "why": "Turing, adım adım komut izleyen bir hesap makinesi fikriyle bilgisayar biliminin temelini atanlardandır." },
+    { "question": "Büyük umutla çıkan bir cihaz neden yaygınlaşmayabilir?", "options": ["İnsanlar yeni bir ürünü asla kullanmadığı için", "Yeni cihazlar hiç satılmadığı için", "Bütün cihazlar bir yıl sonra yasaklandığı için", "Pahalı olduğu ya da ihtiyacı karşılamadığı için"], "answer": 3, "why": "Bir teknolojinin tutması için fiyatının, kullanımının ve yararının insanlara uygun olması gerekir." },
+    { "question": "Bir belediye sürücüsüz otobüs denemeyi düşünüyor. Topluma etkisini değerlendiren en uygun soru hangisidir?", "options": ["Otobüsün rengi ne olsun?", "Kimler yararlanır, kimler zarar görebilir?", "Otobüsün fotoğrafını kim çeksin?", "Koltukların deseni hangi mevsime uysun?"], "answer": 1, "why": "Toplumsal etki, teknolojinin farklı insanlara yararını ve zararını birlikte düşünmeyi gerektirir." },
+    { "question": "Harita, kamera ve müzik çaların tek telefonda toplanması hangi değişime örnektir?", "options": ["Birleşme", "Büyüme", "Bozulma", "Yavaşlama"], "answer": 0, "why": "Önceden ayrı cihazların yaptığı işler tek cihazda birleşmiştir." }
+  ]
+}

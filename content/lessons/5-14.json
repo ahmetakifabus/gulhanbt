@@ -1,0 +1,123 @@
+{
+  "summary": "Bir mesaj bilgisayardan bilgisayara nasıl gider? Ağın ne olduğunu, ağı oluşturan parçaları ve verinin paketlerle yolculuğunu öğreniyoruz.",
+  "goals": [
+    "Bilgisayar ağını kendi cümlenle tanımlar, ne işe yaradığını söylersin.",
+    "İstemci, sunucu, modem, yönlendirici ve ağ anahtarının görevlerini ayırırsın.",
+    "Bir dosyanın ağda paketlere bölünerek nasıl taşındığını anlatırsın."
+  ],
+  "sections": [
+    {
+      "heading": "Dumandan mesaja",
+      "body": [
+        "İnsanlar uzaktakine haber vermek için çok yol denedi. Dumanla işaret verdiler, mektup yazdılar, telgraf ve telefonla telden konuştular. Yöntem değişti, ihtiyaç aynı kaldı: **gönderen, alıcı, mesaj ve mesajın geçeceği yol**.",
+        {
+          "table": {
+            "head": ["Yöntem", "Mesajın yolu", "Sınırı"],
+            "rows": [
+              ["Duman", "Görüş alanı", "Gece ve siste iyi görünmez, az şey anlatır."],
+              ["Mektup", "Postacı ve taşıtlar", "Ulaşması günler sürebilir."],
+              ["Telgraf", "Elektrik telleri", "Kısa mesajlar kodlanarak gönderilir."],
+              ["Bilgisayar ağı", "Kablo ya da radyo dalgası", "Bağlantı koparsa mesaj gitmez."]
+            ]
+          }
+        },
+        "Balıkçı ağında düğümler iplerle birbirine bağlıdır. **Bilgisayar ağı** da buna benzer: Düğümler cihazlar, ipler bağlantılardır. En az iki cihazın veri paylaşmak için birbirine bağlanmasıyla bir ağ kurulur."
+      ]
+    },
+    {
+      "heading": "Ağ ne işe yarar?",
+      "body": [
+        {
+          "list": [
+            "**Dosya paylaşma:** Öğretmenin çalışma dosyasını bütün sınıfa tek seferde gönderir.",
+            "**Cihaz paylaşma:** Bir laboratuvardaki bütün bilgisayarlar aynı yazıcıyı kullanabilir.",
+            "**Haberleşme:** Mesaj, sesli arama ve görüntülü görüşme ağ üzerinden yapılır.",
+            "**İnternete çıkma:** Evdeki telefon, tablet ve televizyon tek bir internet bağlantısını paylaşır."
+          ]
+        },
+        "Ağ olmasaydı bir ödevi yazdırmak için onu USB bellekle yazıcının bağlı olduğu bilgisayara taşıman gerekirdi."
+      ]
+    },
+    {
+      "heading": "Ağın parçaları",
+      "body": [
+        "Ağdaki bilgisayarlar iki farklı rol üstlenir. Bir şey isteyen cihaza **istemci**, istenen dosyayı ya da sayfayı verene **sunucu** denir. EBA'da video açtığında senin bilgisayarın istemcidir. Videoyu gönderen bilgisayar sunucudur. Lokantadaki müşteri ile mutfak gibi düşünebilirsin.",
+        {
+          "table": {
+            "head": ["Parça", "Görevi"],
+            "rows": [
+              ["Ağ kartı", "Bilgisayarın ağa bağlanmasını sağlar. Kablolu olana Ethernet kartı denir."],
+              ["Ağ anahtarı (switch)", "Aynı ağdaki cihazları birbirine bağlar, veriyi doğru cihaza iletir."],
+              ["Yönlendirici (router)", "Farklı ağlar arasında verinin gideceği yolu seçer."],
+              ["Modem", "İnternet hattından gelen sinyali cihazların anlayacağı veriye çevirir."],
+              ["Erişim noktası", "Kablosuz cihazların ağa bağlanmasını sağlar."],
+              ["Ağ yazılımı", "Cihazların aynı kurallarla konuşmasını sağlar. Tarayıcı ve işletim sistemi buna yardım eder."]
+            ]
+          }
+        },
+        "Evde gördüğün tek kutu çoğu zaman modem, yönlendirici ve erişim noktasının üçünü birden yapar. Bu yüzden hepsine birden “modem” deriz. Okul gibi büyük yerlerde bu görevler ayrı cihazlara dağıtılabilir."
+      ]
+    },
+    {
+      "heading": "Veri paketlerle taşınır",
+      "body": [
+        "Büyük bir dosya ağdan tek parça hâlinde geçmez. **Paket** denen küçük parçalara bölünür. Bir yapbozu ayrı zarflarla postaya vermek gibidir.",
+        {
+          "steps": [
+            "Dosya paketlere bölünür. Her pakete sıra numarası ve alıcının adresi yazılır.",
+            "Paketler ağa çıkar. Yönlendiriciler her paketi adresine doğru iletir.",
+            "Paketler farklı yollardan gidebilir ve sırası karışabilir.",
+            "Eksik paket varsa alıcı onu yeniden ister.",
+            "Alıcı, paketleri numarasına göre dizip dosyayı tamamlar."
+          ]
+        },
+        "Canlı görüntülü konuşmada kaybolan paketi beklemeye zaman yoktur. Görüntünün bazen donması ya da kare kare olması bundan kaynaklanabilir.",
+        { "note": "Ağdaki her cihazın adrese ihtiyacı vardır. Bu sayısal adrese IP adresi denir. Kapı numarası olmayan eve mektup gitmez." }
+      ]
+    },
+    {
+      "heading": "Merak et, sor, doğrula",
+      "body": [
+        "Ağlar hakkında iyi bir soru, bir parçayı yerinden çıkarıp düşünmekle başlar: “Ağ anahtarı kapanırsa ne olur?”, “Sunucu kapalıysa sayfa neden açılmaz?”",
+        "Bulduğun cevabı hemen kabul etme. Ders kitabıyla karşılaştır, öğretmenine sor, mümkünse laboratuvarda gözle. İki kaynak farklı şey söylüyorsa hangisinin daha yeni ve daha açık anlatıldığına bak."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Bilgisayar ağı", "meaning": "Veri paylaşmak için birbirine bağlanmış en az iki cihaz." },
+    { "term": "İstemci", "meaning": "Ağda dosya, sayfa ya da hizmet isteyen cihaz." },
+    { "term": "Sunucu", "meaning": "İstemcilerin istediği dosya ve hizmetleri veren bilgisayar." },
+    { "term": "Yönlendirici (router)", "meaning": "Verinin ağlar arasında hangi yoldan gideceğini seçen cihaz." },
+    { "term": "Modem", "meaning": "İnternet hattının sinyali ile cihazların verisi arasında çeviri yapan cihaz." },
+    { "term": "Veri paketi", "meaning": "Ağda taşınmak için bölünmüş, numaralı ve adresli veri parçası." }
+  ],
+  "activity": {
+    "title": "Paket postası",
+    "duration": "30 dakika",
+    "materials": ["grup başına 8 küçük kâğıt", "kalem", "açık bir alan"],
+    "steps": [
+      "Sekiz kişilik gruplar kurun. Bir istemci, bir sunucu, dört yönlendirici ve iki gözlemci seçin.",
+      "İstemci, sunucuya bir şey istediğini yazsın. Örnek: “Bana bir atasözü gönder.”",
+      "Sunucu cevabı kelime kelime ayrı kâğıtlara yazsın. Her kâğıda sıra numarası ve alıcının adını eklesin.",
+      "Yönlendiriciler ayakta dağınık dursun. Sunucu her kâğıdı farklı bir yönlendiriciye versin, onlar da elden ele alıcıya ulaştırsın.",
+      "Öğretmen gizlice bir kâğıdı alsın. İstemci numaralara bakıp eksik paketi bulsun ve yeniden istesin.",
+      "İstemci kâğıtları dizip mesajı okusun. Gözlemciler paketlerin hangi sırayla geldiğini söylesin.",
+      "Oyunu numarasız kâğıtlarla bir daha deneyin. Numaranın neden gerektiğini gruptan biri açıklasın."
+    ]
+  },
+  "worksheet": [
+    "Bilgisayar ağını kendi cümlenle tanımla ve çevrenden iki ağ örneği ver.",
+    "Bir lokantayı ağa benzet. Müşteri, mutfak ve garson hangi ağ parçalarına karşılık gelir?",
+    "Laboratuvarda tek yazıcı var. Ağ olmasaydı herkes çıktısını nasıl alırdı?",
+    "Bir dosyanın beş paketinden dördüncüsü kayboldu. Alıcı bunu nasıl anlar, ne yapar?",
+    "Ağlar hakkında merak ettiğin iki soru yaz. Birinin cevabını hangi iki kaynakta arayacağını belirt."
+  ],
+  "quiz": [
+    { "question": "Bir öğrenci bilgisayarından EBA'da video açıyor. Videoyu gönderen bilgisayarın görevi nedir?", "options": ["İstemci", "Yazıcı", "Sunucu", "Ağ kartı"], "answer": 2, "why": "İsteyen cihaz istemci, isteneni veren bilgisayar sunucudur." },
+    { "question": "Ağda taşınan paketlerin üstünde neden sıra numarası bulunur?", "options": ["Alıcı doğru sırayla birleştirsin diye", "Paketler daha renkli görünsün diye", "Gönderenin yaşı bilinsin diye", "Dosyanın adı kısalsın diye"], "answer": 0, "why": "Paketler farklı yollardan ve karışık sırayla gelebilir. Numara, eksiği bulmaya da yarar." },
+    { "question": "Verinin farklı ağlar arasında hangi yoldan gideceğini seçen cihaz hangisidir?", "options": ["Hoparlör", "Web tarayıcısı", "Klavye", "Yönlendirici"], "answer": 3, "why": "Yönlendirici (router), paketin adresine bakar ve onu uygun yola gönderir." },
+    { "question": "Aşağıdakilerden hangisi bir bilgisayar ağı oluşturur?", "options": ["Masada kapalı duran iki tablet", "Veri paylaşan bağlı iki bilgisayar", "Fişe takılı tek bir masaüstü bilgisayar", "Aynı çantada taşınan üç USB bellek"], "answer": 1, "why": "Ağ için en az iki cihazın veri paylaşacak biçimde birbirine bağlanması gerekir." },
+    { "question": "On bilgisayarın aynı yazıcıdan çıktı alabilmesi ağın hangi yararına örnektir?", "options": ["Cihaz paylaşma", "Oyun oynama", "Ekran büyütme", "Pil tasarrufu"], "answer": 0, "why": "Ağ sayesinde tek bir cihaz, ağa bağlı birçok bilgisayar tarafından ortak kullanılır." },
+    { "question": "Alıcı 1, 2, 3 ve 5 numaralı paketleri aldı. Dosyanın tamamlanması için ne olmalıdır?", "options": ["Gelen bütün paketler silinmelidir.", "5 numaralı paket 4 sayılmalıdır.", "4 numaralı paket yeniden istenmelidir.", "Alıcı yeni bir ekran almalıdır."], "answer": 2, "why": "Numaralardan eksik olan paket anlaşılır ve yalnızca o paket yeniden istenir." }
+  ]
+}

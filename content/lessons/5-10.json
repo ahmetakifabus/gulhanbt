@@ -1,0 +1,124 @@
+{
+  "summary": "Kelime işlemciler yazıyı yalnızca yazmaz, düzenler ve biçimlendirir. LibreOffice Writer'ın penceresini tanıyor, ilk biçimlendirmelerimizi yapıyoruz.",
+  "goals": [
+    "Kelime işlemciyi daktilo ve düz metin düzenleyiciyle karşılaştırırsın.",
+    "Writer penceresinin bölümlerini tanır ve işine göre kullanırsın.",
+    "Yazı tipi, punto, hizalama ve satır aralığı ile bir metni okunur hâle getirirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Kalemden kelime işlemciye",
+      "body": [
+        "Elle yazılan mektupta bir cümleyi değiştirmek için çoğu zaman sayfayı baştan yazmak gerekirdi. Daktiloda harfler düzgündü, ama yanlış basılan harf kâğıtta iz bırakırdı. **Kelime işlemci**, yazıyı kâğıda dökmeden önce istediğin kadar düzeltmeni sağlayan programdır.",
+        {
+          "table": {
+            "head": ["Araç", "Güçlü yanı", "Zayıf yanı"],
+            "rows": [
+              ["Kalem ve kâğıt", "Elektrik istemez, kişiseldir.", "Düzeltmek ve çoğaltmak zordur."],
+              ["Metin düzenleyici", "Çok hafiftir, küçük dosya oluşturur.", "Kalın yazı, resim ve tablo eklenmez."],
+              ["Kelime işlemci", "Biçimlendirir, resim ve tablo ekler, yazdırır.", "Öğrenilecek menüsü çoktur."],
+              ["Çevrim içi belge", "Birkaç kişi aynı anda yazabilir.", "İnternet ve çoğunlukla hesap ister."]
+            ]
+          }
+        },
+        "Pardus'ta kelime işlemci olarak **LibreOffice Writer** bulunur, ücretsizdir. Microsoft Word gibi başka programlar da benzer mantıkla çalışır. Birini öğrenince ötekine alışman kolay olur."
+      ]
+    },
+    {
+      "heading": "Writer penceresini tanı",
+      "body": [
+        {
+          "table": {
+            "head": ["Bölüm", "Yeri", "Görevi"],
+            "rows": [
+              ["Menü çubuğu", "En üstte", "Dosya, Düzenle, Ekle, Biçim gibi başlıklarda bütün komutlar vardır."],
+              ["Araç çubukları", "Menünün altında", "Sık kullanılan komutların düğmeleri bulunur."],
+              ["Cetvel", "Sayfanın üstünde", "Kenar boşluklarını ve girintileri gösterir."],
+              ["Belge alanı", "Ortada", "Yazının yazıldığı sayfadır."],
+              ["Kenar çubuğu", "Sağda", "Seçili nesnenin özelliklerini gösterir."],
+              ["Durum çubuğu", "En altta", "Sayfa ve kelime sayısını gösterir."]
+            ]
+          }
+        },
+        "Yanıp sönen dik çizgiye **imleç** denir. Yazdığın harf imlecin olduğu yere gelir. Bir düğmenin ne yaptığını bilmiyorsan fareyi üstünde beklet, adı görünür."
+      ]
+    },
+    {
+      "heading": "Önce yaz, sonra biçimlendir",
+      "body": [
+        "Metni bitirmeden renk seçmeye dalarsan yazı yarım kalır. Önce düz yaz, sonra düzenle. Yazarken şu kurallara uy:",
+        {
+          "list": [
+            "Satır sonunda `Enter` tuşuna basma, program alt satıra kendisi geçer. `Enter` yeni paragraf başlatır.",
+            "Nokta ve virgülden önce boşluk bırakma, sonra bir boşluk bırak.",
+            "Tek bir büyük harf için `Shift` kullan. `Caps Lock` açık unutulursa bütün yazı büyür.",
+            "Altı kırmızı dalgalı çizilen kelimeye bak. Program onu sözlüğünde bulamamıştır. Bu her zaman yanlış olduğu anlamına gelmez, özel adlar da çizilebilir."
+          ]
+        },
+        "Bir şeyi biçimlendirmek için önce onu **seçmen** gerekir. Kelimeye çift tıklarsan kelime, `Ctrl` + `A` tuşlarına basarsan bütün belge seçilir."
+      ]
+    },
+    {
+      "heading": "Temel biçimlendirme",
+      "body": [
+        "**Biçimlendirme**, yazının içeriğini değiştirmeden görünüşünü değiştirmektir.",
+        {
+          "table": {
+            "head": ["Özellik", "Ne değiştirir?", "Öneri"],
+            "rows": [
+              ["Yazı tipi", "Harflerin şeklini", "Uzun metinde sade bir yazı tipi seç."],
+              ["Punto", "Harflerin büyüklüğünü", "Metin için 12, başlık için 16 iyi bir başlangıçtır."],
+              ["Kalın, eğik, altı çizili", "Vurguyu", "Yalnızca önemli kelimede kullan."],
+              ["Hizalama", "Yazının hangi kenara dayanacağını", "Başlık ortada, metin solda ya da iki yana yaslı."],
+              ["Satır aralığı", "Satırlar arasındaki boşluğu", "Sıkışık duruyorsa 1,5 yap."]
+            ]
+          }
+        },
+        "`Ctrl` + `B` seçili yazıyı kalın yapar. Aynı tuşlara yeniden basarsan eski hâline döner. Yazının her satırı farklı renkteyse vurgu diye bir şey kalmaz."
+      ]
+    },
+    {
+      "heading": "Kaydetme ve dosya türü",
+      "body": [
+        "Belgeyi ilk kez kaydederken klasörünü ve adını sen seçersin. Writer'ın kendi dosya türü `.odt`dir. Word belgeleri `.docx` uzantılıdır. `.rtf` birçok programda açılan daha basit bir türdür. `.pdf` ise görünüşü bozulmasın istediğin belgeler içindir, kolayca değiştirilemez.",
+        "Yazı yazmaya yardım eden yapay zekâ araçları da var. Yazım yanlışını göstermeleri işe yarar. Fakat senin yerine yazdıkları metin senin düşüncen değildir, içinde yanlış bilgi de olabilir."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Kelime işlemci", "meaning": "Yazı yazmayı, düzenlemeyi ve biçimlendirmeyi sağlayan program." },
+    { "term": "Biçimlendirme", "meaning": "Yazının içeriğini değiştirmeden görünüşünü düzenleme." },
+    { "term": "Punto", "meaning": "Harflerin büyüklüğünü gösteren ölçü." },
+    { "term": "Hizalama", "meaning": "Yazının sola, sağa, ortaya ya da iki yana yaslanması." },
+    { "term": "İmleç", "meaning": "Yazının nereye geleceğini gösteren yanıp sönen çizgi." }
+  ],
+  "activity": {
+    "title": "İstiklal Marşı'nı yaz ve biçimlendir",
+    "duration": "40 dakika",
+    "materials": ["bilgisayar", "LibreOffice Writer", "ders kitabındaki İstiklal Marşı metni"],
+    "steps": [
+      "Writer'ı aç. Boş belgeyi `Belgeler` klasörüne `istiklal-marsi.odt` adıyla kaydet.",
+      "Başlığı ve ilk iki kıtayı ders kitabına bakarak yaz. Bu bir şiir olduğu için her dizenin sonunda `Enter` kullan, kıtalar arasında bir boş satır bırak.",
+      "Yazdığını kitaptaki metinle dize dize karşılaştır. Düzeltme işaretlerini (â) ve noktalamayı kontrol et.",
+      "Bütün metni seç, sade bir yazı tipi ve 12 punto uygula.",
+      "Başlığı 16 punto, kalın ve ortalanmış yap. Satır aralığını 1,5 olarak ayarla.",
+      "En alta sağa hizalı olarak Mehmet Âkif Ersoy yaz.",
+      "`Ctrl` + `S` ile kaydet. Yanındaki arkadaşının belgesine bak, okunurluğu artıran bir seçimini ona söyle."
+    ]
+  },
+  "worksheet": [
+    "Daktilo ile kelime işlemci arasındaki iki farkı yaz.",
+    "Writer penceresini kabaca çiz. Menü çubuğu, araç çubuğu, belge alanı ve durum çubuğunu göster.",
+    "Bir arkadaşın her satırın sonunda `Enter` tuşuna basıyor. Düz bir yazıda bunun sakıncası nedir?",
+    "Sınıf duyurusu yazacaksın. Başlık ve metin için hangi punto, hizalama ve vurguyu seçersin?",
+    "Alışveriş listesi, okul gazetesi ve üç kişinin birlikte yazdığı bir rapor için hangi aracı kullanırsın? Nedenini yaz."
+  ],
+  "quiz": [
+    { "question": "Bir kelimeyi kalın yapmak için ilk olarak ne yapmalısın?", "options": ["Belgeyi yazdırmalısın.", "Kelimeyi seçmelisin.", "Kelimeyi silmelisin.", "Belgeyi kapatmalısın."], "answer": 1, "why": "Program, biçimlendirmeyi seçili metne uygular. Önce hangi kelime olduğunu göstermen gerekir." },
+    { "question": "Düz bir yazıda satır sonuna gelince ne yapmalısın?", "options": ["Yazmaya devam etmelisin.", "`Enter` tuşuna basmalısın.", "`Esc` tuşuna basmalısın.", "Yeni belge açmalısın."], "answer": 0, "why": "Kelime işlemci alt satıra kendisi geçer. `Enter` yalnızca yeni paragrafa başlarken gerekir." },
+    { "question": "Harflerin büyüklüğünü değiştiren ayar hangisidir?", "options": ["Hizalama", "Satır aralığı", "Kenar boşluğu", "Punto"], "answer": 3, "why": "Punto harf büyüklüğünün ölçüsüdür. Sayı arttıkça harf büyür." },
+    { "question": "Cümle içindeki noktalama hangisinde doğru yapılmıştır?", "options": ["Kalem ,defter ve silgi aldım.", "Kalem , defter ve silgi aldım .", "Kalem, defter ve silgi aldım.", "Kalem,defter ve silgi aldım ."], "answer": 2, "why": "Virgülden önce boşluk bırakılmaz, sonra bir boşluk bırakılır. Nokta da kelimeye bitişik yazılır." },
+    { "question": "Resim, tablo ve farklı yazı tipleri içeren bir okul gazetesi hazırlayacaksın. Hangi araç uygundur?", "options": ["Metin düzenleyici", "Hesap makinesi", "Kelime işlemci", "Müzik çalar"], "answer": 2, "why": "Kelime işlemci biçimlendirme yapar, resim ve tablo ekler. Basit metin düzenleyicide bunlar yoktur." },
+    { "question": "Belgende bir özel adın altı kırmızı dalgalı çizildi. Bu ne anlama gelir?", "options": ["Belgeye virüs bulaşmıştır.", "Kelime programın sözlüğünde yoktur.", "Kelime yazdırılamayacaktır.", "Belge kaydedilmeden kapanmıştır."], "answer": 1, "why": "Yazım denetimi, sözlüğünde bulamadığı kelimeyi işaretler. Kelimenin doğru olup olmadığına sen karar verirsin." }
+  ]
+}

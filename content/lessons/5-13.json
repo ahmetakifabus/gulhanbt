@@ -1,0 +1,137 @@
+{
+  "summary": "Konuyu araştırıp altı slaytlık bir sunum hazırlıyor, izinli görsel kullanıyor ve sınıfın önünde anlatıyoruz. İyi sunumun ölçütlerini de öğreniyoruz.",
+  "goals": [
+    "Bir konuyu giriş, gelişme ve sonuç akışına yerleştirirsin.",
+    "Slaytında kullandığın görselin iznine bakar, kaynakça hazırlarsın.",
+    "Slayttan okumadan anlatır, kendini ve arkadaşını ölçütlerle değerlendirirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Sunumun akışını kur",
+      "body": [
+        "Impress'i açmadan önce sunumunun tek cümlelik ana fikrini yaz. Örneğin: “Oyunu zamanında bırakmak için üç kolay yol var.” Slaytların tümü bu cümleye hizmet etmelidir.",
+        {
+          "table": {
+            "head": ["Slayt", "İçerik", "Süre"],
+            "rows": [
+              ["1", "Konu ve sunanlar", "15 saniye"],
+              ["2", "Dikkat çeken bir soru ya da kısa olay", "30 saniye"],
+              ["3", "Birinci bilgi", "45 saniye"],
+              ["4", "İkinci bilgi", "45 saniye"],
+              ["5", "Sonuç: izleyici ne yapabilir?", "30 saniye"],
+              ["6", "Kaynakça", "15 saniye"]
+            ]
+          }
+        },
+        "Toplam süre üç dakikadır. Altı kâğıda birer slayt çizersen sırayı değiştirmek, bilgisayarda değiştirmekten daha hızlı olur."
+      ]
+    },
+    {
+      "heading": "İzinli görsel ve kaynakça",
+      "body": [
+        "Bir görseli arama sonucunda görmek, onu kullanma izni vermez. Eser sahibi, neye izin verdiğini **lisans** ile bildirir.",
+        {
+          "table": {
+            "head": ["Gördüğün işaret", "Anlamı"],
+            "rows": [
+              ["Tüm hakları saklıdır", "İzin almadan kullanma."],
+              ["CC BY", "Eser sahibinin adını yazarak kullanabilirsin."],
+              ["CC BY-NC", "Adını yaz, para kazanmak için kullanma."],
+              ["Kamu malı", "Telif süresi dolmuş ya da hakkından vazgeçilmiş eser, serbestçe kullanılır."],
+              ["Hiçbir bilgi yok", "İzin var sayma, başka görsel ara."]
+            ]
+          }
+        },
+        "CC, Creative Commons adının kısaltmasıdır. Eser sahiplerinin kullandığı hazır lisans takımıdır.",
+        "Son slayta kaynakça koy. Her kaynak için şunları yaz: hazırlayan kişi ya da kurum, sayfanın adı, adresi ve baktığın tarih. Yapay zekâdan yararlandıysan bunu da ekle: “Kapak görseli yapay zekâ ile üretildi.”",
+        { "note": "Gerçek gibi görünen sahte fotoğraf ve videolar hazırlanabiliyor. Şaşırtıcı bir görseli sunuma koymadan önce başka güvenilir bir kaynakta da ara." }
+      ]
+    },
+    {
+      "heading": "Slaytları tamamla",
+      "body": [
+        {
+          "steps": [
+            "Tema seç ve altı slaytı başlıklarıyla oluştur.",
+            "Her slayta tek bir fikir koy, en çok dört beş kısa madde yaz.",
+            "Fikri açıklayan bir görsel, tablo ya da grafik ekle. Süs için resim koyma.",
+            "Söyleyeceklerini Notlar görünümüne yaz. İzleyici bunları slaytta görmez.",
+            "Yazım yanlışlarını düzelt ve gösteriyi baştan sona izle."
+          ]
+        },
+        "Dosyayı `.odp` olarak kaydet. Sunum yapacağın bilgisayarda farklı program olabilir, bu yüzden `.pptx` ve `.pdf` kopyası da al. `.pptx` düzenlenebilir ama yazılar kayabilir. `.pdf` bozulmaz ama canlandırma oynamaz."
+      ]
+    },
+    {
+      "heading": "Sınıfın önünde anlat",
+      "body": [
+        {
+          "list": [
+            "Sırtını izleyiciye dönme. Slayta kısa bir bakış yeter.",
+            "Slaytı satır satır okuma. Maddeyi gör, kendi cümlenle anlat.",
+            "Yeni slayta geçince bir iki saniye bekle, izleyici baksın.",
+            "En arkadaki arkadaşının duyacağı sesle ve acele etmeden konuş.",
+            "Bir kelimeyi unutursan dur, nefes al, notuna bak. İzleyici çoğu zaman fark etmez."
+          ]
+        },
+        "Heyecanlanmak doğaldır. En iyi ilacı provadır: Sunumu evde yüksek sesle iki kez anlat ve süreni ölç.",
+        "Soru gelince önce sonuna kadar dinle. Bilmiyorsan “Bunu araştırıp söyleyeyim” demek, uydurmaktan iyidir."
+      ]
+    },
+    {
+      "heading": "Ölçütlerle değerlendir",
+      "body": [
+        {
+          "table": {
+            "head": ["Ölçüt", "1 puan", "3 puan"],
+            "rows": [
+              ["İçerik", "Konu dağınık, bilgi eksik", "Ana fikir belli, bilgiler doğru"],
+              ["Tasarım", "Yazı küçük, slaytlar birbirinden farklı", "Yazı okunur, düzen tutarlı"],
+              ["Anlatım", "Slayttan okudu", "Kendi cümleleriyle anlattı"],
+              ["Süre", "Çok kısa ya da çok uzun", "Süreye uydu"],
+              ["Kaynak", "Kaynak yok", "Bilgi ve görsel kaynakları yazılı"]
+            ]
+          }
+        },
+        "Arkadaşına görüş verirken önce işe yarayan bir şeyi söyle, sonra tek bir öneri ver. “Yazı küçüktü” yerine “Üçüncü slaytta yazıyı büyütürsen arkadan da okunur” de."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Ana fikir", "meaning": "Sunum bitince izleyicinin aklında kalmasını istediğin tek cümle." },
+    { "term": "Lisans", "meaning": "Eser sahibinin, eserin nasıl kullanılabileceğini bildirdiği izin." },
+    { "term": "Creative Commons (CC)", "meaning": "Eser sahiplerinin paylaşım koşullarını gösteren hazır lisanslar." },
+    { "term": "Kamu malı", "meaning": "Telif koruması bulunmayan, serbestçe kullanılabilen eser." },
+    { "term": "Prova", "meaning": "Sunumu, izleyici karşısına çıkmadan önce baştan sona deneme." }
+  ],
+  "activity": {
+    "title": "Üç dakikalık sunum",
+    "duration": "60 dakika",
+    "materials": ["grup başına altı küçük kâğıt", "kalem", "bilgisayar", "LibreOffice Impress", "kronometre"],
+    "steps": [
+      "Üç kişilik gruplar kurun. Konu seçin: ekran bağımlılığı, güvenli şifre, çevre, bir bilim insanı ya da bir icat.",
+      "Ana fikrinizi tek cümleyle yazın. Altı kâğıda slaytları çizin ve sıralayın. Süre 10 dakika.",
+      "Görev paylaşın: içerik, tasarım, kaynak. Herkes en az iki slaytı anlatsın.",
+      "Sunumu 25 dakikada hazırlayın. Görselleri öğretmenin gösterdiği izinli kaynaklardan seçin.",
+      "Kaynakça slaytını doldurun, dosyayı `.odp` ve `.pdf` olarak kaydedin.",
+      "Yan grupla birer kez prova yapın. Kronometre tutun, süreyi aşarsanız kısaltın.",
+      "Sınıfa sunun. İzleyenler beş ölçütü 1 ile 3 arasında puanlasın.",
+      "Aldığınız önerilerden birini seçip sunumda düzeltin. Zaman yetmezse kalan gruplar sonraki derste sunsun."
+    ]
+  },
+  "worksheet": [
+    "“Su tasarrufu” konulu sunum için bir ana fikir cümlesi yaz.",
+    "Altı slaytlık bir akış planla. Her slayta tek satırlık içerik yaz.",
+    "CC BY işaretli bir fotoğrafı kullanırken ne yapmalısın? CC BY-NC ile farkı nedir?",
+    "Slayttan okuyan bir arkadaşına nazik ve işe yarar bir öneri cümlesi yaz.",
+    "Kullandığın bir internet sayfası için örnek kaynakça satırı hazırla."
+  ],
+  "quiz": [
+    { "question": "Bir görselin altında CC BY yazıyor. Sunumunda nasıl kullanabilirsin?", "options": ["Eser sahibinin adını yazarak", "Kendi adını yazarak", "Sahibinin adını silerek", "Yalnızca siyah beyaza çevirerek"], "answer": 0, "why": "BY, eser sahibinin adını belirtme koşuludur. Bu koşula uyan herkes görseli kullanabilir." },
+    { "question": "Arama sonucunda çıkan bir fotoğrafta izin bilgisi yok. En doğru davranış hangisidir?", "options": ["İzinli olduğunu düşünüp kullanmak", "Köşesindeki imzayı silip kullanmak", "Küçük boyutta kullanmak", "İzni belli başka bir görsel aramak"], "answer": 3, "why": "Bilgi olmaması izin olduğu anlamına gelmez. Lisansı açıkça yazan görsel güvenli seçimdir." },
+    { "question": "Sunum yaparken hangisi izleyicinin ilgisini korur?", "options": ["Slayttaki her satırı aynen okumak", "Maddeleri kendi sözleriyle açıklamak", "Bütün sunum boyunca ekrana dönmek", "Slaytları bir saniyede geçmek"], "answer": 1, "why": "İzleyici slaytı zaten okuyabilir. Senin açıklaman yazıda olmayan anlamı ekler." },
+    { "question": "Ana fikir cümlesi yazmak sunumda neyi kolaylaştırır?", "options": ["Dosyanın daha az yer tutmasını", "Yazıcının daha hızlı basmasını", "Gerekli slaytları seçmeyi", "Bilgisayarın daha çabuk açılmasını"], "answer": 2, "why": "Ana fikre katkısı olmayan slayt çıkarılabilir, böylece sunum dağılmaz." },
+    { "question": "Konuşurken hatırlamak istediğin uzun açıklamaları nereye yazmalısın?", "options": ["Slaytın ortasına", "Dosyanın adına", "Kaynakça slaytına", "Notlar görünümüne"], "answer": 3, "why": "Notlar anlatan kişiye yardım eder, izleyicinin gördüğü slaytı kalabalıklaştırmaz." },
+    { "question": "Arkadaşının sunumu için hangi görüş en yararlıdır?", "options": ["“Üçüncü slayttaki yazıyı büyütebilirsin.”", "“Hiç beğenmedim, baştan yap.”", "“Bence fena değildi, idare eder.”", "“Benim sunumum seninkinden daha iyiydi.”"], "answer": 0, "why": "Yararlı görüş neyin, nerede ve nasıl düzeltilebileceğini söyler." }
+  ]
+}

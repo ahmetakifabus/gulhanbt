@@ -1,0 +1,113 @@
+{
+  "summary": "Yapay zekâ araçlarını kullanırken bilgini nasıl korursun, cevabı nasıl denetlersin? Bilgi güvenliğinin üç bileşenini tanıyor, bir uygulamayı kontrol listesiyle inceliyoruz.",
+  "goals": [
+    "Gizlilik, bütünlük ve erişilebilirliği örneklerle ayırt edersin.",
+    "Yapay zekâ aracına yazacağın isteği kişisel bilgi içermeyecek biçimde düzenlersin.",
+    "Bir uygulamayı etik ve güvenlik açısından değerlendirip karar verirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Bilgi güvenliğinin üç ayağı",
+      "body": [
+        "Bir bilginin güvende olması yalnızca gizli kalması demek değildir. Üç koşul birlikte gerekir:",
+        {
+          "table": {
+            "head": ["Bileşen", "Anlamı", "Bozulursa ne olur?", "Koruyan önlem"],
+            "rows": [
+              ["Gizlilik", "Bilgiyi yalnızca izinli kişiler görür", "Karne notunu yabancılar okur", "Güçlü şifre, az bilgi paylaşma"],
+              ["Bütünlük", "Bilgi izinsiz değiştirilmez, doğru kalır", "Birisi notunu 85'ten 58'e çevirir", "Değiştirme yetkisini sınırlama, kayıt tutma"],
+              ["Erişilebilirlik", "İzinli kişi gerektiğinde bilgiye ulaşır", "Sistem çöker, notlar açılmaz", "Yedekleme, bakım"]
+            ]
+          }
+        },
+        "Aynı üçlü yapay zekâda da geçerlidir. Sohbetlerin sızarsa gizlilik, eğitim verisine bilerek yanlış örnek karıştırılırsa bütünlük, uygulama açılmazsa erişilebilirlik bozulur."
+      ]
+    },
+    {
+      "heading": "Yazmadan önce ayıkla",
+      "body": [
+        "Bir sohbet robotuna yazdığın metin, çoğu zaman internet üzerinden bir şirketin bilgisayarlarına gider ve orada saklanabilir. Bu yüzden yazdığını tahtaya yazıyormuş gibi düşün.",
+        {
+          "table": {
+            "head": ["Yazma", "Yerine şunu yaz"],
+            "rows": [
+              ["Ben Elif, Çınar Ortaokulu 5-B sınıfındayım. Bana kesirleri anlat.", "5. sınıf düzeyinde kesirleri örnekle anlat."],
+              ["Arkadaşım Kerem'e küstüm, numarası şu...", "Küs olduğum bir arkadaşıma özür mesajı için öneri ver."],
+              ["Evimiz Gül Sokak'ta, okula nasıl giderim?", "Yaya giderken nelere dikkat etmeliyim?"]
+            ]
+          }
+        },
+        "Şu bilgileri hiçbir yapay zekâ aracına verme: ad ve soyad, adres, okul adı, telefon, T.C. kimlik numarası, şifre, kendinin ya da başkasının fotoğrafı ve sesi.",
+        { "note": "Pek çok çevrim içi aracın yaş sınırı vardır ve bu sınır genellikle 13 ya da daha büyüktür. Böyle araçları tek başına açma, öğretmeninle birlikte kullan." }
+      ]
+    },
+    {
+      "heading": "Cevabı denetle, emeğini koru",
+      "body": [
+        "Yapay zekânın cevabını doğru kabul etmeden önce sına:",
+        {
+          "steps": [
+            "Cevaptaki tarih, sayı ve adları işaretle.",
+            "Bunları ders kitabından ya da güvenilir bir siteden kontrol et.",
+            "Kaynak gösterdiyse o kaynağın gerçekten var olduğuna bak.",
+            "Emin olamadığın bilgiyi kullanma, öğretmenine sor."
+          ]
+        },
+        "Ödevde sınır şudur: Konuyu anlamak için açıklama istemek yardımdır, ödevi ona yazdırıp kendi adını koymak kopyadır. Öğretmenin izin verdiyse nerede yararlandığını belirt. Örneğin ödevin sonuna “Başlık önerisi için yapay zekâ aracı kullandım, metni ben yazdım” diye not düş."
+      ]
+    },
+    {
+      "heading": "Bir uygulamayı incele",
+      "body": [
+        "Yeni bir uygulamayla karşılaşınca şu altı soruyu sor. Cevapları uygulamanın tanıtım sayfasında, izin ekranında ve gizlilik bölümünde ararız.",
+        {
+          "list": [
+            "Kim yapmış? Geliştiren belli mi?",
+            "Benim yaşım uygun mu?",
+            "Hangi izinleri istiyor? Bu izinler işi için gerekli mi?",
+            "Verilerimi saklıyor mu, silmenin yolu var mı?",
+            "Yapay zekâ kullandığını açıkça söylüyor mu?",
+            "Yanlış ya da rahatsız edici bir sonuç çıkarsa bildirebilir miyim?"
+          ]
+        },
+        "Örnek: Bir bitki tanıma uygulaması kamera izni istiyor. Bu, işi için gerekli. Aynı uygulama rehberine de ulaşmak istiyorsa bu gerekli değil. Kamera izni verilir, rehber izni verilmez. İzin reddedilince çalışmıyorsa başka bir uygulama aranır.",
+        "Seni korkutan ya da utandıran bir şeyle karşılaşırsan ekranı kapat ve güvendiğin bir yetişkine anlat. Bu senin suçun değildir."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Gizlilik", "meaning": "Bilgiyi yalnızca izin verilen kişilerin görebilmesi." },
+    { "term": "Bütünlük", "meaning": "Bilginin izinsiz değiştirilmemesi, doğru ve eksiksiz kalması." },
+    { "term": "Erişilebilirlik", "meaning": "İzinli kişinin gerektiğinde bilgiye ulaşabilmesi." },
+    { "term": "Uygulama izni", "meaning": "Bir uygulamanın kamera, konum ya da rehber gibi bölümlere ulaşmak için senden aldığı onay." },
+    { "term": "Doğrulama", "meaning": "Bir bilginin doğru olup olmadığını başka güvenilir kaynaklardan kontrol etme." }
+  ],
+  "activity": {
+    "title": "Uygulama müfettişleri",
+    "duration": "35 dakika",
+    "materials": ["LibreOffice Writer ya da büyük boy kâğıt", "kalem"],
+    "steps": [
+      "Üç kişilik gruplar kurun. Hayalî bir uygulama seçin: ödev yardımcısı, bitki tanıyıcı, ses değiştirici ya da spor koçu.",
+      "Uygulamanın dört izin isteği olsun. İkisi işiyle ilgili, ikisi gereksiz olsun. Uygulamayı ve isteklerini üç dört cümleyle yazın.",
+      "Yazınızı başka bir grupla değiştirin. Gelen uygulamayı altı soruyla inceleyin, bilgi verilmeyen sorulara “belirtilmemiş” yazın.",
+      "Gizlilik, bütünlük ve erişilebilirlik için birer risk ve birer önlem yazın.",
+      "Kararınızı verin: kullanılabilir, koşullu kullanılabilir ya da kullanılmamalı.",
+      "Sonucu tek sayfalık bir rapor ya da poster yapın ve uygulamayı yazan gruba sunun."
+    ]
+  },
+  "worksheet": [
+    "Gizlilik, bütünlük ve erişilebilirliğin her biri için okuldan birer örnek yaz.",
+    "Şu isteği kişisel bilgi kalmayacak biçimde yeniden yaz: “Ben Mert, Papatya Ortaokulu'ndayım, 0500 ile başlayan numaram var, bana doğum günü davetiyesi hazırla.”",
+    "Bir sohbet robotu sana bir tarih söyledi. Doğru olup olmadığını hangi adımlarla kontrol edersin?",
+    "Ödev yaparken yapay zekâdan yardım almakla ödevi ona yaptırmak arasındaki fark nedir? Birer örnek ver.",
+    "Bir çizim uygulaması mikrofon ve rehber izni istiyor. Altı sorudan hangileri burada işine yarar? Kararını yaz."
+  ],
+  "quiz": [
+    { "question": "Birisi, izni olmadan okul sistemindeki notu 85'ten 58'e değiştirdi. Bilgi güvenliğinin en çok hangi bileşeni bozulmuştur?", "options": ["Erişilebilirlik", "Taşınabilirlik", "Bütünlük", "Görünürlük"], "answer": 2, "why": "Bütünlük, bilginin izinsiz değiştirilmeden doğru kalmasıdır." },
+    { "question": "Sunucu bozulduğu için öğrenciler ders notlarına ulaşamıyor. Hangi bileşen zarar görmüştür?", "options": ["Erişilebilirlik", "Gizlilik", "Bütünlük", "Telif hakkı"], "answer": 0, "why": "İzinli kişiler gerektiğinde bilgiye ulaşamıyorsa erişilebilirlik bozulmuştur." },
+    { "question": "Bir sohbet robotuna yazılacak en güvenli istek hangisidir?", "options": ["Adım Ece, evimiz parkın karşısında, bana oyun öner.", "Şifremi unuttum, eskisi şuydu, yenisini öner.", "Arkadaşımın fotoğrafını gönderiyorum, yaşını tahmin et.", "11 yaşındaki çocuklar için evde oynanacak üç oyun öner."], "answer": 3, "why": "Bu istekte kimliğini, adresini, şifreni ya da başkasının görüntüsünü ele veren bir bilgi yoktur." },
+    { "question": "Yapay zekâ aracı bir buluşun tarihini kendinden emin bir dille yazdı. Bunu ödevde kullanmadan önce ne yapmalısın?", "options": ["Cümle düzgün yazıldıysa doğru kabul etmelisin.", "Güvenilir bir kaynaktan kontrol etmelisin.", "Aynı soruyu büyük harflerle yeniden yazmalısın.", "Tarihi silip yerine tahminini yazmalısın."], "answer": 1, "why": "Yapay zekâ yanlış bilgiyi de düzgün cümlelerle yazabilir, bu yüzden bilgi başka bir kaynaktan doğrulanır." },
+    { "question": "Bitki tanıma uygulaması hem kamera hem rehber izni istiyor. En uygun karar hangisidir?", "options": ["İkisine de izin vermek", "Kameraya izin verip rehbere vermemek", "Rehbere izin verip kameraya vermemek", "Rehberdeki kişileri tek tek yazmak"], "answer": 1, "why": "Bitkinin fotoğrafını çekmek için kamera gerekir, rehberdeki kişilerin bu işle ilgisi yoktur." },
+    { "question": "Öğretmen, yapay zekâdan başlık önerisi almaya izin verdi. Dürüst davranan öğrenci ne yapar?", "options": ["Başlığı kendi bulduğunu söyler.", "Ödevin tamamını araca yazdırır.", "Ödevin sonunda nerede yararlandığını yazar.", "Aracı kullandığını yalnızca arkadaşlarına anlatır."], "answer": 2, "why": "Nereden yardım alındığını belirtmek, açıklık ve dürüstlük gereğidir." }
+  ]
+}

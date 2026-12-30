@@ -1,0 +1,116 @@
+{
+  "summary": "Yazdığımız algoritmayı şekillere ve oklara dönüştürüyoruz. Akış şeması, kararların ve tekrarların nereye gittiğini bir bakışta gösterir.",
+  "goals": [
+    "Akış şemasındaki şekillerin ne anlama geldiğini söylersin.",
+    "Yazılı bir algoritmayı akış şemasına çevirirsin.",
+    "Bir akış şemasını okuyup verilen durumda hangi yoldan gidileceğini bulursun."
+  ],
+  "sections": [
+    {
+      "heading": "Şekillerin dili",
+      "body": [
+        "**Akış şeması**, algoritmanın şekiller ve oklarla çizilmiş hâlidir. Şekiller herkes için aynı anlama gelir, böylece şemayı okuyan kişi hangi adımın ne iş yaptığını yazıyı okumadan da sezer.",
+        {
+          "table": {
+            "head": ["Şekil", "Anlamı", "Örnek"],
+            "rows": [
+              ["Oval", "Başlangıç ve bitiş", "Başla, Bitir"],
+              ["Paralelkenar", "Bilgi alma ya da sonucu gösterme", "Boyu öğren, Çevreyi yaz"],
+              ["Dikdörtgen", "İşlem", "Kenarları topla"],
+              ["Eşkenar dörtgen", "Karar, cevabı evet ya da hayır olan soru", "Toprak kuru mu?"],
+              ["Ok", "Bir sonraki adımın yönü", "Yukarıdan aşağıya giden ok"]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Sıralı bir şema",
+      "body": [
+        "Bahçenin çevresini bulan algoritmayı hatırla. Karar ve tekrar içermediği için şeması tek bir çizgi gibi iner:",
+        {
+          "flow": [
+            { "shape": "start", "text": "Başla" },
+            { "shape": "input", "text": "Uzun ve kısa kenarı öğren" },
+            { "shape": "process", "text": "Kenarları topla" },
+            { "shape": "process", "text": "Toplamı 2 ile çarp" },
+            { "shape": "input", "text": "Çevreyi yaz" },
+            { "shape": "end", "text": "Bitir" }
+          ]
+        },
+        "Kenarları öğrenmek de sonucu yazmak da paralelkenarla gösterilir. İlkinde bilgi içeri girer, ikincisinde dışarı çıkar."
+      ]
+    },
+    {
+      "heading": "Kararlı ve tekrarlı bir şema",
+      "body": [
+        "Saksı sulama algoritmasında iki soru vardı. Her soru bir eşkenar dörtgen olur ve ondan iki yol çıkar:",
+        {
+          "flow": [
+            { "shape": "start", "text": "Başla" },
+            { "shape": "process", "text": "Sulama kabını doldur" },
+            { "shape": "process", "text": "Bakılmamış bir saksının önüne git" },
+            { "shape": "decision", "text": "Toprak kuru mu?", "yes": "“Su ver” adımına geç.", "no": "“Bakılmamış saksı kaldı mı?” sorusuna geç." },
+            { "shape": "process", "text": "Su ver" },
+            { "shape": "decision", "text": "Bakılmamış saksı kaldı mı?", "yes": "“Bakılmamış bir saksının önüne git” adımına dön.", "no": "“Kabı yerine koy” adımına geç." },
+            { "shape": "process", "text": "Kabı yerine koy" },
+            { "shape": "end", "text": "Bitir" }
+          ]
+        },
+        "Kâğıda çizerken birinci sorunun “Hayır” oku “Su ver” kutusunun yanından dolaşır. İkinci sorunun “Evet” oku ise yukarı döner. Yukarı dönen ok, şemada **tekrar** olduğunu gösterir.",
+        "Şemayı üç saksıyla okuyalım: birincisi kuru, ikincisi nemli, üçüncüsü kuru. Parmağını şemada gezdir. “Su ver” kutusuna kaç kez uğradın? Cevap ikidir."
+      ]
+    },
+    {
+      "heading": "Çizerken nelere dikkat etmeli?",
+      "body": [
+        {
+          "list": [
+            "Bir tane başlangıç olsun, her yol sonunda bitişe ulaşsın.",
+            "Her şekli bir okla bağla. Oku olmayan kutuya kimse uğramaz.",
+            "Karardan çıkan iki okun üstüne “Evet” ve “Hayır” yaz.",
+            "Kutuların içine kısa yaz: “Kenarları topla” yeter.",
+            "Şemayı yukarıdan aşağıya çiz, okların birbirini kesmesinden kaçın."
+          ]
+        },
+        "Bilgisayarda çizmek için LibreOffice Draw kullanabilirsin. Çizim araçlarında akış şeması şekilleri de bulunur. Şekle çift tıklayınca içine yazı yazılır. Şekilleri bağlayıcı çizgiyle bağlarsan kutuyu taşıdığında çizgi de onunla gelir.",
+        { "note": "Şemayı bitirince okumayı bir arkadaşına bırak. Sana soru sormadan sona ulaşabiliyorsa şeman açıktır." }
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Akış şeması", "meaning": "Bir algoritmanın adımlarını şekiller ve oklarla gösteren çizim." },
+    { "term": "Karar şekli", "meaning": "İçinde evet ya da hayır sorusu bulunan ve iki çıkışı olan eşkenar dörtgen." },
+    { "term": "İşlem şekli", "meaning": "Yapılan bir işi gösteren dikdörtgen." },
+    { "term": "Bağlayıcı", "meaning": "İki şekli birbirine bağlayan ve şekille birlikte hareket eden çizgi." }
+  ],
+  "activity": {
+    "title": "Şemaya dök, arkadaşına okut",
+    "duration": "40 dakika",
+    "materials": ["kâğıt", "kalem", "LibreOffice Draw"],
+    "steps": [
+      "Üç kişilik gruplar kurun ve bir algoritma seçin: karşıdan karşıya geçme, telefonu şarj etme ya da geçen hafta yazdığınız okul problemi.",
+      "Adımları önce listeleyin. En az bir karar bulunsun. Örneğin: Araç geliyor mu?",
+      "Her adımın yanına şeklini yazın: oval, paralelkenar, dikdörtgen ya da eşkenar dörtgen.",
+      "Kâğıda taslak çizin. Kararlardan çıkan okların üstüne “Evet” ve “Hayır” yazın.",
+      "Taslağı LibreOffice Draw'da çizin ve grup adınızla kaydedin.",
+      "Yanınızdaki grupla yer değiştirin. Onların şemasını parmağınızla izleyin: Her yol bitişe ulaşıyor mu? Kararların iki çıkışı var mı?",
+      "Bulduğunuz eksikleri nazikçe söyleyin, kendi şemanızı gelen öneriye göre düzeltin."
+    ]
+  },
+  "worksheet": [
+    "Dört temel şekli çiz ve altlarına anlamlarını yaz.",
+    "İki sayıyı alıp toplamını yazan algoritmanın akış şemasını çiz.",
+    "“Hava soğuksa montunu giy, sonra dışarı çık” cümlesinin akış şemasını çiz. “Hayır” oku nereye gider?",
+    "Saksı şemasını dört saksıyla izle: nemli, kuru, kuru, nemli. “Su ver” adımına kaç kez uğrarsın?",
+    "Bir şemada karar şeklinden yalnızca “Evet” oku çıkıyor. Sorunun ne olduğunu ve nasıl düzeltileceğini yaz."
+  ],
+  "quiz": [
+    { "question": "Akış şemasında “Toprak kuru mu?” sorusu hangi şekille gösterilir?", "options": ["Oval", "Dikdörtgen", "Paralelkenar", "Eşkenar dörtgen"], "answer": 3, "why": "Cevabı evet ya da hayır olan sorular karar şekliyle, yani eşkenar dörtgenle gösterilir." },
+    { "question": "Akış şemasında bir okun yukarıdaki eski bir adıma dönmesi neyi gösterir?", "options": ["Tekrar olduğunu", "Şemanın bittiğini", "Yeni bilgi alındığını", "Şemada iki başlangıç olduğunu"], "answer": 0, "why": "Ok önceki bir adıma dönüyorsa o adımlar yeniden yapılır, bu da tekrardır." },
+    { "question": "“Uzunluk ve genişliği öğren” adımı için uygun şekil hangisidir?", "options": ["Eşkenar dörtgen", "Paralelkenar", "Oval", "Dikdörtgen"], "answer": 1, "why": "Bilgi alma ve sonucu gösterme adımları paralelkenarla çizilir." },
+    { "question": "Bir karar şeklinden kaç yol çıkar?", "options": ["Yol çıkmaz", "Bir", "İki", "Beş"], "answer": 2, "why": "Sorunun cevabı evet ya da hayır olduğu için her cevaba bir yol gerekir." },
+    { "question": "Şema şöyle: “Hava soğuk mu?” Evet ise “Mont giy”, sonra “Dışarı çık”. Hayır ise doğrudan “Dışarı çık”. Hava sıcaksa ne yapılır?", "options": ["Mont giyilir, dışarı çıkılmaz.", "Mont giyilmeden dışarı çıkılır.", "Mont giyilip dışarı çıkılır.", "Soru yeniden sorulur."], "answer": 1, "why": "Hava soğuk değilse “Hayır” yolu izlenir ve bu yol “Mont giy” adımını atlar." },
+    { "question": "Şemada hiçbir okun gitmediği bir kutu var. Bu kutu için ne söylenir?", "options": ["Hep ilk sırada yapılır.", "Şemanın bitişidir.", "O adım hiç uygulanmaz.", "O adım iki kez uygulanır."], "answer": 2, "why": "Akış okları izler. Okun ulaşmadığı kutuya sıra gelmez." }
+  ]
+}

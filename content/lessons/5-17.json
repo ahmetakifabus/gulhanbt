@@ -1,0 +1,114 @@
+{
+  "summary": "Kimse görmese de doğru olanı yapmak etik davranmaktır. Bilişim etiğinin ilkelerini gerçek hayattan durumlarla yorumluyoruz.",
+  "goals": [
+    "Etik ve bilişim etiği kavramlarını örnekle açıklarsın.",
+    "Bilişim etiği ilkelerini günlük bir duruma uygularsın.",
+    "Siber zorbalık karşısında ne yapılacağını ve kimden yardım isteneceğini söylersin."
+  ],
+  "sections": [
+    {
+      "heading": "Etik ne demek?",
+      "body": [
+        "Bakkal sana fazla para üstü verdi ve fark etmedi. Kimse görmüyor. Parayı geri verir misin? **Etik**, neyin doğru, neyin yanlış olduğunu düşünmek ve buna göre davranmaktır.",
+        "Aynı sorular bilgisayar başında da karşına çıkar. Arkadaşının hesabı açık kalmış, okuyabilirsin. İnternetteki bir yazıyı ödevine koysan belki kimse anlamaz. Bilişim teknolojilerini kullanırken uyulması gereken doğruluk kurallarına **bilişim etiği** denir.",
+        "Yasalar ile etik her zaman aynı şey değildir. Bir arkadaşını oyun grubundan küçük düşürerek atmak belki yasaya girmez, ama etik değildir. Bazı davranışlar ise hem etik dışıdır hem de suçtur. Başkasının hesabını ele geçirmek buna örnektir."
+      ]
+    },
+    {
+      "heading": "Bilişim etiğinin ilkeleri",
+      "body": [
+        {
+          "table": {
+            "head": ["İlke", "Uygun davranış", "Aykırı davranış"],
+            "rows": [
+              ["Zarar verme", "Tartışırken kibar yazarsın.", "Birine hakaret eden yorum yazarsın."],
+              ["Mahremiyete saygı", "Fotoğrafı paylaşmadan önce izin istersin.", "Arkadaşının özel mesajını herkese gösterirsin."],
+              ["Emeğe saygı", "Alıntının kaynağını yazarsın.", "Başkasının resmine kendi adını koyarsın."],
+              ["Dürüstlük", "Haberi doğrulamadan yaymazsın.", "Sahte bir görseli gerçekmiş gibi gönderirsin."],
+              ["Yasal kullanım", "Ücretsiz ya da lisanslı program kullanırsın.", "Ücretli programın izinsiz kopyasını kurarsın."],
+              ["Ortak kaynağı koruma", "Laboratuvar bilgisayarını bulduğun gibi bırakırsın.", "Sıradaki öğrenci için ayarları bozarsın."]
+            ]
+          }
+        },
+        "Bilişim etiği **erişilebilirliği** de önemser. Hazırladığın sunumu görme güçlüğü olan bir arkadaşının da okuyabilmesi için yazıyı büyük, zemini sade tutman buna örnektir."
+      ]
+    },
+    {
+      "heading": "Karar verirken dört soru",
+      "body": [
+        "Bir davranışın doğru olup olmadığından emin değilsen kendine şunları sor:",
+        {
+          "steps": [
+            "Bu davranış birine zarar verir mi?",
+            "İlgili kişiden izin aldım mı?",
+            "Bana yapılsa ne hissederdim?",
+            "Bunu öğretmenimin ve ailemin önünde yapar mıydım?"
+          ]
+        },
+        "Örnek: Teneffüste düşen arkadaşının videosunu çektin, çok komik. Gruba atacaksın. Birinci soru: Utanır, zarar görür. İkinci soru: İzin almadın. Burada durman yeterlidir. Doğru davranış, videoyu silmek ve arkadaşına iyi olup olmadığını sormaktır.",
+        "Ödevini yapay zekâya yazdırıp kendi yazın gibi vermek de dürüstlük ilkesine uymaz. Anlamadığın bir konuyu açıklatmak ise farklıdır. Yine de öğretmenine nasıl yararlandığını söylemelisin."
+      ]
+    },
+    {
+      "heading": "Siber zorbalık",
+      "body": [
+        "**Siber zorbalık**, birine dijital ortamda bilerek ve çoğunlukla tekrar tekrar zarar vermektir. Alay eden mesajlar, dışlama, sahte hesap açma, izinsiz fotoğraf yayma bunun örnekleridir. Ekranın arkasında olmak, karşıdaki kişinin üzüntüsünü gerçek olmaktan çıkarmaz.",
+        {
+          "table": {
+            "head": ["Kimsin?", "Ne yapmalısın?"],
+            "rows": [
+              ["Zorbalığa uğrayan", "Cevap yazma. Mesajları sakla, kişiyi engelle, bir yetişkine anlat."],
+              ["Gören", "Gülme, beğenme, yayma. Arkadaşına yanında olduğunu söyle, bir yetişkine haber ver."],
+              ["Hata yapan", "Paylaşımı sil, özür dile, bir daha yapmamak için yardım iste."]
+            ]
+          }
+        },
+        "Yardım alabileceğin kişiler ailen, öğretmenin ve okulun rehberlik servisidir. Zararlı içerikler, bir yetişkinle birlikte Bilgi Teknolojileri ve İletişim Kurumunun (BTK) Bilgi İhbar Merkezine de bildirilebilir.",
+        { "note": "Zorbalığa uğramak senin suçun değildir. Yardım istemek de zayıflık değildir." }
+      ]
+    },
+    {
+      "heading": "Neden önemli?",
+      "body": [
+        "Etik kurallar olmasaydı kimse internete güvenle bir şey koyamazdı. Fotoğrafının çalınacağını, yazının sahiplenileceğini bilsen paylaşmaktan vazgeçerdin. Kurallara uymak hem başkasını hem seni korur.",
+        "İki tür zararı ayırt etmek de işe yarar. Alay edilmek, korkutulmak gibi zararlar kişinin **esenliğini** etkiler. Hesabın çalınması, bilgilerin kopyalanması ise **bilgi güvenliğini** etkiler. Bir olayda ikisi birden de yaşanabilir."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Etik", "meaning": "Doğru ve yanlış davranış üzerine düşünme ve buna göre davranma." },
+    { "term": "Bilişim etiği", "meaning": "Bilişim teknolojilerini kullanırken uyulması gereken doğru davranış ilkeleri." },
+    { "term": "Siber zorbalık", "meaning": "Birine dijital ortamda bilerek ve çoğunlukla tekrar tekrar zarar verme." },
+    { "term": "Mahremiyet", "meaning": "Kişinin özel yaşamının ve bilgilerinin izinsiz paylaşılmaması hakkı." },
+    { "term": "Erişilebilirlik", "meaning": "Bir içeriğin ya da aracın farklı ihtiyaçları olan herkesçe kullanılabilmesi." }
+  ],
+  "activity": {
+    "title": "Durum kartları",
+    "duration": "40 dakika",
+    "materials": ["grup başına 4 kâğıt", "kalem"],
+    "steps": [
+      "Dörder kişilik gruplar kurun. Her kâğıda okulda ya da internette geçebilecek bir durum yazın. Gerçek kişi adı kullanmayın.",
+      "Kartların ikisi etiğe uygun, ikisi aykırı olsun. Örnek: “Deniz, laboratuvarda açık kalan bir e-posta hesabını kapattı.”",
+      "Kartları yan grupla değiştirin.",
+      "Gelen her kart için dört karar sorusunu cevaplayın. Hangi ilkeyle ilgili olduğunu kartın arkasına yazın.",
+      "Aykırı bir durumu seçip bir dakikalık canlandırma hazırlayın. Sahne sorunu göstersin, ama yarıda kesilsin.",
+      "Sınıfa oynayın. İzleyenler doğru devamı önersin, siz de öneriye göre sahneyi tamamlayın.",
+      "Sınıfça “Laboratuvarımızın beş etik ilkesi” listesini yazıp duvara asın."
+    ]
+  },
+  "worksheet": [
+    "Bilişim etiğini kendi cümlenle tanımla.",
+    "Bir arkadaşının oyun hesabı okul bilgisayarında açık kalmış. Dört karar sorusunu bu duruma uygula.",
+    "Emeğe saygı ilkesine uygun ve aykırı birer davranış yaz.",
+    "Sınıf grubunda bir öğrenciyle alay ediliyor, sen yalnızca okuyorsun. Ne yapabilirsin?",
+    "Etik ilkelere hiç kimsenin uymadığı bir internet nasıl olurdu? Üç cümleyle anlat."
+  ],
+  "quiz": [
+    { "question": "Okul bilgisayarında bir arkadaşının e-posta hesabı açık kalmış. Etik davranış hangisidir?", "options": ["Mesajlarına kısaca göz atmak", "Onun adına komik bir mesaj yazmak", "Hesaptan çıkış yapıp ona haber vermek", "Şifresini değiştirip kendisine söylememek"], "answer": 2, "why": "Mahremiyete saygı, imkânın olsa bile başkasının özel bilgilerine bakmamaktır." },
+    { "question": "Sınıf grubunda bir öğrenciyle sürekli alay ediliyor. Bunu gören biri için en doğru davranış hangisidir?", "options": ["Bir yetişkine haber verip arkadaşına destek olmak", "Gruptakiler kızmasın diye mesajları beğenmek", "Ekran görüntüsünü başka gruplarda yaymak", "Alay edenlere aynı sözlerle karşılık vermek"], "answer": 0, "why": "Destek ve yetişkin yardımı zorbalığı durdurur. Beğenmek ve yaymak zararı büyütür." },
+    { "question": "Mina, başkasının çizdiği resme kendi adını yazıp yarışmaya gönderdi. Hangi ilkeye aykırı davrandı?", "options": ["Hızlı çalışma", "Emeğe saygı", "Ekran süresi", "Dosya düzeni"], "answer": 1, "why": "Bir eseri üreten kişinin emeği, adı gizlenerek sahiplenilemez." },
+    { "question": "Hangisi hem etik dışı hem de suç sayılan bir davranıştır?", "options": ["Kaynak yazarak alıntı yapmak", "Ücretsiz bir program kullanmak", "Mesaja geç cevap vermek", "Birinin hesabını ele geçirmek"], "answer": 3, "why": "Başkasının hesabına izinsiz girmek kişiye zarar verir ve yasalarca da yasaklanmıştır." },
+    { "question": "Ege ödevini tümüyle yapay zekâya yazdırdı ve “Ben yazdım” dedi. Buradaki sorun nedir?", "options": ["Ödevin bilgisayarda yazılmış olması", "Öğretmene doğruyu söylememesi", "Ödevin zamanında verilmesi", "Yazının uzun olması"], "answer": 1, "why": "Başka bir aracın yazdığını kendi emeği gibi göstermek dürüstlük ilkesine uymaz." },
+    { "question": "Bir arkadaşının komik bir fotoğrafını paylaşmak istiyorsun. Önce ne yapmalısın?", "options": ["Fotoğrafa filtre eklemelisin.", "Kaç beğeni alacağını düşünmelisin.", "Fotoğrafı yalnızca gece paylaşmalısın.", "Arkadaşından izin almalısın."], "answer": 3, "why": "Fotoğraftaki kişinin görüntüsü ona aittir. İzin vermiyorsa paylaşılmaz." }
+  ]
+}

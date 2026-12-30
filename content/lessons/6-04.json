@@ -1,0 +1,139 @@
+{
+  "summary": "Bir soru için veri topluyor, hatalı kayıtları ayıklıyoruz. Sonra LibreOffice Calc'ta formül yazıp sonucu grafikle gösteriyoruz.",
+  "goals": [
+    "Veri toplama planı hazırlar, topladığın veriyi temizlersin.",
+    "Toplam, ortalama, en büyük ve en küçük değeri formülle bulursun.",
+    "Verine uygun grafik türünü seçer, grafikten sonuç çıkarırsın."
+  ],
+  "sections": [
+    {
+      "heading": "Veri toplama planı",
+      "body": [
+        "Planı olmayan veri çabuk karışır. Toplamaya başlamadan önce dört soruyu cevapla:",
+        {
+          "steps": [
+            "**Neyi öğrenmek istiyorum?** Örnek: Hafta içi en çok suyu hangi gün içiyorum?",
+            "**Veriyi nasıl elde edeceğim?** Anket, gözlem, ölçme ya da güvenilir bir kaynaktan alma.",
+            "**Ne zaman ve ne kadar toplayacağım?** Örnek: Beş gün, her akşam bir kez.",
+            "**Nasıl kaydedeceğim?** Hangi sütunlar olacak, birim ne olacak?"
+          ]
+        },
+        "Anket yapıyorsan ad, telefon ve adres sorma. Sorunun cevabı için gerekmeyen bilgiyi toplamak hem gereksizdir hem de insanların gizliliğine zarar verir. Veriyi bir siteden aldıysan sitenin adını tablonun altına yaz."
+      ]
+    },
+    {
+      "heading": "Veriyi kullanıma hazırlama",
+      "body": [
+        "Toplanan veride yazım farkları, boşluklar ve imkânsız değerler bulunabilir. Hesaba geçmeden önce bunları düzeltmeye **veri temizleme** denir.",
+        {
+          "table": {
+            "head": ["Sorun", "Örnek", "Çözüm"],
+            "rows": [
+              ["Farklı yazım", "elma, Elma, ELMA", "Hepsini aynı biçimde yaz"],
+              ["Birimle yazılmış sayı", "6 bardak", "Hücreye yalnız 6 yaz"],
+              ["İmkânsız değer", "Bir günde 700 bardak su", "Kaynağına sor, bilinmiyorsa çıkar ve not al"],
+              ["Boş hücre", "Salı günü kaydedilmemiş", "Uydurma, boş bırak ve açıkla"]
+            ]
+          }
+        },
+        { "note": "Boş hücreye sıfır yazmak masum görünür ama ortalamayı düşürür. Sıfır “hiç içmedim”, boş hücre “bilmiyorum” demektir." }
+      ]
+    },
+    {
+      "heading": "Formül ve işlev yazma",
+      "body": [
+        "Her formül `=` işaretiyle başlar. Eşittir koymazsan Calc yazdığını düz metin sayar. Aşağıdaki tabloda günler `A2:A6`, içilen su `B2:B6` aralığındadır.",
+        {
+          "table": {
+            "head": ["Satır", "A (Gün)", "B (Su, bardak)"],
+            "rows": [
+              ["2", "Pazartesi", "5"],
+              ["3", "Salı", "6"],
+              ["4", "Çarşamba", "4"],
+              ["5", "Perşembe", "7"],
+              ["6", "Cuma", "8"]
+            ]
+          }
+        },
+        {
+          "table": {
+            "head": ["Formül", "Ne yapar?", "Sonuç"],
+            "rows": [
+              ["`=B2+B3`", "İki hücreyi toplar", "11"],
+              ["`=TOPLA(B2:B6)`", "Aralıktaki bütün sayıları toplar", "30"],
+              ["`=ORTALAMA(B2:B6)`", "Ortalamayı bulur", "6"],
+              ["`=MAK(B2:B6)`", "En büyük değeri bulur", "8"],
+              ["`=MİN(B2:B6)`", "En küçük değeri bulur", "4"]
+            ]
+          }
+        },
+        "Program İngilizce işlev adlarıyla çalışıyorsa aynı işlevler SUM, AVERAGE, MAX ve MIN adıyla görünür.",
+        "İki işaret karıştırılır. İki nokta “buradan oraya kadar” demektir: `=TOPLA(B2:B6)` beş hücreyi toplar. Noktalı virgül “bu ve şu” demektir: `=TOPLA(B2;B6)` yalnızca iki hücreyi toplar ve 13 bulur. Çarpma için `*`, bölme için `/` kullanılır."
+      ]
+    },
+    {
+      "heading": "Sıralama ve süzme",
+      "body": [
+        {
+          "list": [
+            "**Sıralama:** Tabloyu başlıklarıyla seç, `Veri` menüsünden `Sırala` komutunu aç. Hangi sütuna göre, artan mı azalan mı olacağını seç.",
+            "**Süzme (filtreleme):** `Veri` menüsünden `Otomatik Süzgeç` komutunu seç. Başlıkta çıkan oktan yalnızca görmek istediğin değerleri işaretle."
+          ]
+        },
+        "Sıralarken tek sütunu değil bütün tabloyu seç. Yalnız sayıları sıralarsan günler yerinde kalır, Pazartesi'nin değeri başka güne kayar. Süzme ise satırları silmez, yalnızca gizler."
+      ]
+    },
+    {
+      "heading": "Veriye uygun grafik seçme",
+      "body": [
+        "Tabloyu başlıklarıyla birlikte seç, `Ekle` menüsünden `Grafik` komutunu tıkla. Açılan pencerede önce türü, sonra başlığı ve eksen adlarını belirle.",
+        {
+          "table": {
+            "head": ["Grafik", "En uygun olduğu soru", "Örnek"],
+            "rows": [
+              ["Sütun", "Hangisi daha çok?", "Sınıfta sevilen meyveler"],
+              ["Çizgi", "Zamanla nasıl değişti?", "Bir haftanın sıcaklıkları"],
+              ["Pasta (dilim)", "Bütünün ne kadarı?", "Bir günün saatlerinin dağılımı"]
+            ]
+          }
+        },
+        "Grafiğe başlık yazmazsan başkası onu okuyamaz. Son adım yorumdur. “Cuma günü 8 bardakla en çok suyu içmişim, en az çarşamba günü içmişim” cümlesi grafikten çıkan bir **bulgudur**."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Formül", "meaning": "Eşittir ile başlayan ve hücredeki sonucu hesaplayan yazım." },
+    { "term": "İşlev (fonksiyon)", "meaning": "TOPLA, ORTALAMA gibi hazır hesaplama komutu." },
+    { "term": "Veri temizleme", "meaning": "Yanlış, eksik ya da farklı yazılmış verileri hesaptan önce düzeltme." },
+    { "term": "Süzme", "meaning": "Tabloda yalnızca koşula uyan satırları gösterme." },
+    { "term": "Bulgu", "meaning": "Verinin incelenmesiyle ulaşılan sonuç." }
+  ],
+  "activity": {
+    "title": "Sınıfın meyve anketi",
+    "duration": "45 dakika",
+    "materials": ["küçük kâğıtlar", "bilgisayar", "LibreOffice Calc"],
+    "steps": [
+      "Beş meyveyi sınıfça belirleyin. Herkes sevdiği bir meyveyi adını yazmadan kâğıda yazsın, kâğıtları kutuya atsın.",
+      "Bir kişi kâğıtları okusun, bir kişi tahtaya çetele tutsun. Okunmayan ya da listede olmayan cevaplar için ne yapılacağına birlikte karar verin.",
+      "Calc'ta `A1` hücresine Meyve, `B1` hücresine Oy yaz. `A2:B6` aralığına sonuçları gir.",
+      "`A8` hücresine Toplam oy yaz, `B8` hücresine `=TOPLA(B2:B6)` formülünü gir. Sonuç geçerli kâğıt sayısına eşit mi, kontrol et.",
+      "`B9` hücresinde `=MAK(B2:B6)`, `B10` hücresinde `=MİN(B2:B6)` ile en çok ve en az oyu bul.",
+      "`A1:B6` aralığını seçip oya göre azalan sırala. Sonra aynı aralıktan sütun grafik oluştur, grafiğe başlık yaz.",
+      "Bir oyu değiştir ve formüllerle grafiğin nasıl yenilendiğini izle. Oyu eski hâline getir, bir cümlelik bulgunu yaz ve dosyayı kaydet."
+    ]
+  },
+  "worksheet": [
+    "Okulda ne kadar kâğıt kullanıldığını öğrenmek istiyorsun. Dört adımlık bir veri toplama planı yaz.",
+    "`B2:B5` aralığında 10, 20, 30, 40 sayıları var. `=TOPLA(B2:B5)`, `=TOPLA(B2;B5)` ve `=ORTALAMA(B2:B5)` sonuçlarını yaz.",
+    "Boş bir hücreye sıfır yazmak ortalamayı neden değiştirir? Küçük bir örnekle göster.",
+    "Bir bitkinin boyunu altı hafta ölçtün. Hangi grafik türünü seçersin, neden?"
+  ],
+  "quiz": [
+    { "question": "`C2` ile `C10` arasındaki bütün sayıların toplamını hangi formül verir?", "options": ["`=TOPLA(C2:C10)`", "`=TOPLA(C2;C10)`", "`TOPLA(C2:C10)`", "`=MAK(C2:C10)`"], "answer": 0, "why": "İki nokta aralığın tamamını anlatır, formül de eşittir ile başlamalıdır." },
+    { "question": "`B2` hücresinde 4, `B3` hücresinde 6, `B4` hücresinde 8 var. `=ORTALAMA(B2:B4)` kaç sonucunu verir?", "options": ["18", "8", "4", "6"], "answer": 3, "why": "Sayıların toplamı 18'dir, üç sayıya bölününce ortalama 6 çıkar." },
+    { "question": "Mert Calc'ta hücreye `B2+B3` yazdı ama hesap yapılmadı, yazı olduğu gibi kaldı. Neyi unuttu?", "options": ["Sütunu renklendirmeyi", "Başa eşittir işareti koymayı", "Dosyayı yazdırmayı", "Grafik eklemeyi"], "answer": 1, "why": "Calc eşittir ile başlamayan yazıyı formül olarak değil metin olarak kabul eder." },
+    { "question": "Bir şehrin on iki aylık sıcaklık değişimini göstermek için en uygun grafik hangisidir?", "options": ["Pasta grafik", "Süzülmüş tablo", "Çizgi grafik", "Alfabetik liste"], "answer": 2, "why": "Zamanla artan ve azalan değerler çizgi grafikte kolay izlenir." },
+    { "question": "Ankette bir öğrenci günlük uyku süresine 90 saat yazmış. En doğru davranış hangisidir?", "options": ["Değeri 9 yapıp kimseye söylememek", "Değeri olduğu gibi hesaba katmak", "Bütün anketi çöpe atmak", "Doğrusunu sormak, bulunamazsa çıkarmak"], "answer": 3, "why": "Bir gün 24 saattir, bu değer hatalıdır. Tahminle değiştirmek ise veriyi uydurmak olur." },
+    { "question": "Otomatik Süzgeç ile yalnız “elma” satırlarını gösterdin. Diğer satırlara ne olur?", "options": ["Kalıcı olarak silinir", "Gizlenir, süzme kalkınca geri gelir", "Başka bir dosyaya taşınır", "İçlerindeki sayılar sıfırlanır"], "answer": 1, "why": "Süzme veriyi silmez, yalnızca koşula uymayan satırları geçici olarak gizler." }
+  ]
+}

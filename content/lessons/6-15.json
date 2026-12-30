@@ -1,0 +1,113 @@
+{
+  "summary": "Yapay zekâ araçlarını yaptıkları işe göre ayırıyoruz. Açık bir istem yazmayı ve çıktıyı denetlemeyi öğretmenin ekranında birlikte deniyoruz.",
+  "goals": [
+    "Yapay zekâ araçlarını ürettikleri ya da yaptıkları işe göre gruplarsın.",
+    "Görev, bilgi, biçim ve sınır içeren açık bir istem yazarsın.",
+    "Bir çıktıdaki hatayı bulmak için ne yapacağını bilirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Yaptığı işe göre araçlar",
+      "body": [
+        "Yapay zekâ tek bir program değildir. Her araç belli işler için hazırlanır.",
+        {
+          "table": {
+            "head": ["Araç türü", "Girdi", "Çıktı"],
+            "rows": [
+              ["Sohbet ve metin aracı", "Yazılı soru ya da istek", "Metin, özet, fikir listesi"],
+              ["Görsel üretme aracı", "Yazılı tarif", "Resim"],
+              ["Çeviri aracı", "Bir dilde metin ya da konuşma", "Başka dilde metin ya da ses"],
+              ["Konuşma tanıma", "Ses", "Yazıya dökülmüş konuşma"],
+              ["Görüntü tanıma", "Fotoğraf", "Nesnenin ya da türün tahmini"],
+              ["Öneri sistemi", "Önceki seçimler", "Sıradaki video, kitap ya da ürün önerisi"]
+            ]
+          }
+        },
+        "Bazı araçlar yeni içerik üretir, bunlara **üretken yapay zekâ** denir. Bazıları ise tanır ya da önerir. Aynı uygulamada birkaç tür bir arada bulunabilir."
+      ]
+    },
+    {
+      "heading": "Metin aracı cevabı nasıl yazar?",
+      "body": [
+        "Metin üreten araç, çok sayıda yazıdan hangi sözcüklerin birbirini izlediğini öğrenmiştir. Cevabı, sıradaki en uygun parçayı tahmin ederek kurar. “Türkiye'nin başkenti” sözünden sonra “Ankara” gelmesi çok olasıdır.",
+        "Bu yöntem akıcı cümleler üretir, ama her cümlenin doğru olduğunu garanti etmez. Araç, var olmayan bir kitabı ya da yanlış bir tarihi kendinden emin bir dille yazabilir. Buna **uydurma** ya da halüsinasyon denir.",
+        { "note": "Akıcı yazı doğru yazı demek değildir. Tarih, sayı, kişi adı ve kaynak görürsen mutlaka başka yerden kontrol et." }
+      ]
+    },
+    {
+      "heading": "Açık istem yazmak",
+      "body": [
+        "Araca yazdığın isteğe **istem** (prompt) denir. “Cumartesi gel” diyen birine hangi cumartesi ve saat kaçta diye sorarsın. Araç ise çoğu zaman sormaz, boşluğu kendi tahminiyle doldurur.",
+        {
+          "steps": [
+            "**Görev:** Ne yapmasını istiyorsun? Açıkla, listele, karşılaştır, özetle.",
+            "**Bilgi:** Konu ne, kimin için, hangi düzeyde?",
+            "**Biçim:** Liste mi, tablo mu, kaç madde?",
+            "**Sınır:** Neyi yapmasın? En fazla kaç sözcük?"
+          ]
+        },
+        {
+          "table": {
+            "head": ["Belirsiz istem", "Açık istem"],
+            "rows": [
+              ["Volkan anlat.", "Yanardağın nasıl oluştuğunu 6. sınıf öğrencisine beş kısa maddeyle açıkla. Zor sözcükleri parantez içinde tanımla."],
+              ["Bir hayvan çiz.", "Karlı dağda yürüyen bir kaplumbağa, sulu boya görünümünde, yazısız."],
+              ["Sunum yap.", "Geri dönüşüm için beş slaytlık sunumun yalnız başlıklarını listele."]
+            ]
+          }
+        },
+        "İlk çıktı istediğin gibi olmayabilir. Neyi beğenmediğini söyleyip istemi düzelt. Bu, sürecin olağan bir parçasıdır."
+      ]
+    },
+    {
+      "heading": "Güvenli kullanım",
+      "body": [
+        {
+          "list": [
+            "Adını, okulunu, adresini, şifreni ya da birinin fotoğrafını yazma ve yükleme.",
+            "Birçok aracın yaş sınırı vardır. Hesap açma, denemeyi öğretmenin yönettiği ekranda yap.",
+            "Ödevin için fikir ya da açıklama alabilirsin. Hazır metni kendi yazın gibi teslim etme.",
+            "Araçtan yararlandıysan nerede yararlandığını yaz.",
+            "Üzücü ya da korkutucu bir çıktı görürsen ekranı öğretmenine göster."
+          ]
+        },
+        "Araç sana arkadaş gibi cevap verse de insan değildir. Seni üzen bir konuda gerçek bir kişiyle, güvendiğin bir yetişkinle konuş."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Üretken yapay zekâ", "meaning": "Metin, resim, ses gibi yeni içerik üreten yapay zekâ türü." },
+    { "term": "İstem (prompt)", "meaning": "Yapay zekâ aracına ne yapacağını anlatan yazılı ya da sözlü istek." },
+    { "term": "Çıktı", "meaning": "Aracın girdiye karşılık verdiği sonuç." },
+    { "term": "Uydurma (halüsinasyon)", "meaning": "Aracın yanlış ya da var olmayan bilgiyi gerçekmiş gibi sunması." },
+    { "term": "Öneri sistemi", "meaning": "Önceki seçimlere bakarak yeni içerik ya da ürün öneren sistem." }
+  ],
+  "activity": {
+    "title": "İstem atölyesi",
+    "duration": "40 dakika",
+    "materials": ["kâğıt", "kalem", "öğretmen bilgisayarı ve etkileşimli tahta", "güvenilir bir kaynak ya da ders kitabı"],
+    "steps": [
+      "Beş altı kişilik gruplar kurun. Öğretmen her gruba bir ihtiyaç versin: bir deneyi basitçe açıklatmak, bir atasözünü İngilizceye çevirmek, afiş için resim tarif etmek, gezi için kontrol listesi hazırlamak.",
+      "İhtiyaca uyan araç türünü seçin ve nedenini bir cümleyle yazın.",
+      "Kâğıda bir istem yazın. Görev, bilgi, biçim ve sınır bölümlerinin altını farklı renkle çizin.",
+      "Önce kâğıt üzerinde deneyin. Başka bir grup isteminizi okuyup yalnız yazana göre bir cevap versin. Yanlış anlaşılan yeri düzeltin.",
+      "Öğretmen birkaç istemi kendi hesabıyla tahtada çalıştırsın. Öğrenciler hesap açmaz, kişisel bilgi yazılmaz. Araç kullanılamıyorsa öğretmenin önceden kaydettiği çıktılar incelenir.",
+      "Çıktıda doğrulanması gereken en az iki bilgi bulun ve ders kitabından kontrol edin.",
+      "Belirsiz istem ile düzeltilmiş istemin çıktılarını karşılaştırın. Hangi eklemenin sonucu en çok değiştirdiğini yazın."
+    ]
+  },
+  "worksheet": [
+    "Evde ya da okulda karşılaştığın üç yapay zekâ aracını yaz. Girdisini ve çıktısını belirt.",
+    "“Bana hayvanlar hakkında bir şey yaz” istemini görev, bilgi, biçim ve sınır ekleyerek yeniden yaz.",
+    "Bir metin aracı neden var olmayan bir kitap adı verebilir? Kendi cümlenle açıkla.",
+    "Yapay zekâdan aldığın bir bilgiyi ödevinde kullanmadan önce yapacağın üç işi yaz."
+  ],
+  "quiz": [
+    { "question": "Bir araca “gün batımında deniz feneri, sulu boya” yazılınca resim ortaya çıkıyor. Bu hangi tür araçtır?", "options": ["Konuşma tanıma", "Görsel üretme", "Çeviri", "Öneri sistemi"], "answer": 1, "why": "Girdi yazılı tarif, çıktı yeni bir resimdir, bu görsel üretme aracının işidir." },
+    { "question": "Aşağıdaki istemlerden hangisi en açıktır?", "options": ["Su hakkında bildiğin şeyleri yaz.", "Bana su için güzel bir şey hazırla.", "Su konusunu iyice anlat, uzun olsun.", "Su döngüsünü 6. sınıf için dört maddede açıkla."], "answer": 3, "why": "Görevi, konuyu, düzeyi ve biçimi birlikte söylediği için boşluk bırakmaz." },
+    { "question": "Metin aracı ödev için bir kitap önerdi ama kitap hiçbir kütüphanede bulunamadı. En olası açıklama hangisidir?", "options": ["Araç kitabı uydurmuş olabilir", "Kütüphaneler kitabı gizliyor olabilir", "İnternet kablosu gevşemiş olabilir", "Kitap yalnızca araca satılmış olabilir"], "answer": 0, "why": "Araçlar olası görünen ama gerçek olmayan bilgiler üretebilir, bu yüzden kaynaklar kontrol edilir." },
+    { "question": "Video izleyen birine sıradaki videoyu gösteren sistem en çok hangi girdiyi kullanır?", "options": ["Ekranın rengini", "Klavyenin dilini", "Önceki izlemelerini", "Bilgisayarın ağırlığını"], "answer": 2, "why": "Öneri sistemleri geçmiş seçimlerdeki düzene bakarak yeni öneri yapar." },
+    { "question": "Yapay zekâ aracına istem yazarken hangisini yapmak yanlıştır?", "options": ["Kaç madde istediğini yazmak", "Ev adresini ve okulunu yazmak", "Metnin kimin için olduğunu belirtmek", "İlk çıktıdan sonra istemi düzeltmek"], "answer": 1, "why": "Adres ve okul kişisel bilgidir, yapay zekâ araçlarına yazılmamalıdır." },
+    { "question": "Konuşmayı yazıya çeviren bir aracın girdisi ve çıktısı hangisidir?", "options": ["Girdi resim, çıktı ses", "Girdi metin, çıktı resim", "Girdi ses, çıktı metin", "Girdi sayı, çıktı video"], "answer": 2, "why": "Araç mikrofondan gelen sesi alır ve onu yazıya döker." }
+  ]
+}

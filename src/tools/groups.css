@@ -1,0 +1,32 @@
+.groups-setup { display: grid; grid-template-columns: 18rem minmax(0, 1fr); gap: 2rem; align-items: start; margin-bottom: 1.6rem; }
+.groups-list textarea { min-height: 14rem; font-size: 1.1rem; line-height: 1.6; resize: vertical; }
+.groups-total { margin: 0; color: var(--soft); }
+.groups-choice { display: grid; justify-items: start; gap: 1.2rem; }
+.groups-choice p { margin: 0; color: var(--soft); }
+.groups-choice .btn { min-height: 3.2rem; font-size: 1.15rem; }
+.groups-mode[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.groups-mode[aria-pressed="true"]:focus-visible { outline-color: #fff; }
+.groups-stepper { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem; }
+.groups-stepper .btn { width: 3.6rem; min-height: 3.6rem; padding: 0; font-size: 2rem; line-height: 1; }
+.groups-value { min-width: 5.2em; font-size: 2rem; font-weight: 700; line-height: 1.2; text-align: center; }
+.groups-choice .groups-make { min-height: 4rem; padding-inline: 2rem; font-size: 1.4rem; }
+.groups-status { min-height: 1.3em; margin-bottom: 1rem; }
+.groups-actions { margin-bottom: 1.4rem; }
+.groups-manual { max-width: 30rem; margin-bottom: 1.4rem; }
+.groups-result { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1.2rem; margin: 0; padding: 0; list-style: none; }
+.groups-result > li { background: var(--tint); }
+.groups-result h2 { padding: .5rem 1rem; background: var(--c); color: var(--on, #fff); }
+.groups-result ul { margin: 0; padding: .8rem 1rem 1rem; list-style: none; font-size: 1.45rem; line-height: 1.45; }
+.groups-result ul li { overflow-wrap: anywhere; }
+@media (max-width: 48rem) {
+  .groups-setup { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  .crumb, .how, .page > h1 { display: none; }
+  .page { padding: 0; }
+  .wrap { width: 100%; }
+  .groups-result { grid-template-columns: repeat(3, 1fr); gap: .6cm; }
+  .groups-result > li { break-inside: avoid; border: 1px solid #000; background: none; }
+  .groups-result h2 { border-bottom: 1px solid #000; background: none; color: #000; font-size: 14pt; }
+  .groups-result ul { font-size: 13pt; }
+}

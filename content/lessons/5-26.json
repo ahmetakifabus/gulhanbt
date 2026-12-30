@@ -1,0 +1,137 @@
+{
+  "summary": "Yazdığımız algoritma gerçekten çalışıyor mu? Örnek değerlerle deniyor, hatanın yerini buluyor ve düzeltiyoruz.",
+  "goals": [
+    "Bir algoritmayı farklı örnek değerlerle adım adım test edersin.",
+    "Eksik adım, yanlış sıra, belirsiz adım ve yanlış koşul hatalarını ayırt edersin.",
+    "Bulduğun hatayı düzeltip algoritmayı yeniden denersin."
+  ],
+  "sections": [
+    {
+      "heading": "Denemeden bilemezsin",
+      "body": [
+        "**Test etme**, algoritmayı örnek değerlerle uygulayıp çıkan sonucu beklenen sonuçla karşılaştırmaktır. İkisi farklıysa bir yerde hata vardır.",
+        "Hatanın yerini bulup düzeltmeye **hata ayıklama** (debugging) denir. Programcılar da yazdıklarını ilk denemede çoğu zaman kusursuz çıkaramaz. Hata bulmak işin doğal bir parçasıdır.",
+        {
+          "steps": [
+            "Örnek bir girdi seç ve sonucun ne olması gerektiğini önceden yaz.",
+            "Adımları tek tek, yazıldığı gibi uygula. İçinden düzeltme yapma.",
+            "Çıkan sonucu beklediğinle karşılaştır.",
+            "Farklıysa ilk ters giden adımı bul.",
+            "Yalnızca o adımı düzelt ve baştan yeniden dene."
+          ]
+        },
+        { "note": "Aynı anda üç yeri birden değiştirirsen sorunu hangisinin çözdüğünü bilemezsin. Tek değişiklik yap, sonra dene." }
+      ]
+    },
+    {
+      "heading": "Sık görülen hatalar",
+      "body": [
+        "Şu limonata tarifine bak: Başla. Bardağa su koy. Limon suyunu ekle. Karıştır. Biraz şeker ekle. Bitir.",
+        "Burada iki hata var. Karıştırma şekerden önce yapılıyor, şeker dipte kalıyor. Ayrıca “biraz” sözü belirsiz.",
+        {
+          "table": {
+            "head": ["Hata türü", "Nasıl anlaşılır?", "Limonata örneği"],
+            "rows": [
+              ["Yanlış sıra", "Adımlar doğru ama sonuç bozuk", "Şekerden önce karıştırmak"],
+              ["Belirsiz adım", "Uygulayan “Ne kadar?” diye sorar", "Biraz şeker eklemek"],
+              ["Eksik adım", "Bir anda olmayan bir şey gerekir", "Limonu kesmeden sıkmaya çalışmak"],
+              ["Yanlış koşul", "Bazı girdilerde doğru, bazılarında yanlış sonuç çıkar", "“Tatlıysa şeker ekle” demek"]
+            ]
+          }
+        },
+        "Düzeltilmiş hâli: Başla. Bardağa su koy. Limon suyunu ekle. 2 tatlı kaşığı şeker ekle. Şeker eriyene kadar karıştır. Bitir."
+      ]
+    },
+    {
+      "heading": "Sınırdaki değeri mutlaka dene",
+      "body": [
+        "Lunaparktaki bir oyuncağa boyu **120 santimetre ve üstünde** olanlar binebiliyor. Bir öğrenci kapı için şu şemayı çizmiş:",
+        {
+          "flow": [
+            { "shape": "start", "text": "Başla" },
+            { "shape": "input", "text": "Boyu öğren" },
+            { "shape": "decision", "text": "Boy 120'den büyük mü?", "yes": "“Binebilirsin” yaz ve bitir.", "no": "“Binemezsin” yaz ve bitir." },
+            { "shape": "end", "text": "Bitir" }
+          ]
+        },
+        "Üç değerle deneyelim:",
+        {
+          "table": {
+            "head": ["Boy", "Beklenen", "Şemanın cevabı", "Sonuç"],
+            "rows": [
+              ["135", "Binebilirsin", "Binebilirsin", "Doğru"],
+              ["105", "Binemezsin", "Binemezsin", "Doğru"],
+              ["120", "Binebilirsin", "Binemezsin", "Hatalı"]
+            ]
+          }
+        },
+        "120, 120'den büyük değildir, bu yüzden şema “Hayır” yoluna gider. Koşulu “Boy 120 ya da daha büyük mü?” diye yazınca üç deneme de doğru çıkar. Yalnızca 135 ile deneseydik hatayı göremezdik. Bu yüzden sınırın altından, üstünden ve tam sınırdan birer değer seç."
+      ]
+    },
+    {
+      "heading": "İzleme tablosuyla adımları takip et",
+      "body": [
+        "Değerlerin değiştiği algoritmalarda aklında tutmak zorlaşır. Her turda değerleri yazdığın tabloya **izleme tablosu** denir.",
+        "Amacımız 1'den 5'e kadar sayıları yazmak:",
+        {
+          "steps": [
+            "Başla.",
+            "Sayıyı 1 yap.",
+            "Sayıyı yaz.",
+            "Sayıyı 1 artır.",
+            "Sayı 5'ten küçükse 3. adıma dön.",
+            "Bitir."
+          ]
+        },
+        {
+          "table": {
+            "head": ["Tur", "Yazılan", "Artınca sayı", "5'ten küçük mü?"],
+            "rows": [
+              ["1", "1", "2", "Evet, dön"],
+              ["2", "2", "3", "Evet, dön"],
+              ["3", "3", "4", "Evet, dön"],
+              ["4", "4", "5", "Hayır, bitir"]
+            ]
+          }
+        },
+        "Tablo hatayı gösteriyor: 5 yazılmadan bitti. Beşinci adımı “Sayı 6'dan küçükse 3. adıma dön” yapınca bir tur daha döner ve 5 de yazılır."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Test etme", "meaning": "Algoritmayı örnek değerlerle uygulayıp sonucu beklenenle karşılaştırma." },
+    { "term": "Hata ayıklama", "meaning": "Hatanın yerini bulup düzeltme işi. İngilizcesi debugging." },
+    { "term": "Beklenen sonuç", "meaning": "Algoritma doğru çalışırsa çıkması gereken sonuç." },
+    { "term": "Sınır değer", "meaning": "Koşulun değiştiği yerdeki değer, örneğin 120 cm kuralında 120." },
+    { "term": "İzleme tablosu", "meaning": "Her adımda değerlerin nasıl değiştiğinin yazıldığı tablo." }
+  ],
+  "activity": {
+    "title": "Hata sakla, hata bul",
+    "duration": "35 dakika",
+    "materials": ["kâğıt", "kalem", "geçen haftaki akış şeman"],
+    "steps": [
+      "İkişerli eşleşin. Önce doğru çalışan, 6 ile 10 adımlı bir algoritma yazın. Örneğin: ders programına göre çanta hazırlamak.",
+      "Algoritmanın bir kopyasını çıkarın ve içine bilerek iki hata saklayın. Hatalar farklı türden olsun: biri yanlış sıra, öbürü belirsiz adım gibi.",
+      "Hatalı kopyayı başka bir çifte verin. Onlar da size kendi hatalı kopyasını versin.",
+      "Gelen algoritmayı yazıldığı gibi canlandırın ya da kâğıt üzerinde uygulayın. İlk ters giden adımı işaretleyin.",
+      "Her hata için şunları yazın: hatalı adım, hata türü, düzeltilmiş adım.",
+      "Düzeltilmiş algoritmayı baştan bir kez daha deneyin, sonra sahibiyle karşılaştırın. Onların saklamadığı bir hata bulduysanız ayrıca söyleyin.",
+      "Aynı yöntemi geçen hafta çizdiğiniz akış şemasına uygulayın ve en az bir yerini iyileştirin."
+    ]
+  },
+  "worksheet": [
+    "Şu algoritmadaki hatayı bul ve düzelt: Başla. Ayakkabını giy. Çorabını giy. Dışarı çık. Bitir.",
+    "Bir müzeye 12 yaş ve altı ücretsiz giriyor. Kuralı denemek için hangi üç yaşı seçersin? Her birinin beklenen sonucunu yaz.",
+    "İzleme tablosu yap: Sayıyı 2 yap. Sayıyı yaz. Sayıyı 2 artır. Sayı 9'dan küçükse yazma adımına dön. Hangi sayılar yazılır?",
+    "Hata ararken neden her seferinde tek bir yeri değiştiririz?",
+    "Daha önce yazdığın bir algoritmada bulduğun hatayı anlat. Onu nasıl fark ettin?"
+  ],
+  "quiz": [
+    { "question": "Kural şu: “10 yaş ve üstü katılabilir.” Koşul “Yaş 10'dan büyük mü?” diye yazılmış. Hangi yaş bu hatayı ortaya çıkarır?", "options": ["7", "9", "10", "14"], "answer": 2, "why": "10 yaşındaki biri katılabilmeli, ama 10 sayısı 10'dan büyük olmadığı için şema onu geri çevirir." },
+    { "question": "“Zarfı kapat, mektubu zarfa koy” adımlarında hangi tür hata vardır?", "options": ["Yanlış sıra", "Belirsiz adım", "Eksik girdi", "Fazla tekrar"], "answer": 0, "why": "Adımların ikisi de gerekli, ama mektup zarfa kapanmadan önce konmalıdır." },
+    { "question": "Bir algoritmayı test etmeden önce ne yazılmalıdır?", "options": ["Algoritmanın kaç dakikada yazıldığı", "Hatayı yapan kişinin adı", "Kullanılan kalemin rengi", "Beklenen sonuç"], "answer": 3, "why": "Çıkan sonucun doğru olup olmadığı ancak beklenen sonuçla karşılaştırılınca anlaşılır." },
+    { "question": "Algoritma: Sayıyı 1 yap. Sayıyı yaz. Sayıyı 1 artır. Sayı 4'ten küçükse yazma adımına dön. Bitir. Hangi sayılar yazılır?", "options": ["1, 2, 3, 4", "1, 2, 3", "2, 3, 4", "1, 2"], "answer": 1, "why": "3 yazıldıktan sonra sayı 4 olur. 4, 4'ten küçük olmadığı için geri dönülmez." },
+    { "question": "Hata ararken aynı anda beş adımı birden değiştirmek neden iyi bir yol değildir?", "options": ["Sorunu hangi değişikliğin çözdüğü anlaşılmaz.", "Algoritmalar beş adımdan uzun olamaz.", "Değiştirilen adımlar geri yazılamaz.", "Test etmek için yeni bilgisayar gerekir."], "answer": 0, "why": "Tek değişiklik yapıp denemek, hatanın gerçek nedenini gösterir." },
+    { "question": "Bir algoritma denediğin bir örnekte doğru sonuç verdi. En doğru yorum hangisidir?", "options": ["Hiç hatası olmadığı kanıtlandı.", "Artık değiştirilemez.", "Farklı değerlerle de denenmesi gerekir.", "Sonuç rastlantıdır, silinmelidir."], "answer": 2, "why": "Bazı hatalar yalnızca belli değerlerde ortaya çıkar, bu yüzden farklı örnekler ve sınır değerler denenir." }
+  ]
+}

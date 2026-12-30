@@ -1,0 +1,141 @@
+{
+  "summary": "Toplama, karşılaştırma ve “ve, veya, değil” ile değerleri işliyoruz. Scratch'teki yeşil operatör bloklarıyla hesap yapan bir program kuruyoruz.",
+  "goals": [
+    "Aritmetik, karşılaştırma ve mantıksal operatörleri ayırt edersin.",
+    "Scratch'te operatör bloklarını iç içe koyarak hesap yaparsın.",
+    "Ve, veya, değil içeren bir ifadenin doğru mu yanlış mı olduğunu bulursun."
+  ],
+  "sections": [
+    {
+      "heading": "Operatör ne yapar?",
+      "body": [
+        "**Operatör**, değerler üzerinde işlem yapan işarettir. `35 - 10` ifadesinde eksi işareti bir operatördür. Evden 8.10'da çıkıp okula 8.35'te varan bir öğrencinin yolu bu işlemle bulunur: 25 dakika.",
+        "Scratch'te bu bloklar `Operatörler` kategorisindedir ve yeşildir. Üç grupta inceleyebiliriz:",
+        {
+          "table": {
+            "head": ["Grup", "Bloklar", "Sonucu nedir?"],
+            "rows": [
+              ["Aritmetik", "+, -, *, /, mod", "Bir sayı"],
+              ["Karşılaştırma", ">, <, =", "Doğru ya da yanlış"],
+              ["Mantıksal", "ve, veya, değil", "Doğru ya da yanlış"]
+            ]
+          }
+        },
+        "Scratch'te çarpma `*`, bölme `/` işaretiyle gösterilir. `mod` bölmeden kalanı verir. 17 kalemi 5'erli kutulara koyarsan 3 kutu dolar, 2 kalem artar. `17 mod 5` sonucu 2'dir."
+      ]
+    },
+    {
+      "heading": "Hesap yapan kukla",
+      "body": [
+        "Bir defter 20 lira olsun. Program kaç defter alınacağını sorsun ve toplamı söylesin. Önce `toplam` adında bir değişken oluştur:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "sensing", "text": "“Kaç defter alacaksın?” diye sor ve bekle" },
+            { "kind": "data", "text": "toplam değişkenini yanıt * 20 yap" },
+            { "kind": "looks", "text": "2 saniye boyunca “Toplam lira: ” i ve toplam ile birleştir de" }
+          ]
+        },
+        "3 yazarsan toplam 60 olur ve kukla “Toplam lira: 60” der. `birleştir` bloğu iki parçayı yan yana yazar. İlk parçanın sonuna bir boşluk koymazsan “Toplam lira:60” görünür.",
+        "Operatör bloklarını iç içe koyabilirsin. İçteki blok önce hesaplanır, yani her blok kendi parantezi gibi davranır:",
+        {
+          "table": {
+            "head": ["Blokların dizilişi", "Önce yapılan", "Sonuç"],
+            "rows": [
+              ["(2 + 3) * 4", "2 + 3 = 5", "20"],
+              ["2 + (3 * 4)", "3 * 4 = 12", "14"]
+            ]
+          }
+        },
+        "Defterlere bir de 15 liralık kalem eklensin istersen `(yanıt * 20) + 15` kurarsın. 3 defter için sonuç 75'tir."
+      ]
+    },
+    {
+      "heading": "Ve, veya, değil",
+      "body": [
+        "Mantıksal operatörler doğru ya da yanlış olan ifadeleri birleştirir:",
+        {
+          "list": [
+            "**ve:** İki koşul da doğruysa sonuç doğrudur. “Ödevim bitti **ve** hava güzel” ise parka giderim.",
+            "**veya:** Koşullardan en az biri doğruysa sonuç doğrudur. “Annem **veya** babam izin verdi” ise yeter.",
+            "**değil:** Sonucu tersine çevirir. “Kapı kilitli **değil**” sözü, kapı kilitliyse yanlıştır."
+          ]
+        },
+        {
+          "table": {
+            "head": ["1. koşul", "2. koşul", "ve", "veya"],
+            "rows": [
+              ["Doğru", "Doğru", "Doğru", "Doğru"],
+              ["Doğru", "Yanlış", "Yanlış", "Doğru"],
+              ["Yanlış", "Doğru", "Yanlış", "Doğru"],
+              ["Yanlış", "Yanlış", "Yanlış", "Yanlış"]
+            ]
+          }
+        },
+        "Şimdi ikisini birlikte kullanalım. Okulun bahçesine A ya da B kapısından girilir. Bahçeden binaya ise yalnızca C kapısından geçilir. Binaya girebilmek için koşul şudur: **(A açık veya B açık) ve C açık**.",
+        {
+          "table": {
+            "head": ["A", "B", "C", "Binaya girilir mi?"],
+            "rows": [
+              ["Açık", "Kapalı", "Açık", "Evet"],
+              ["Kapalı", "Açık", "Açık", "Evet"],
+              ["Kapalı", "Kapalı", "Açık", "Hayır, bahçeye girilemez"],
+              ["Açık", "Açık", "Kapalı", "Hayır, bahçede kalınır"]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Koşulu Scratch'e çevir",
+      "body": [
+        "Bir kulübe 10, 11 ve 12 yaşındakiler katılabiliyor. Scratch'te “büyük ya da eşit” bloğu yoktur, ama yaş tam sayı olduğu için `> 9` yazmak 10 ve üstü demektir. Koşul iki parçadan oluşur: yaş 9'dan büyük **ve** 13'ten küçük.",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "sensing", "text": "“Bir yaş yaz” diye sor ve bekle" },
+            { "kind": "looks", "text": "2 saniye boyunca yanıt > 9 ve yanıt < 13 de" }
+          ]
+        },
+        "Kukla doğru için `true`, yanlış için `false` der. Bunlar İngilizce doğru ve yanlış demektir. 9, 10, 12 ve 13 yazarak dene: sırayla false, true, true, false görmelisin.",
+        { "note": "“10'dan küçük ve 12'den büyük” diye bir koşul yazarsan sonuç hep yanlıştır. Hiçbir sayı aynı anda hem 10'dan küçük hem 12'den büyük olamaz." }
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Operatör", "meaning": "Değerler üzerinde işlem yapan işaret ya da sözcük." },
+    { "term": "Aritmetik operatör", "meaning": "Toplama, çıkarma, çarpma, bölme gibi sayı üreten operatör." },
+    { "term": "Karşılaştırma operatörü", "meaning": "İki değeri karşılaştırıp doğru ya da yanlış sonucu veren operatör." },
+    { "term": "Mantıksal operatör", "meaning": "Koşulları birleştiren ya da tersine çeviren ve, veya, değil operatörleri." },
+    { "term": "mod", "meaning": "Bir sayının diğerine bölümünden kalanı veren işlem." }
+  ],
+  "activity": {
+    "title": "Kırtasiye kasası",
+    "duration": "40 dakika",
+    "materials": ["Scratch yüklü bilgisayar", "defter"],
+    "steps": [
+      "Isınma: Öğretmen koşullar okusun, uyan ayağa kalksın. Örneğin: “Mavi giyen **ve** gözlük takan”, “Mavi giyen **veya** gözlük takan”, “Gözlük takan **değil**”.",
+      "Scratch'te `defter`, `kalem` ve `toplam` adlı üç değişken oluştur.",
+      "Kukla kaç defter alınacağını sorsun, cevabı `defter` değişkenine koy. Sonra kaç kalem alınacağını sorsun, cevabı `kalem` değişkenine koy.",
+      "Defter 20, kalem 15 lira olsun. `toplam değişkenini (defter * 20) + (kalem * 15) yap` bloğunu kur.",
+      "Kukla sonucu `birleştir` bloğuyla söylesin.",
+      "Önce defterinde hesapla, sonra dene: 2 defter ve 3 kalem için 85, 1 defter ve 0 kalem için 20 çıkmalı.",
+      "Erken bitirirsen verilen parayı da sor ve para üstünü `verilen - toplam` ile söylet."
+    ]
+  },
+  "worksheet": [
+    "Şu blokları gruplarına ayır: +, >, veya, mod, =, değil, *.",
+    "`(4 + 6) * 2` ile `4 + (6 * 2)` sonuçlarını bul. Neden farklı çıkıyor?",
+    "23 öğrenci 4'erli gruplara ayrılacak. Kaç öğrenci açıkta kalır? Hangi operatörle bulursun?",
+    "A kapalı, B açık, C kapalı. (A açık veya B açık) ve C açık ifadesi doğru mu, yanlış mı? Adım adım göster.",
+    "“Hafta sonu değilse ve saat 8 olduysa zil çalsın” cümlesindeki mantıksal operatörleri bul. Zilin çalmadığı bir durum yaz."
+  ],
+  "quiz": [
+    { "question": "Aşağıdakilerden hangisi mantıksal operatördür?", "options": ["Çarpma", "mod", "veya", "Bölme"], "answer": 2, "why": "Ve, veya, değil koşulları birleştirir ya da tersine çevirir. Diğerleri sayı üreten aritmetik operatörlerdir." },
+    { "question": "Scratch'te 14 mod 4 sonucu kaçtır?", "options": ["2", "3", "10", "18"], "answer": 0, "why": "14'ün içinde 4 üç kez vardır, 12 eder ve geriye 2 kalır. mod kalanı verir." },
+    { "question": "Koşul: “Bilet var ve yaş 6'dan büyük.” Hangi ziyaretçi içeri girebilir?", "options": ["Biletsiz, 11 yaşında", "Biletli, 5 yaşında", "Biletsiz, 4 yaşında", "Biletli, 9 yaşında"], "answer": 3, "why": "“Ve” kullanıldığında iki koşulun da doğru olması gerekir." },
+    { "question": "Koşul: “Yağmur var veya kar var.” Bu koşul ne zaman yanlış olur?", "options": ["Yalnızca yağmur varken", "Ne yağmur ne kar varken", "Yalnızca kar varken", "Yağmur ve kar birlikte varken"], "answer": 1, "why": "“Veya” için tek doğru yeter, sonuç ancak iki koşul da yanlışsa yanlış olur." },
+    { "question": "Tanesi 12 lira olan silgiden 3 tane ve 10 liralık bir kalem alınıyor. Toplamı hangi işlem bulur?", "options": ["12 + 3 + 10", "(3 + 10) × 12", "(12 × 3) + 10", "(12 + 10) × 3"], "answer": 2, "why": "Önce silgilerin fiyatı 12 × 3 ile bulunur, sonra kalemin 10 lirası eklenir." },
+    { "question": "Yaş 10, 11 ya da 12 ise doğru olan ifade hangisidir?", "options": ["yaş > 9 ve yaş < 13", "yaş > 9 veya yaş < 13", "yaş < 10 ve yaş > 12", "yaş = 10 ve yaş = 12"], "answer": 0, "why": "9'dan büyük ve 13'ten küçük tam sayılar yalnızca 10, 11 ve 12'dir. “Veya” yazılsaydı her yaş uyardı." }
+  ]
+}

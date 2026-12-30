@@ -1,0 +1,194 @@
+{
+  "summary": "Dört hafta sürecek oyun projesi başlıyor. Kod yazmadan önce fikri seçiyor, kuralları yazıyor ve işi bölüşüyoruz.",
+  "goals": [
+    "Oyun fikrini amaç, kural ve bitiş koşuluyla anlatırsın.",
+    "Oyunda gereken kuklaları, değişkenleri ve haberleri listelersin.",
+    "İşi gruptaki kişilere ve haftalara böler, ilk sürümü küçük tutarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Plan neden koddan önce gelir?",
+      "body": [
+        "Plansız başlayan gruplar genellikle ilk dersi karakter seçerek geçirir, sonra oyunun nasıl biteceğini bilmediklerini fark eder. Kâğıtta bir satırı silmek kolaydır, çalışan bir kodu baştan yazmak zordur.",
+        "Bir oyun fikri şu dört soruya cevap verebiliyorsa hazırdır:",
+        {
+          "list": ["Oyuncu neyi yönetiyor?", "Amaç ne?", "Oyuncuyu ne zorluyor?", "Oyun ne zaman ve nasıl bitiyor?"]
+        },
+        "Bu haftadan başlayarak örnek bir oyunu birlikte büyüteceğiz. Sen de kendi grubunla başka bir oyun yapacaksın. Örneği kopyalamak yerine adımlarını kendi fikrine uygula."
+      ]
+    },
+    {
+      "heading": "Örnek oyun: Fidan Nöbeti",
+      "body": [
+        "Okul bahçesindeki fidanın suya ihtiyacı var. Oyuncu bir kovayla yağmur damlalarını toplar, kuru yapraklardan kaçar.",
+        {
+          "table": {
+            "head": ["Plan başlığı", "Karar"],
+            "rows": [
+              ["Oyuncu neyi yönetir?", "Sol ve sağ okla hareket eden kovayı"],
+              ["Amaç", "10 damla toplayıp fidanı büyütmek"],
+              ["Zorluk", "Kovaya düşen her kuru yaprak 1 can götürür"],
+              ["Kazanma", "Su 10 olunca"],
+              ["Kaybetme", "3 can bitince ya da 45 saniye dolunca"],
+              ["Ekranlar", "Giriş, Bahçe, Kazandın, Kaybettin"]
+            ]
+          }
+        },
+        "Plandan malzeme listesi çıkar:",
+        {
+          "list": [
+            "**Kuklalar:** Kova, Damla, Yaprak, Fidan, Başla düğmesi",
+            "**Değişkenler:** `su`, `can`, `süre`",
+            "**Haberler:** `oyun başladı`, `oyun bitti`",
+            "**Fonksiyon:** Düşen nesneyi yukarıya geri gönderen `başa dön`"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Oyunun akışını çiz",
+      "body": [
+        "Akış şeması, kuralların birbirine nasıl bağlandığını gösterir. Fidan Nöbeti'nin akışı şöyle:",
+        {
+          "flow": [
+            {"shape": "start", "text": "Başla düğmesine basıldı"},
+            {"shape": "process", "text": "su = 0, can = 3, süre = 45"},
+            {"shape": "input", "text": "Ok tuşlarını oku, kovayı hareket ettir"},
+            {
+              "shape": "decision",
+              "text": "Damla kovaya değdi mi?",
+              "yes": "Su 1 artar, damla başa döner.",
+              "no": "Sıradaki soruya geç."
+            },
+            {
+              "shape": "decision",
+              "text": "Yaprak kovaya değdi mi?",
+              "yes": "Can 1 azalır, yaprak başa döner.",
+              "no": "Sıradaki soruya geç."
+            },
+            {
+              "shape": "decision",
+              "text": "Su 10 oldu, can bitti ya da süre doldu mu?",
+              "yes": "Oyunu bitir.",
+              "no": "Ok tuşlarını okuma adımına dön."
+            },
+            {"shape": "end", "text": "Sonuç ekranını göster"}
+          ]
+        },
+        "Şemadaki her karar kutusu ileride bir koşul bloğu, geri dönüş oku ise bir döngü olacak."
+      ]
+    },
+    {
+      "heading": "İşi böl, ilk sürümü küçük tut",
+      "body": [
+        {
+          "table": {
+            "head": ["Hafta", "Yapılacak iş", "Bitince elde ne olur?"],
+            "rows": [
+              ["27", "Plan ve akış şeması", "Planı yazılı bir oyun"],
+              ["29", "Dekorlar, kostümler, düğme", "Başlayan ve kovası hareket eden oyun"],
+              ["30", "Puan, can, süre, bitiş", "Baştan sona oynanan oyun"],
+              ["31", "Test, düzeltme, değerlendirme", "Başkasının da oynayabildiği oyun"]
+            ]
+          }
+        },
+        "Herkesin bir görevi olsun: çizim, kod, metinler, test. Görevler haftadan haftaya değişsin ki yalnızca bir kişi kod yazmasın. Küçük bir grupta bir kişi iki görev alabilir.",
+        {
+          "note": "Fikirleri ikiye ayır: **olmazsa olmaz** ve **zaman kalırsa**. Fidan Nöbeti'nde damla ve süre olmazsa olmazdır. Müzik, ikinci bölüm ve rekor zaman kalırsa eklenir."
+        }
+      ]
+    }
+  ],
+  "terms": [
+    {
+      "term": "Proje planı",
+      "meaning": "Neyin, ne zaman ve kim tarafından yapılacağını gösteren yazılı karar listesi."
+    },
+    {
+      "term": "Oyun kuralı",
+      "meaning": "Oyunda neyin puan kazandırdığını, neyin kaybettirdiğini belirten karar."
+    },
+    {
+      "term": "Bitiş koşulu",
+      "meaning": "Oyunun kazanılarak ya da kaybedilerek sona ermesini sağlayan durum."
+    },
+    {
+      "term": "İlk sürüm",
+      "meaning": "Yalnızca olmazsa olmaz özellikleri içeren, baştan sona çalışan en küçük hâl."
+    },
+    {"term": "Görev paylaşımı", "meaning": "İşin gruptaki kişilere adil biçimde bölünmesi."}
+  ],
+  "activity": {
+    "title": "Oyun planı kartı",
+    "duration": "40 dakika",
+    "materials": ["A4 kâğıt", "kalem", "numara yazılı küçük kâğıtlar"],
+    "steps": [
+      "Numara çekerek üç ya da dört kişilik gruplar oluşturun. Görevleri belirleyin: çizim, kod, metin, test.",
+      "Herkes sessizce bir fikir yazsın, sonra sırayla okuyun. Dört soruya en açık cevabı veren fikri seçin.",
+      "A4 kâğıda örnekteki gibi bir plan tablosu çizin ve doldurun: oyuncu, amaç, zorluk, kazanma, kaybetme, ekranlar.",
+      "Kukla, değişken ve haber listelerini çıkarın. Beşten fazla kuklanız varsa hangisinin zaman kalırsa listesine gideceğine karar verin.",
+      "Oyunun akış şemasını çizin. Kazanma ve kaybetme yollarının ikisi de bitişe ulaşsın.",
+      "Planınızı başka bir gruba verin. Size hiç soru sormadan oyunu anlatabiliyorlarsa plan yeterince açıktır. Anlatamıyorlarsa eksik yeri tamamlayın."
+    ]
+  },
+  "worksheet": [
+    "Kendi oyununun amacını tek cümleyle yaz.",
+    "Oyununda hangi değişkenler olacak? Her birinin başlangıç değerini yaz.",
+    "Oyunun kazanma ve kaybetme koşullarını `>` , `<` ve `=` işaretleriyle yaz.",
+    "Olmazsa olmaz ve zaman kalırsa listelerine üçer madde yaz.",
+    "Planı olan bir grup ile olmayan bir grup arasında üçüncü haftada nasıl bir fark görülür?"
+  ],
+  "quiz": [
+    {
+      "question": "Bir grup oyun fikrini şöyle anlatıyor: \"Bir uzay gemisi var, meteorlardan kaçıyor.\" Planda hangi önemli bilgi eksiktir?",
+      "options": ["Oyuncunun kaçtığı nesne", "Oyunun nasıl biteceği", "Oyundaki karakter", "Oyunun geçtiği ortam"],
+      "answer": 1,
+      "why": "Gemi, meteor ve uzay söylenmiş, ama kazanma ya da kaybetme koşulu belirtilmemiştir."
+    },
+    {
+      "question": "Oyun projesinde ilk sürüm nasıl olmalıdır?",
+      "options": [
+        "Bütün bölümleri tamamlanmış ve müzikli",
+        "Yalnızca çizimleri bitmiş, kodsuz",
+        "Her fikri içeren ama yarım kalmış",
+        "Az özellikli ama baştan sona çalışan"
+      ],
+      "answer": 3,
+      "why": "Önce küçük ve çalışan bir oyun kurulur. Yeni özellikler onun üstüne eklenir."
+    },
+    {
+      "question": "Bir akış şemasında \"Can bitti mi?\" kutusu Scratch'te en çok hangisine dönüşür?",
+      "options": ["Eğer bloğuna", "Dekor resmine", "Ses bloğuna", "Kukla adına"],
+      "answer": 0,
+      "why": "Cevabı evet ya da hayır olan karar kutuları koşul bloklarıyla kurulur."
+    },
+    {
+      "question": "Bir oyunda oyuncu 5 anahtar toplayınca kapı açılıyor. Plandaki hangi listeye `anahtar sayısı` yazılır?",
+      "options": ["Haberler", "Dekorlar", "Değişkenler", "Kostümler"],
+      "answer": 2,
+      "why": "Oyun sırasında değişen ve saklanması gereken sayılar değişkendir."
+    },
+    {
+      "question": "Projenin bitmesine bir hafta var ve grup üç yeni özellik daha eklemek istiyor. En doğru karar hangisidir?",
+      "options": [
+        "Üç özelliğe birden başlamak",
+        "Önce temel oyunu bitirip test etmek",
+        "Temel oyunu silip yenisini kurmak",
+        "Testten vazgeçip süs eklemek"
+      ],
+      "answer": 1,
+      "why": "Çalışan bir oyun, yarım kalmış birçok özellikten daha değerlidir."
+    },
+    {
+      "question": "Bir grupta görev paylaşımı nasıl daha adil olur?",
+      "options": [
+        "Kodun tamamını grubun en hızlı üyesi yazar.",
+        "Görevi olmayanlar sırayla izler.",
+        "İşi en son gelen kişi tamamlar.",
+        "Görevler yazılır ve haftalara göre değişir."
+      ],
+      "answer": 3,
+      "why": "Yazılı ve değişen görevler herkesin hem katkı vermesini hem öğrenmesini sağlar."
+    }
+  ]
+}

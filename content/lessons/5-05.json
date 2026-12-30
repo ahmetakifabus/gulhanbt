@@ -1,0 +1,139 @@
+{
+  "summary": "Bilgisayar tek bir parça değil, birlikte çalışan bir takımdır. Donanımı, yazılımı ve ikisi arasındaki ilişkiyi inceliyor, basit sorunları adım adım çözüyoruz.",
+  "goals": [
+    "Donanım ile yazılımı ayırır, birbirine neden ihtiyaç duyduklarını açıklarsın.",
+    "Kasanın içindeki temel parçaların görevlerini söylersin.",
+    "Çalışmayan bir bilgisayarda basit nedenleri sırayla kontrol edersin."
+  ],
+  "sections": [
+    {
+      "heading": "Donanım ve yazılım",
+      "body": [
+        "Bilgisayarın elle tutulan bütün parçalarına **donanım** denir. Ekran, klavye ve kasanın içindeki kartlar donanımdır. Donanıma ne yapacağını söyleyen komutların bütününe **yazılım** ya da program denir. Yazılıma dokunamazsın, ama yaptığı işi ekranda görürsün.",
+        "Bunu bir bağlama gibi düşün: Bağlama donanım, çalınan ezgi yazılımdır. Ezgi olmadan bağlama susar, bağlama olmadan ezgi duyulmaz. Bilgisayarda da biri eksikse sistem çalışmaz.",
+        {
+          "table": {
+            "head": ["Soru", "Donanım", "Yazılım"],
+            "rows": [
+              ["Dokunabilir miyim?", "Evet", "Hayır"],
+              ["Örnek", "Fare, ekran, işlemci", "Pardus, LibreOffice Writer, Scratch"],
+              ["Bozulursa?", "Onarılır ya da parça değişir.", "Güncellenir ya da yeniden kurulur."]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Kasanın içindeki takım",
+      "body": [
+        "Dizüstü bilgisayarda, tablette ve telefonda da aynı görevleri yapan parçalar vardır. Yalnızca daha küçüktürler.",
+        {
+          "table": {
+            "head": ["Parça", "Görevi", "Benzetme"],
+            "rows": [
+              ["İşlemci (CPU)", "Komutları uygular, hesapları yapar.", "Yemeği pişiren aşçı"],
+              ["Bellek (RAM)", "O anda kullanılanları geçici olarak tutar.", "Mutfak tezgâhı"],
+              ["Depolama birimi", "Dosya ve programları kalıcı olarak saklar.", "Kiler"],
+              ["Anakart", "Bütün parçaları birbirine bağlar.", "Mutfağın kendisi"],
+              ["Güç kaynağı", "Prizden gelen elektriği parçalara uygun hâle getirir.", "Mutfağın elektriği"]
+            ]
+          }
+        },
+        "**RAM geçicidir.** Kaydetmediğin yazı RAM'de durur. Elektrik kesilirse silinir. Kaydettiğinde yazı depolama birimine geçer ve bilgisayar kapansa da kalır. Çalışırken sık sık `Ctrl` + `S` tuşlarına basmanın nedeni budur."
+      ]
+    },
+    {
+      "heading": "Yazılım türleri ve işletim sistemi",
+      "body": [
+        "Yazılımları iki büyük gruba ayırabiliriz:",
+        {
+          "list": [
+            "**Sistem yazılımı:** Bilgisayarın çalışmasını sağlar. En önemlisi **işletim sistemidir**.",
+            "**Uygulama yazılımı:** Belirli bir işi yapmanı sağlar. Yazı yazmak, resim çizmek, müzik dinlemek gibi."
+          ]
+        },
+        "İşletim sistemi, donanım ile uygulamalar arasında yöneticilik yapar. Belleği programlara paylaştırır, dosyaları düzenler, yazıcı gibi cihazlarla konuşur. Ekrandaki pencere, simge ve menülerden oluşan bölüme **arayüz** denir. Sen işletim sistemini arayüz sayesinde kullanırsın.",
+        {
+          "table": {
+            "head": ["Cihaz", "İşletim sistemi örnekleri"],
+            "rows": [
+              ["Bilgisayar", "Pardus, Windows, macOS"],
+              ["Telefon ve tablet", "Android, iOS"]
+            ]
+          }
+        },
+        "**Pardus**, Türkiye'de TÜBİTAK tarafından geliştirilen, Linux tabanlı, ücretsiz bir işletim sistemidir. Kaynak kodu açıktır; yani isteyen herkes programın nasıl yazıldığını inceleyebilir."
+      ]
+    },
+    {
+      "heading": "Bir harfin yolculuğu",
+      "body": [
+        "Parçalar arasındaki ilişkiyi görmek için klavyede `A` tuşuna bastığını düşün:",
+        {
+          "steps": [
+            "Klavye, basılan tuşun sinyalini bilgisayara gönderir.",
+            "İşletim sistemi sinyali alır, hangi programın açık olduğuna bakar.",
+            "İşlemci, yazı programının komutlarını uygular. Harf RAM'e yerleşir.",
+            "Ekran, harfi sana gösterir.",
+            "Kaydettiğinde harf, yazının geri kalanıyla birlikte depolama birimine yazılır."
+          ]
+        },
+        "Bu yolculukta hem donanım hem yazılım görev aldı. Hepsi göz açıp kapayıncaya kadar olup bitti."
+      ]
+    },
+    {
+      "heading": "Bilgisayar açılmıyorsa",
+      "body": [
+        "Sorun çözerken rastgele düğmelere basmak yerine en basit nedenden başla. Bir seferde tek bir şeyi kontrol et.",
+        {
+          "flow": [
+            { "shape": "start", "text": "Ekran karanlık" },
+            { "shape": "decision", "text": "Kasanın ışığı yanıyor mu?", "yes": "Kasa açık, sonraki soruya geç.", "no": "Güç düğmesine bas. Yine yanmazsa fişe bakması için öğretmenine haber ver." },
+            { "shape": "decision", "text": "Ekranın ışığı yanıyor mu?", "yes": "Fareyi oynat, bilgisayar uykuda olabilir.", "no": "Ekranın güç düğmesine bas." },
+            { "shape": "decision", "text": "Görüntü geldi mi?", "yes": "Sorun çözüldü.", "no": "Yaptıklarını öğretmenine sırayla anlat." },
+            { "shape": "end", "text": "Çalışmaya dön" }
+          ]
+        },
+        "Hoparlörden ses gelmiyorsa da aynı yolu izle: Önce ses kısık mı, sonra hoparlör açık mı, en son doğru çıkış seçili mi? Program donduysa bu çoğu zaman yazılım sorunudur; programı kapatıp yeniden açmak yetebilir.",
+        { "note": "Kasayı açma, elektrik kablolarını çekiştirme. Bunlar yetişkinlerin işidir." }
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Donanım", "meaning": "Bilgisayarın elle tutulabilen parçaları." },
+    { "term": "Yazılım", "meaning": "Donanıma ne yapacağını söyleyen komutların bütünü." },
+    { "term": "İşlemci (CPU)", "meaning": "Komutları uygulayan ve hesapları yapan parça." },
+    { "term": "RAM", "meaning": "Çalışan programların verilerini geçici olarak tutan bellek." },
+    { "term": "İşletim sistemi", "meaning": "Donanımı ve uygulamaları yöneten temel yazılım." },
+    { "term": "Arayüz", "meaning": "Kullanıcının programla iletişim kurduğu ekran, düğme ve menüler." }
+  ],
+  "activity": {
+    "title": "İnsan bilgisayar",
+    "duration": "30 dakika",
+    "materials": ["kâğıt", "kalem", "bant", "altı isim kartı"],
+    "steps": [
+      "Altı kişilik gruplar kurun. Roller: klavye, işletim sistemi, işlemci, RAM, depolama birimi, ekran. Rolünüzü kâğıda yazıp üzerinize bantlayın.",
+      "Klavye, kısa bir toplama işlemini kâğıda yazıp işletim sistemine versin. Örnek: 7 + 5.",
+      "İşletim sistemi kâğıdı RAM'e götürsün. İşlemci RAM'deki işlemi yapıp sonucu altına yazsın.",
+      "Ekran, sonucu sınıfa yüksek sesle okusun.",
+      "Öğretmen “Elektrik kesildi” desin. RAM elindeki kâğıdı yere bıraksın. Sonuca ne oldu, konuşun.",
+      "Oyunu bir daha oynayın. Bu kez elektrik kesilmeden önce kâğıdın bir kopyası depolama birimine verilsin.",
+      "Rollerden birini oyundan çıkarın. Hangi iş yapılamaz oldu, gruptan biri açıklasın."
+    ]
+  },
+  "worksheet": [
+    "Şunları donanım ve yazılım diye ayır: fare, Scratch, işlemci, Pardus, ekran, LibreOffice Writer.",
+    "RAM ile depolama biriminin farkını, elektrik kesintisi örneğiyle anlat.",
+    "İşletim sisteminin yaptığı üç işi yaz.",
+    "Hoparlörden ses gelmiyor. Kontrol edeceğin üç şeyi sırasıyla yaz.",
+    "Kasadaki parçalar için kendi benzetmeni kur. Örneğin bir futbol takımında işlemci kim olurdu?"
+  ],
+  "quiz": [
+    { "question": "Aşağıdakilerden hangisi yazılımdır?", "options": ["Anakart", "Pardus", "Ekran", "İşlemci"], "answer": 1, "why": "Pardus bir işletim sistemidir, yani komutlardan oluşur. Ötekiler elle tutulan parçalardır." },
+    { "question": "Zeynep yazısını kaydetmeden elektrik kesildi ve yazı kayboldu. Yazı hangi parçada duruyordu?", "options": ["Güç kaynağında", "Depolama biriminde", "Klavyede", "RAM'de"], "answer": 3, "why": "Kaydedilmeyen çalışma RAM'de tutulur. RAM, elektrik kesilince içindekileri kaybeder." },
+    { "question": "Donanımı yöneten ve uygulamaların çalışmasını sağlayan yazılım hangisidir?", "options": ["İşletim sistemi", "Sunum programı", "Çizim programı", "Oyun uygulaması"], "answer": 0, "why": "İşletim sistemi belleği, dosyaları ve bağlı cihazları yönetir. Ötekiler belirli bir iş için kullanılan uygulamalardır." },
+    { "question": "Komutları uygulayan ve hesaplamaları yapan parça hangisidir?", "options": ["Güç kaynağı", "Hoparlör", "İşlemci", "Ekran"], "answer": 2, "why": "İşlemci (CPU), programların komutlarını tek tek uygulayan parçadır." },
+    { "question": "Ekran karanlık ama kasanın ışığı yanıyor. Önce neyi denemek mantıklıdır?", "options": ["Kasanın kapağını açmak", "Ekranın güç düğmesini kontrol etmek", "İşletim sistemini yeniden kurmak", "Yeni bir işlemci satın almak"], "answer": 1, "why": "Sorun çözerken en kolay ve en olası nedenden başlanır. Kasa çalışıyorsa ekran kapalı olabilir." },
+    { "question": "Bütün parçaları sağlam bir bilgisayarda hiç yazılım yoksa ne olur?", "options": ["Bilgisayar daha hızlı çalışır.", "Yalnızca internete bağlanabilir.", "Dosyalar kendiliğinden oluşur.", "Parçalar ne yapacağını bilemez."], "answer": 3, "why": "Donanım, ne yapacağını yazılımdan öğrenir. Komut yoksa parçalar işe yaramaz." }
+  ]
+}

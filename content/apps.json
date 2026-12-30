@@ -1,0 +1,20 @@
+{
+  "games": [
+    { "slug": "letter-rain", "title": "Harf Yağmuru", "text": "Harfler yere düşmeden klavyede bul.", "how": "Düşen harfe klavyeden bas. Harf yere değerse bir can gider. Türkçe Q klavyeye göre hazırlandı.", "skill": "Klavye" },
+    { "slug": "mouse-track", "title": "Fare Parkuru", "text": "Tıkla, çift tıkla, sürükle, sağ tıkla.", "how": "Beş durak var. Her durakta senden istenen fare hareketini yap, süreni kısalt.", "skill": "Fare" },
+    { "slug": "find-pair", "title": "Eşini Bul", "text": "Bilişim terimini anlamıyla eşleştir.", "how": "İki kart aç. Terim ile anlamı eşleşirse kartlar açık kalır.", "skill": "Hafıza" },
+    { "slug": "word-hunt", "title": "Kelime Avı", "text": "Harflerin arasına saklanan terimleri bul.", "how": "Kelimenin ilk harfinden son harfine kadar sürükle ya da iki ucuna sırayla dokun.", "skill": "Terimler" },
+    { "slug": "sort-devices", "title": "Hangi Birim?", "text": "Donanımları giriş, çıkış ve depolama diye ayır.", "how": "Ortadaki parça hangi birimse o kutuyu seç. Bazı parçalar hem giriş hem çıkış birimidir.", "skill": "Donanım" },
+    { "slug": "code-path", "title": "Yolu Kodla", "text": "Komutları sırala, robotu hedefe götür.", "how": "Komutları sırayla ekle, sonra çalıştır. İlerleyen bölümlerde tekrar bloğu kullanman gerekir.", "skill": "Algoritma" },
+    { "slug": "password-lab", "title": "Şifre Laboratuvarı", "text": "Zayıf şifreyi yakala, güçlüsünü kur.", "how": "Önce şifreleri güçlü ve zayıf diye ayır, sonra kurallara uyan bir şifre kur. Buraya gerçek şifreni yazma.", "skill": "Güvenlik" },
+    { "slug": "binary-lights", "title": "Işıkla Say", "text": "Lambaları yakıp ikilik sayıyı oluştur.", "how": "Her lambanın bir değeri var. Yanan lambaların toplamı istenen sayıya eşit olsun.", "skill": "İkilik sayı" }
+  ],
+  "tools": [
+    { "slug": "countdown", "title": "Geri Sayım", "text": "Etkinlik süresini tahtada göster.", "how": "Hazır sürelerden birini seç ya da dakikayı kendin yaz." },
+    { "slug": "picker", "title": "Öğrenci Seçici", "text": "Listeden rastgele bir isim çek.", "how": "İsimleri her satıra bir tane gelecek şekilde yaz. Liste yalnızca bu bilgisayarda kalır." },
+    { "slug": "groups", "title": "Grup Yapıcı", "text": "Sınıfı birkaç saniyede gruplara böl.", "how": "Listeyi yaz, grup sayısını ya da grup büyüklüğünü seç." },
+    { "slug": "board", "title": "Yazı Tahtası", "text": "Tahtaya yaz, çiz, resim olarak kaydet.", "how": "Kalem, tahta kalemi ya da parmakla çiz. Çizimi PNG olarak indirebilirsin." },
+    { "slug": "noise", "title": "Gürültü Ölçer", "text": "Sınıfın sesini göstergede izle.", "how": "Mikrofona izin ver. Gösterge kabaca bir seviye verir, desibel ölçmez. Ses kaydedilmez." },
+    { "slug": "scoreboard", "title": "Puan Tablosu", "text": "Takımların puanını tut.", "how": "Takım ekle, artı ve eksi düğmeleriyle puan ver." }
+  ]
+}

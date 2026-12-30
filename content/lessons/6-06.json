@@ -1,0 +1,116 @@
+{
+  "summary": "Sesin bilgisayara nasıl girdiğini öğreniyor, Audacity ekranını tanıyoruz. Ardından hazırlayacağımız ses dosyasının senaryosunu yazıyoruz.",
+  "goals": [
+    "Sesin mikrofondan dosyaya, dosyadan hoparlöre giden yolunu anlatırsın.",
+    "Audacity'de sesi seçer, keser ve temel etkileri uygularsın.",
+    "Dinleyicisi ve amacı belli bir ses dosyası için kısa bir senaryo yazarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Sesin bilgisayara yolculuğu",
+      "body": [
+        "Ses, havada yayılan bir titreşimdir. Bilgisayar titreşimi doğrudan saklayamaz, onu sayılara çevirir.",
+        {
+          "steps": [
+            "**Mikrofon** titreşimi elektrik sinyaline çevirir.",
+            "**Ses kartı** bu sinyali saniyede binlerce kez ölçer ve sayılara dönüştürür.",
+            "**Ses düzenleme programı** sayıları dosyaya kaydeder, ekranda dalga olarak çizer.",
+            "Dinlerken yol tersine döner. Ses kartı sayıları sinyale çevirir, **hoparlör** ya da **kulaklık** sinyali yeniden titreşim yapar."
+          ]
+        },
+        "Ekrandaki dalga yükseldikçe ses şiddetlidir. Düz çizgi sessizliktir. Bu sayede boşlukları dinlemeden, bakarak bulabilirsin."
+      ]
+    },
+    {
+      "heading": "Audacity ekranı",
+      "body": [
+        "**Audacity**, ses kaydetmek ve düzenlemek için kullanılan ücretsiz bir programdır, Pardus'ta da çalışır. Düğmelerin yeri ve adı sürüme göre biraz değişebilir.",
+        {
+          "table": {
+            "head": ["Bölüm ya da komut", "Ne işe yarar?"],
+            "rows": [
+              ["Oynat, Durdur, Kayıt", "Sesi dinletir, durdurur, mikrofondan kayıt alır"],
+              ["İz", "Sesin dalga olarak göründüğü satırdır. Konuşma bir ize, müzik başka bir ize konur"],
+              ["Seçim aracı", "Fareyle sürükleyerek sesin bir bölümünü seçer"],
+              ["Dosya menüsü", "İçe aktarır, projeyi kaydeder, ses dosyası olarak dışa aktarır"],
+              ["Etkiler menüsü", "Sesi yükseltme, gürültü azaltma, yankı gibi işlemleri yapar"]
+            ]
+          }
+        },
+        "Bir parçayı kesmek için sesi durdur, parçayı fareyle seç ve `Delete` tuşuna bas. Yanlış yaparsan `Ctrl+Z` ile geri al. Program kayıttayken ya da duraklatılmışken bazı komutlar soluk görünür. Önce Durdur düğmesine bas."
+      ]
+    },
+    {
+      "heading": "Sık kullanılan etkiler",
+      "body": [
+        {
+          "list": [
+            "**Artarak gir (Fade In):** Seçilen bölüm sessizden başlayıp yükselir. Müziğin başına uygundur.",
+            "**Azalarak çık (Fade Out):** Seçilen bölüm yavaşça sessizleşir. Müziğin sonuna uygundur.",
+            "**Perdeyi değiştir (Change Pitch):** Sesi inceltir ya da kalınlaştırır.",
+            "**Tempoyu değiştir (Change Tempo):** Perdeyi bozmadan hızlandırır ya da yavaşlatır.",
+            "**Gürültü azaltma (Noise Reduction):** Sabit bir uğultuyu hafifletir."
+          ]
+        },
+        "Etki uygulamadan önce sesi seçmelisin. Etkiyi az kullan. Çok fazla gürültü azaltma konuşmayı boğuk ve metalik yapar.",
+        "Yapay zekâ destekli bazı araçlar yazıyı seslendirebilir ya da gürültüyü kendiliğinden temizleyebilir. Hızlıdırlar, ama vurguyu yanlış yapabilir, özel adları hatalı okuyabilirler. Sonucu mutlaka dinleyip kontrol etmek gerekir."
+      ]
+    },
+    {
+      "heading": "Kayıttan önce senaryo",
+      "body": [
+        "İyi bir ses dosyası mikrofonun başında değil, kâğıtta başlar. Önce bir ihtiyacı belirle. Örneğin görme engelli ziyaretçiler için kütüphaneye giden yolu anlatan bir ses kaydı gerçek bir sorunu çözer.",
+        {
+          "table": {
+            "head": ["Karar", "Örnek"],
+            "rows": [
+              ["Amaç", "Ziyaretçiyi giriş kapısından kütüphaneye ulaştırmak"],
+              ["Dinleyici", "Okulu ilk kez gören kişiler"],
+              ["Süre", "30 ile 45 saniye"],
+              ["Konuşma", "“Kapıdan girince on adım düz yürü. Sağında merdiven var.”"],
+              ["Ses etkisi", "Kapı gıcırtısı, ayak sesi, sayfa çevirme"],
+              ["Müzik", "Girişte üç saniye, konuşma başlayınca kısılır"]
+            ]
+          }
+        },
+        "Dinleyici görüntüyü göremez. “Şuradan git” cümlesi ona bir şey anlatmaz. Yönü, sayıyı ve yeri sözle söyle.",
+        "Senaryoyu bitirince sesli oku ve süre tut. Takıldığın cümleyi kısalt. Bir arkadaşın dinleyip ne anladığını söylesin."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Ses kartı", "meaning": "Ses sinyalini sayılara, sayıları da ses sinyaline çeviren donanım." },
+    { "term": "İz", "meaning": "Ses düzenleme programında sesin yerleştirildiği katman." },
+    { "term": "Etki (efekt)", "meaning": "Sesin şiddetini, hızını ya da niteliğini değiştiren işlem." },
+    { "term": "Senaryo", "meaning": "Kimin ne söyleyeceğini ve hangi seslerin nerede duyulacağını gösteren plan." },
+    { "term": "Kurgu", "meaning": "Parçaları anlamlı bir sırayla bir araya getirme." }
+  ],
+  "activity": {
+    "title": "Beş satırlık ses senaryosu",
+    "duration": "40 dakika",
+    "materials": ["kâğıt", "kalem", "bilgisayar", "Audacity", "varsa kulaklık"],
+    "steps": [
+      "Audacity'de `Oluştur` menüsünden ritim izi ya da ton ekle. Bir bölümünü seçip sil, sonra `Ctrl+Z` ile geri al.",
+      "Son iki saniyeyi seç, Etkiler menüsünden azalarak çık etkisini uygula ve dinle. Bu dosya deneme içindir.",
+      "Üç kişilik gruplar kurun ve bir konu seçin: okulda yol tarifi, doğa olayını anlatan kısa hikâye, su tasarrufu duyurusu, bir tekerlemenin seslendirilmesi.",
+      "Kâğıda amaç, dinleyici ve süreyi yazın. Kişi adı ve gerçek adres kullanmayın.",
+      "Üç sütunlu bir tablo çizin: süre, konuşma, ses etkisi ya da müzik. En az beş satır doldurun.",
+      "Senaryoyu mırıldanarak okuyup süre tutun. Uzunsa kısaltın.",
+      "Başka bir grupla kâğıtları değişin. Birbirinize anlaşılmayan bir yeri ve beğendiğiniz bir yeri yazın. Senaryoyu saklayın, gelecek hafta seslendireceğiz."
+    ]
+  },
+  "worksheet": [
+    "Sesin mikrofondan başlayıp hoparlörde biten yolunu sırayla yaz.",
+    "Audacity'de iki farklı iz kullanmak neden işini kolaylaştırır?",
+    "Görme engelli bir ziyaretçi için “Şuradan dön, orada” cümlesini anlaşılır hâle getir.",
+    "Okulun için gerçek bir ihtiyaca yarayacak bir ses dosyası fikri yaz. Amacını ve dinleyicisini belirt."
+  ],
+  "quiz": [
+    { "question": "Mikrofondan gelen sinyali bilgisayarın saklayabileceği sayılara hangi donanım çevirir?", "options": ["Hoparlör", "Ses kartı", "Ekran", "Yazıcı"], "answer": 1, "why": "Ses kartı sinyali saniyede binlerce kez ölçerek sayılara dönüştürür." },
+    { "question": "Audacity'de dalga çizgisinin dümdüz olduğu bölüm ne anlatır?", "options": ["Orada ses yok ya da çok azdır", "Ses orada çok yüksektir", "Dosya orada bozulmuştur", "Orada iki müzik birlikte çalar"], "answer": 0, "why": "Dalganın yüksekliği sesin şiddetini gösterir, düz çizgi sessizlik demektir." },
+    { "question": "Müziğin sonda birden kesilmesi yerine yavaşça sessizleşmesi isteniyor. Hangi etki uygulanmalıdır?", "options": ["Artarak gir", "Perdeyi değiştir", "Gürültü azaltma", "Azalarak çık"], "answer": 3, "why": "Azalarak çık etkisi seçilen bölümün ses düzeyini sona doğru sıfıra indirir." },
+    { "question": "Konuşmayı ve arka plan müziğini ayrı izlere koymanın yararı nedir?", "options": ["Dosyanın adı kendiliğinden yazılır", "Mikrofona gerek kalmaz", "Müzik konuşmaya dokunmadan kısılabilir", "Kayıt internette yayımlanır"], "answer": 2, "why": "Her iz ayrı düzenlenir, böylece müzikte yapılan değişiklik konuşmayı etkilemez." },
+    { "question": "Ses kaydıyla yol tarif eden bir senaryoda hangi cümle en kullanışlıdır?", "options": ["Şuradan gidince hemen görürsün.", "Merdiveni geç, soldaki ikinci kapıdan gir.", "Resimdeki okun gösterdiği yere git.", "Biraz ileride, bildiğin yerde."], "answer": 1, "why": "Dinleyici görüntüyü göremez, bu yüzden yön ve sıra sözle açıkça söylenmelidir." },
+    { "question": "Ses dosyası hazırlayan bir grup senaryoyu kayıttan önce neden süre tutarak okumalıdır?", "options": ["Metnin uzunluğunu görmek için", "Mikrofonun fiyatını öğrenmek için", "Dosya uzantısını değiştirmek için", "Ses kartını hızlandırmak için"], "answer": 0, "why": "Sesli okuma, metnin hedef süreye sığıp sığmadığını ve zor söylenen cümleleri gösterir." }
+  ]
+}

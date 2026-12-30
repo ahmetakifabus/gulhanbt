@@ -1,0 +1,119 @@
+{
+  "summary": "Arama motoruna daha açık komutlar vermeyi öğreniyoruz. Tırnak, eksi, site: ve filetype: gibi işaretlerle aradığımızı daha hızlı buluyor, sonucu denetliyoruz.",
+  "goals": [
+    "Aradığın bilgiye uygun arama aracını seçersin.",
+    "Tırnak, eksi, site:, filetype: ve intitle: işaretlerini kullanarak aramayı daraltırsın.",
+    "Bulduğun bilginin kaynağını, tarihini ve amacını denetlersin."
+  ],
+  "sections": [
+    {
+      "heading": "Arama motoru sayfaları nasıl buluyor?",
+      "body": [
+        "Arama motoru, sen aradığın anda bütün interneti gezmez. İşin büyük bölümünü önceden yapar.",
+        {
+          "steps": [
+            "**Tarama:** Otomatik programlar bağlantıları izleyerek sayfaları gezer.",
+            "**Dizinleme:** Sayfada geçen sözcükler, kitabın arkasındaki dizine benzer dev bir listeye yazılır.",
+            "**Sıralama:** Sen arama yapınca listedeki uygun sayfalar, konuya yakınlık gibi birçok ölçüte göre dizilir."
+          ]
+        },
+        "İlk sırada çıkan sayfa en doğru sayfa olmak zorunda değildir. Bazı sonuçlar reklamdır ve yanında “sponsorlu” gibi bir yazı bulunur. Bazı arama motorları en üstte yapay zekâ ile yazılmış bir özet de gösterir. Bu özet hata içerebilir, kaynağını açıp okumadan ödevine yazma."
+      ]
+    },
+    {
+      "heading": "İşe uygun arama aracı",
+      "body": [
+        "Google, Bing, Yandex ve DuckDuckGo genel arama motorlarıdır. Aynı sözcük her birinde farklı sıralanabilir. Bazen de genel arama yerine doğrudan ilgili kaynağa gitmek daha hızlıdır.",
+        {
+          "table": {
+            "head": ["İhtiyacın", "Nereye bakabilirsin?"],
+            "rows": [
+              ["Bir sözcüğün anlamı ve yazılışı", "Türk Dil Kurumu sözlükleri"],
+              ["Hava durumu", "Meteoroloji Genel Müdürlüğü"],
+              ["Nüfus gibi resmî sayılar", "Türkiye İstatistik Kurumu"],
+              ["Ders içeriği", "EBA"],
+              ["Bilimsel makale", "Akademik arama araçları, öğretmeninle birlikte"]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Aramayı daraltan işaretler",
+      "body": [
+        "Bu işaretlere **arama operatörü** denir. En yaygın olanlar şunlardır:",
+        {
+          "table": {
+            "head": ["Yazım", "Ne yapar?", "Örnek"],
+            "rows": [
+              ["`\"...\"`", "Sözcükleri aynı sırayla ve birlikte arar", "`\"yerli malı haftası\"`"],
+              ["`-`", "O sözcüğün geçtiği sonuçları çıkarır", "`kaplan -futbol`"],
+              ["`site:`", "Yalnız verilen sitede ya da alan adında arar", "`deprem çantası site:gov.tr`"],
+              ["`filetype:`", "Yalnız verilen dosya türünü arar", "`su döngüsü filetype:pdf`"],
+              ["`intitle:`", "Sözcüğü sayfa başlığında arar", "`intitle:göbeklitepe`"]
+            ]
+          }
+        },
+        "İki noktadan sonra boşluk bırakma. Eksi işareti de sözcüğe bitişik olmalı, ondan önce bir boşluk bulunmalıdır. Her arama motoru bütün işaretleri aynı biçimde desteklemez. Sonuç beklediğin gibi değilse gelişmiş arama sayfasını ya da tarih, dil ve görsel gibi süzgeçleri dene.",
+        "İşaretleri birlikte kullanabilirsin. `\"geri dönüşüm\" ilkokul filetype:pdf site:gov.tr` araması, kamu kurumlarının sitelerindeki ilgili PDF dosyalarını arar."
+      ]
+    },
+    {
+      "heading": "Bulduğunu denetleme listesi",
+      "body": [
+        {
+          "list": [
+            "**Kim yazmış?** Yazarı ya da kurumu belli mi?",
+            "**Ne zaman?** Konu değişen bir konuysa bilgi güncel mi?",
+            "**Neden?** Bilgi mi veriyor, bir şey mi satıyor, yoksa seni kızdırıp tıklatmak mı istiyor?",
+            "**Başka kim söylüyor?** Birbirinden kopyalamayan en az iki güvenilir kaynak aynı bilgiyi veriyor mu?"
+          ]
+        },
+        "Alan adı ipucu verir. `.gov.tr` devlet kurumlarına, `.edu.tr` üniversiteler gibi eğitim kurumlarına ayrılmıştır. Yine de her sayfada tarihe ve konuya bak. `.com` sitelerde de iyi ve kötü bilgi bir arada bulunur.",
+        { "note": "Aynı cümle on sitede geçiyorsa bu on kanıt sayılmaz. Hepsi tek bir yanlış kaynaktan kopyalamış olabilir." }
+      ]
+    },
+    {
+      "heading": "Etkileşimli web araçları",
+      "body": [
+        "Bazı siteler yalnız okunmaz, içinde bir şey de üretilir. Tarayıcıda afiş, kavram haritası, anket ya da bilgi yarışması hazırlatan sitelere **Web 2.0 aracı** denir. Kurulum istemezler ve ortak çalışmaya uygundurlar.",
+        "Bir aracı seçerken yalnız güzel görünmesine bakma. Hesap ya da yaş şartı var mı, hangi bilgileri istiyor, çalışmanı bilgisayarına indirebiliyor musun? Hesap isteyen araçları öğretmeninle birlikte kullan. Aynı afişi LibreOffice Impress ile daha hızlı yapabiliyorsan verimli olan odur."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Anahtar kelime", "meaning": "Aranan konuyu en iyi anlatan sözcük." },
+    { "term": "Arama operatörü", "meaning": "Aramayı daraltan ya da yönlendiren özel işaret veya komut." },
+    { "term": "Dizin", "meaning": "Arama motorunun, hangi sözcüğün hangi sayfada geçtiğini tuttuğu liste." },
+    { "term": "Alan adı", "meaning": "Bir sitenin internetteki adı, örneğin meb.gov.tr." },
+    { "term": "Web 2.0 aracı", "meaning": "Kullanıcının tarayıcıda içerik üretip paylaşabildiği site." }
+  ],
+  "activity": {
+    "title": "Arama dedektifleri",
+    "duration": "40 dakika",
+    "materials": ["internete bağlı bilgisayar", "LibreOffice Calc ya da kâğıt"],
+    "steps": [
+      "İkişer kişilik gruplar kurun. Dört sütunlu bir tablo açın: görev, yazdığım arama, bulduğum kaynak, güveniyor muyum.",
+      "Birinci görev: Bir devlet kurumunun yayımladığı, deprem çantasında bulunması gerekenleri anlatan bir sayfa bulun. `site:gov.tr` kullanın.",
+      "İkinci görev: Su tasarrufu hakkında bir PDF bulun. `filetype:pdf` kullanın.",
+      "Üçüncü görev: “Damlaya damlaya göl olur” atasözünün anlamını bulun. Aramayı önce tırnaksız, sonra tırnaklı yapın, ilk beş sonucu karşılaştırın.",
+      "Dördüncü görev: Hayvan olan kaplanı arayın, spor sonuçlarını eksi işaretiyle azaltın.",
+      "Her kaynağı yazar, tarih, amaç ve başka kaynak sorularıyla denetleyin. Son sütuna evet, hayır ya da emin değilim yazıp nedenini ekleyin.",
+      "En çok işinize yarayan aramayı tahtaya yazın. Sınıfın ortak denetim listesini oluşturun."
+    ]
+  },
+  "worksheet": [
+    "Yalnızca devlet kurumlarının sitelerinde “orman yangını” hakkında PDF aramak için ne yazarsın?",
+    "Tırnak işareti kullanmak arama sonuçlarını nasıl değiştirir? Bir örnek ver.",
+    "Arama sonuçlarında ilk sırada çıkan sayfaya neden hemen güvenmemelisin? İki neden yaz.",
+    "Bir sitede “Bu bilgiyi kimse sana söylemez” diye başlayan bir yazı buldun. Dört soruluk listeyle nasıl denetlersin?"
+  ],
+  "quiz": [
+    { "question": "Yalnızca `.gov.tr` uzantılı sitelerde sel hakkında bilgi aramak için hangisi yazılır?", "options": ["`sel -gov.tr`", "`filetype:gov.tr sel`", "`\"sel gov.tr\"`", "`sel site:gov.tr`"], "answer": 3, "why": "site: işareti aramayı verilen site ya da alan adıyla sınırlar." },
+    { "question": "Can, güneş sistemi hakkında yazdırabileceği bir PDF arıyor. Hangi arama en uygundur?", "options": ["`güneş sistemi filetype:pdf`", "`güneş sistemi -pdf`", "`intitle:pdf`", "`site:pdf güneş`"], "answer": 0, "why": "filetype: yalnızca istenen dosya türündeki sonuçları getirir." },
+    { "question": "`penguen -çizgi` araması ne yapar?", "options": ["Yalnız çizgi filmleri gösterir", "Penguen sözcüğünü sonuçlardan çıkarır", "Çizgi sözcüğünün geçtiği sonuçları çıkarır", "İki sözcüğü yan yana arar"], "answer": 2, "why": "Eksi işareti kendisine bitişik sözcüğün geçtiği sayfaları dışarıda bırakır." },
+    { "question": "Bir cümlenin aynen geçtiği sayfaları bulmak isteyen öğrenci ne yapmalıdır?", "options": ["Cümleyi büyük harfle yazmalı", "Cümleyi tırnak içine almalı", "Cümlenin önüne eksi koymalı", "Cümleyi tersten yazmalı"], "answer": 1, "why": "Tırnak, sözcüklerin aynı sırayla ve birlikte aranmasını sağlar." },
+    { "question": "Bir bilgi sekiz sitede aynı cümlelerle yazıyor ama hiçbiri kaynak göstermiyor. En doğru yorum hangisidir?", "options": ["Bilgi tek kaynaktan kopyalanmış olabilir", "Sekiz site yazdığına göre bilgi kesin doğrudur", "Siteler anlaşarak doğruyu yazmıştır", "Aynı cümle çok geçiyorsa kaynağa gerek yoktur"], "answer": 0, "why": "Kopyalanan yazılar ayrı kanıt sayılmaz, bağımsız ve güvenilir kaynaklar aranmalıdır." },
+    { "question": "Arama sonuçlarının üstünde yapay zekâ ile yazılmış bir özet çıktı. Ödev için en doğru kullanım hangisidir?", "options": ["Özeti olduğu gibi ödeve yapıştırmak", "Özet üstte olduğu için doğru kabul etmek", "Yalnız özetin uzunluğuna bakmak", "Bilgiyi özetin kaynaklarından doğrulamak"], "answer": 3, "why": "Yapay zekâ özetleri hatalı olabilir, bilgi asıl kaynaktan denetlenmelidir." }
+  ]
+}

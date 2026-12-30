@@ -1,0 +1,133 @@
+{
+  "summary": "Makineler düşünebilir mi? Yapay zekânın ne olduğunu, insan zekâsından farkını ve kısa tarihini öğreniyor, duyduklarımızı doğruluyoruz.",
+  "goals": [
+    "Yapay zekâ kullanan bir araç ile yalnızca otomatik çalışan bir aracı ayırırsın.",
+    "Yapay zekâ ile insan zekâsının benzer ve farklı yönlerini söylersin.",
+    "Yapay zekâ hakkında duyduğun bir bilgiyi soru sorarak ve kaynak karşılaştırarak doğrularsın."
+  ],
+  "sections": [
+    {
+      "heading": "Yapay zekâ ne demek?",
+      "body": [
+        "**Zekâ**, öğrenme, anlama ve karşılaşılan sorunu çözme yeteneğidir. İnsanın ve hayvanların doğuştan getirdiği zekâya **doğal zekâ** denir. **Yapay zekâ** ise normalde zekâ gerektiren işleri yapabilen bilgisayar sistemleridir. Yüz tanımak, konuşmayı yazıya çevirmek, bir metni başka dile çevirmek bu işlerdendir.",
+        "Her otomatik araç yapay zekâ değildir. Belirli bir kuralı aynen uygulayan araç, öğrenmiş sayılmaz.",
+        {
+          "table": {
+            "head": ["Araç", "Ne yapar?", "Yapay zekâ var mı?"],
+            "rows": [
+              ["Sensörlü lamba", "Hareket olunca yanar.", "Hayır, tek bir kuralı uygular."],
+              ["Hesap makinesi", "Verilen işlemi hep aynı yolla yapar.", "Hayır, ona verilen kuralı izler."],
+              ["Yüzle açılan telefon", "Gözlük taksan da seni tanımaya çalışır.", "Evet, yüzün örneklerinden yararlanır."],
+              ["Sesli asistan", "Farklı kişilerin konuşmasını anlamaya çalışır.", "Evet, çok sayıda ses örneğiyle geliştirilir."],
+              ["Film öneren uygulama", "İzlediklerine bakıp yeni film önerir.", "Çoğunlukla evet, izleme verisinden sonuç çıkarır."]
+            ]
+          }
+        },
+        "Bir aracın üstünde “akıllı” yazması tek başına kanıt değildir. Bu kelime reklamda da kullanılır."
+      ]
+    },
+    {
+      "heading": "İnsan zekâsı ile karşılaştıralım",
+      "body": [
+        {
+          "table": {
+            "head": ["Özellik", "İnsan", "Yapay zekâ"],
+            "rows": [
+              ["Öğrenme", "Birkaç örnekle ve yaşayarak öğrenebilir.", "Genellikle çok sayıda örnek veriye ihtiyaç duyar."],
+              ["Hız", "Çok veride yorulur, yavaşlar.", "Büyük veriyi kısa sürede tarar."],
+              ["Duygu", "Sevinir, üzülür, empati kurar.", "Duygu hissetmez. Duyguyla ilgili cümle kurabilir."],
+              ["Yeni durum", "Bilgisini farklı işlere uyarlar.", "Hazırlandığı işin dışında kolayca şaşırabilir."],
+              ["Sorumluluk", "Kararının sonucundan sorumludur.", "Sorumluluk onu yapan ve kullanan insandadır."]
+            ]
+          }
+        },
+        "Ortak yanları da var: İkisi de örneklerden yararlanır, ikisi de yanılabilir. Bir yapay zekânın yanlış cevabı da kendinden emin bir dille yazılmış olabilir."
+      ]
+    },
+    {
+      "heading": "Kısa bir zaman çizelgesi",
+      "body": [
+        {
+          "table": {
+            "head": ["Yıl", "Ne oldu?"],
+            "rows": [
+              ["1950", "İngiliz matematikçi Alan Turing, makinelerin düşünüp düşünemeyeceğini soran ünlü makalesini yayımladı."],
+              ["1956", "ABD'deki bir yaz çalışmasında “yapay zekâ” adı kullanıldı. Adı öneren kişi John McCarthy'ydi."],
+              ["1959", "Türk matematikçi Cahit Arf, “Makine Düşünebilir mi ve Nasıl Düşünebilir?” başlıklı yazısında aynı soruyu ele aldı."],
+              ["1997", "Deep Blue adlı bilgisayar, dünya satranç şampiyonu Garri Kasparov'u bir karşılaşmada yendi."],
+              ["2016", "AlphaGo adlı program, Go oyununun en güçlü oyuncularından Lee Sedol'u yendi."]
+            ]
+          }
+        },
+        "Cahit Arf'ı belki tanıyorsun: 10 liralık banknotun arka yüzünde onun resmi vardır."
+      ]
+    },
+    {
+      "heading": "Sor, araştır, doğrula",
+      "body": [
+        "Yapay zekâ hakkında çok şey söylenir. Bir kısmı doğru, bir kısmı abartı, bir kısmı da yanlıştır. Merak ettiğin konuyu şu sırayla incele:",
+        {
+          "steps": [
+            "Merakını bir soruya çevir. “Neden?”, “Nasıl?” ve “Ne zaman?” iyi başlangıçlardır.",
+            "Cevabı en az iki ayrı kaynakta ara. Ansiklopedi, ders kitabı ve resmî kurum sayfaları iyi kaynaklardır.",
+            "Kaynaklar aynı şeyi mi söylüyor, bak. Uyuşmuyorsa üçüncü bir kaynağa geç.",
+            "Bulduğunu kendi cümlenle yaz, yanına kaynağını ekle."
+          ]
+        },
+        "Örnek: “Yapay zekâ hiç hata yapmaz” cümlesini ele al. Çeviri uygulamasına bir deyim yazdığında saçma bir sonuç çıkması bile bu cümleyi çürütür."
+      ]
+    },
+    {
+      "heading": "Etkileri üzerine düşünelim",
+      "body": [
+        {
+          "table": {
+            "head": ["Alan", "Olumlu etki", "Soru işareti"],
+            "rows": [
+              ["Tarım", "Yaprak fotoğrafından hastalık erken fark edilebilir.", "Yanlış tahmin çiftçiye zarar verebilir."],
+              ["Sağlık", "Doktorun röntgeni incelemesine yardımcı olur.", "Son kararı kim vermeli?"],
+              ["Turizm", "Gezgine kendi dilinde rehberlik eder.", "Verdiği bilgi güncel mi?"],
+              ["Çalışma hayatı", "Tekrar eden işleri hızlandırır.", "Bazı meslekler değişebilir."]
+            ]
+          }
+        },
+        "Bu tablodan bir **çıkarım** yapabiliriz: Yapay zekâ güçlü bir yardımcıdır, ama sonucunu bir insanın kontrol etmesi gerekir."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Zekâ", "meaning": "Öğrenme, anlama ve sorun çözme yeteneği." },
+    { "term": "Doğal zekâ", "meaning": "İnsanların ve hayvanların sahip olduğu zekâ." },
+    { "term": "Yapay zekâ", "meaning": "Normalde zekâ gerektiren işleri yapabilen bilgisayar sistemleri." },
+    { "term": "Otomatik araç", "meaning": "Kendisine verilen kuralı insan müdahalesi olmadan uygulayan araç." },
+    { "term": "Çıkarım", "meaning": "Eldeki bilgilerden yola çıkarak ulaşılan sonuç." }
+  ],
+  "activity": {
+    "title": "Doğru mu, abartı mı?",
+    "duration": "35 dakika",
+    "materials": ["grup başına 8 küçük kâğıt", "kalem", "ders kitabı ya da öğretmenin seçtiği kaynaklar"],
+    "steps": [
+      "Dörder kişilik gruplar kurun. Sekiz kâğıda yapay zekâ hakkında birer cümle yazın. Yarısı doğru, yarısı yanlış olsun. Örnek: “Yapay zekâ üzülür.”",
+      "Kartları karıştırıp başka bir gruba verin. Kendi cevap anahtarınızı gizli tutun.",
+      "Gelen kartları doğru, yanlış ve emin değiliz diye üç yığına ayırın.",
+      "Emin olmadığınız kartlar için kaynaklara bakın. Kartın arkasına dayandığınız nedeni ya da kaynağı yazın.",
+      "Kartları geri verin. Yazan grup cevapları kontrol etsin, anlaşamadığınız kartı sınıfça tartışın.",
+      "Son olarak herkes defterine yapay zekânın tanımını kendi cümlesiyle yazsın."
+    ]
+  },
+  "worksheet": [
+    "Yapay zekâyı bir örnek vererek kendi cümlenle tanımla.",
+    "Sensörlü lamba neden yapay zekâ sayılmaz?",
+    "İnsan zekâsı ile yapay zekâ arasında iki fark ve bir benzerlik yaz.",
+    "Yapay zekâ hakkında merak ettiğin üç soru yaz. Biri “neden”, biri “nasıl” ile başlasın.",
+    "Tarım, sağlık ya da turizmden birini seç. Yapay zekânın bu alandaki bir yararını ve bir riskini açıkla."
+  ],
+  "quiz": [
+    { "question": "Hangisi yapay zekâ kullanan bir araca en iyi örnektir?", "options": ["Hareket olunca yanan lamba", "Konuşmanı yazıya çeviren uygulama", "Belirli saatte çalan çalar saat", "Düğmeye basınca duran asansör"], "answer": 1, "why": "Farklı kişilerin konuşmasını anlamak örneklerden öğrenmeyi gerektirir. Ötekiler tek bir kuralı uygular." },
+    { "question": "Bir sohbet uygulaması “Senin için çok üzüldüm” yazdı. Bu cümle hakkında ne söylenebilir?", "options": ["Uygulama duyguyla ilgili cümle kurar ama hissetmez.", "Uygulama gerçekten üzülmüş ve ağlamak istemiştir.", "Uygulamanın arkasında her zaman bir insan yazıyordur.", "Uygulama bozulmuş ve kapatılması gerekmiştir."], "answer": 0, "why": "Yapay zekâ duyguları anlatan cümleler üretebilir, fakat insan gibi duygu yaşamaz." },
+    { "question": "“Makine Düşünebilir mi ve Nasıl Düşünebilir?” başlıklı yazıyı hangi Türk bilim insanı kaleme almıştır?", "options": ["Aziz Sancar", "Mimar Sinan", "Piri Reis", "Cahit Arf"], "answer": 3, "why": "Matematikçi Cahit Arf, 1959 tarihli bu yazısında makinelerin düşünme konusunu ele almıştır." },
+    { "question": "Bir arkadaşın “Yapay zekâ asla yanılmaz” dedi. Bu bilgiyi doğrulamak için ne yapmalısın?", "options": ["Cümleyi hemen başkalarına iletmelisin.", "Arkadaşın söylediği için kabul etmelisin.", "Güvenilir kaynakları karşılaştırmalısın.", "Aynı cümleyi birkaç kez okumalısın."], "answer": 2, "why": "Bir bilginin doğruluğu, birden çok güvenilir kaynağın aynı şeyi söyleyip söylemediğine bakılarak sınanır." },
+    { "question": "İnsan zekâsını yapay zekâdan ayıran özellik hangisidir?", "options": ["Büyük tabloları saniyeler içinde taramak", "Yaşayarak duygu ve empati geliştirmek", "Binlerce görseli hiç yorulmadan incelemek", "Aynı işlemi art arda aynı hızla yapmak"], "answer": 1, "why": "Hızlı ve yorulmadan veri işlemek makinelerin güçlü yanıdır. Duygu ve empati ise insana özgüdür." },
+    { "question": "Yapay zekâ bir röntgen görüntüsünde hastalık olabileceğini gösterdi. Bundan sonra en doğru adım hangisidir?", "options": ["Sonucu kontrol etmeden ilaca başlamak", "Röntgeni silip sonucu unutmak", "Sonucu bir doktorun değerlendirmesi", "Aynı programı on kez çalıştırmak"], "answer": 2, "why": "Yapay zekâ yanılabilir. Bu yüzden önemli kararlarda sonucu uzman bir insan kontrol etmelidir." }
+  ]
+}

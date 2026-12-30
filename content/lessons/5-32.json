@@ -1,0 +1,145 @@
+{
+  "summary": "Aynı blokları defalarca dizmek yerine döngü kullanıyoruz. Sayılı, sürekli ve koşullu döngüleri tanıyor, birkaç blokla şekiller çiziyoruz.",
+  "goals": [
+    "Sayılı, sürekli ve koşullu döngüden duruma uygun olanı seçersin.",
+    "Tekrar eden blokları bulup döngüyle kısaltırsın.",
+    "Döngünün içine karar koyarak sürekli denetim yapan bir dizi kurarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Üç çeşit tekrar",
+      "body": [
+        "Bir komut grubunun yeniden yeniden çalışmasını sağlayan yapıya **döngü** denir. Scratch'te döngüler `Kontrol` kategorisindedir. Seçerken “Ne zaman duracak?” diye sor:",
+        {
+          "table": {
+            "head": ["Blok", "Ne zaman durur?", "Örnek"],
+            "rows": [
+              ["10 defa tekrarla", "Sayı dolunca", "10 kez zıplamak"],
+              ["sürekli tekrarla", "Program durdurulana kadar sürer", "Oyunda kuklanın hep yürümesi"],
+              ["... olana kadar tekrarla", "Koşul doğru olunca", "Süre 0 olana kadar geri saymak"]
+            ]
+          }
+        },
+        "`sürekli tekrarla` bloğunun altına blok takılamaz. Çünkü bu döngü bitmez, alttaki bloğa sıra gelmezdi."
+      ]
+    },
+    {
+      "heading": "Kareyi dört satırda anlat",
+      "body": [
+        "Kare çizmek için “100 adım git, sağa 90 derece dön” işini dört kez yaparız. Sekiz blok dizmek yerine döngü kurarız.",
+        "Çizgi görmek için `Eklenti Ekle` düğmesinden `Kalem` eklentisini aç. `tümünü sil`, `kalemi kaldır` ve `kalemi bastır` blokları bu eklentiden gelir.",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "operator", "text": "tümünü sil" },
+            { "kind": "operator", "text": "kalemi kaldır" },
+            { "kind": "motion", "text": "x: 0 y: 0 konumuna git" },
+            { "kind": "motion", "text": "90 yönüne dön" },
+            { "kind": "operator", "text": "kalemi bastır" },
+            { "kind": "control", "text": "4 defa tekrarla" },
+            { "kind": "motion", "text": "100 adım git", "depth": 1 },
+            { "kind": "motion", "text": "sağ 90 derece dön", "depth": 1 },
+            { "kind": "control", "text": "0.5 saniye bekle", "depth": 1 },
+            { "kind": "operator", "text": "kalemi kaldır" }
+          ]
+        },
+        "Kukla sağa, aşağı, sola ve yukarı giderek başladığı yere döner. Bekleme bloğu çizimi izleyebilmek içindir. Scratch'te ondalık sayı nokta ile yazılır: 0.5.",
+        "Kenarları eşit başka şekiller de aynı yolla çizilir. Kukla şeklin çevresinde bir tam tur, yani 360 derece döner. Dönüş açısı 360'ın kenar sayısına bölümüdür:",
+        {
+          "table": {
+            "head": ["Şekil", "Tekrar sayısı", "Dönüş açısı"],
+            "rows": [
+              ["Eşkenar üçgen", "3", "120"],
+              ["Kare", "4", "90"],
+              ["Düzgün altıgen", "6", "60"]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Sürekli yürüyen, sürekli denetleyen kukla",
+      "body": [
+        "Kedinin sahnede bir uçtan öbür uca gidip gelmesini istiyoruz:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "motion", "text": "dönüş stilini sol-sağ yap" },
+            { "kind": "control", "text": "sürekli tekrarla" },
+            { "kind": "motion", "text": "10 adım git", "depth": 1 },
+            { "kind": "motion", "text": "kenara geldiyse sek", "depth": 1 },
+            { "kind": "looks", "text": "sonraki kostüm", "depth": 1 },
+            { "kind": "control", "text": "0.2 saniye bekle", "depth": 1 }
+          ]
+        },
+        "Kostüm her turda değiştiği için bacaklar hareket ediyor gibi görünür.",
+        "Geçen haftaki karar bloğu koşula bir kez bakıyordu. Döngünün içine koyunca her turda yeniden bakar. Bu dizi, fare kuklanın üstündeyken onu parlatır:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "control", "text": "sürekli tekrarla" },
+            { "kind": "control", "text": "eğer fare-imleci e değiyor mu? ise", "depth": 1 },
+            { "kind": "looks", "text": "parlaklık etkisini 30 yap", "depth": 2 },
+            { "kind": "control", "text": "değilse", "depth": 1 },
+            { "kind": "looks", "text": "parlaklık etkisini 0 yap", "depth": 2 }
+          ]
+        },
+        { "note": "Döngüyü kaldırırsan karar yalnızca bayrağa tıkladığın anda verilir. O sırada fare bayrağın üstünde olduğu için kukla hiç parlamaz." }
+      ]
+    },
+    {
+      "heading": "Koşul gerçekleşene kadar: geri sayım",
+      "body": [
+        "`sayaç` adında bir değişken oluştur. Roket kalkmadan önce 5'ten geriye sayalım:",
+        {
+          "blocks": [
+            { "kind": "event", "text": "yeşil bayrağa tıklandığında" },
+            { "kind": "data", "text": "sayaç değişkenini 5 yap" },
+            { "kind": "control", "text": "sayaç = 0 olana kadar tekrarla" },
+            { "kind": "looks", "text": "1 saniye boyunca sayaç de", "depth": 1 },
+            { "kind": "data", "text": "sayaç i -1 kadar değiştir", "depth": 1 },
+            { "kind": "looks", "text": "2 saniye boyunca “Kalkış!” de" }
+          ]
+        },
+        "Kukla 5, 4, 3, 2, 1 der. Sayaç 0 olunca döngü biter ve “Kalkış!” denir. Koşula her turun başında bakıldığı için 0 söylenmez.",
+        "`sayaç i -1 kadar değiştir` bloğunu unutursan sayaç hep 5 kalır ve döngü hiç bitmez. Buna **sonsuz döngü** denir. `sürekli tekrarla` bloğunda sonsuzluk bilerek istenir, burada ise bir hatadır."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Döngü", "meaning": "Bir komut grubunu tekrar tekrar çalıştıran yapı." },
+    { "term": "Sayılı döngü", "meaning": "Kaç kez döneceği baştan belli olan döngü." },
+    { "term": "Koşullu döngü", "meaning": "Verilen koşul gerçekleşene kadar dönen döngü." },
+    { "term": "Sonsuz döngü", "meaning": "Kendiliğinden bitmeyen döngü. Bazen istenir, bazen hatadır." },
+    { "term": "Eklenti", "meaning": "Scratch'e Kalem gibi yeni bloklar ekleyen ek bölüm." }
+  ],
+  "activity": {
+    "title": "Şekil makinesi",
+    "duration": "40 dakika",
+    "materials": ["Scratch yüklü bilgisayar", "defter"],
+    "steps": [
+      "Kalem eklentisini aç ve kare çizen diziyi kur. Dört kenarın kapandığını kontrol et.",
+      "Tekrar sayısını 3, açıyı 120 yap ve üçgeni çiz. Sonra altıgen için 6 ve 60 kullan, adımı 60'a düşür.",
+      "Beşgen için açıyı defterinde hesapla: 360 bölü 5. Dene, şekil kapanıyor mu?",
+      "Şimdi kullanıcıya sordur: Döngüden önce `“Kaç kenar olsun?” diye sor ve bekle` ekle.",
+      "Döngünün sayısına `yanıt`, dönüş bloğuna `360 / yanıt` yerleştir. Adım 60 kalsın.",
+      "3 ile 8 arasındaki sayıları dene. Hangi kenar sayısında şekil çembere daha çok benziyor?",
+      "En sevdiğin şekli çizdir ve projeyi kaydet. Defterine döngüsüz kaç blok gerekeceğini yaz."
+    ]
+  },
+  "worksheet": [
+    "Günlük hayattan bir sayılı, bir koşullu döngü örneği yaz.",
+    "puan değişkenini 0 yap, 4 defa tekrarla: puan i 3 kadar değiştir. Her turdan sonra puanı yaz.",
+    "Düzgün sekizgen çizmek için kaç tekrar ve kaç derecelik dönüş gerekir? İşlemini göster.",
+    "Geri sayımın 10'dan başlamasını istiyorsun. Hangi bloğu nasıl değiştirirsin? Kukla kaç sayı söyler?",
+    "Geri sayımda sayaç 5'ten başlayıp ikişer azalsa döngü `sayaç = 0` olunca durur mu? Değerleri sırayla yazarak açıkla."
+  ],
+  "quiz": [
+    { "question": "puan 0 iken “5 defa tekrarla: puan i 2 kadar değiştir” çalışıyor. Sonunda puan kaçtır?", "options": ["2", "7", "5", "10"], "answer": 3, "why": "Her turda puan 2 artar, 5 turda 10 olur." },
+    { "question": "Scratch'te düzgün altıgen çizmek için her kenardan sonra kaç derece dönülür?", "options": ["60", "90", "120", "360"], "answer": 0, "why": "Tam tur 360 derecedir, 6 kenara bölünce her dönüş 60 derece olur." },
+    { "question": "Oyunda kuklanın duvara değip değmediği oyun boyunca denetlenecek. Karar bloğu nereye konmalıdır?", "options": ["Bayrak bloğunun üstüne", "Sürekli tekrarla bloğunun içine", "Sürekli tekrarla bloğunun altına", "Başka bir projeye"], "answer": 1, "why": "Döngünün içindeki karar her turda yeniden denetlenir, tek başına duran karar ise bir kez çalışır." },
+    { "question": "Geri sayım: sayaç 3 yap, sayaç = 0 olana kadar tekrarla: sayacı söyle, sayacı 1 azalt. Kukla hangi sayıları söyler?", "options": ["3, 2, 1, 0", "2, 1, 0", "3, 2, 1", "Yalnızca 3"], "answer": 2, "why": "1 söylendikten sonra sayaç 0 olur, koşul doğru olduğu için döngü biter ve 0 söylenmez." },
+    { "question": "“Sayaç = 0 olana kadar tekrarla” döngüsünde sayacı azaltan blok unutuldu. Ne olur?", "options": ["Döngü hiç başlamaz.", "Döngü bitmeden sürer.", "Döngü bir kez döner.", "Sayaç kendiliğinden sıfırlanır."], "answer": 1, "why": "Sayaç hiç değişmezse koşul gerçekleşmez ve döngü sonsuza kadar döner." },
+    { "question": "Zil sesi tam 3 kez çalacak. En uygun blok hangisidir?", "options": ["3 defa tekrarla", "Sürekli tekrarla", "3 saniye bekle", "Eğer 3 = 3 ise"], "answer": 0, "why": "Kaç kez yapılacağı belli olan işlerde sayılı döngü kullanılır." }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "summary": "İyi bir afiş çizimle değil, düşünmekle başlar. Bir sorunu seçiyor, kurgusunu kâğıtta kuruyor, sonra bilgisayarda afişe dönüştürüyoruz.",
+  "goals": [
+    "Afişle anlatılacak gerçek bir sorunu ve hedef kitlesini belirlersin.",
+    "Başlık, görsel, mesaj ve sahneden oluşan bir kurgu yazarsın.",
+    "Afişini hazırlar, ölçütlere bakarak değerlendirir ve düzeltirsin."
+  ],
+  "sections": [
+    {
+      "heading": "Sorunu seç",
+      "body": [
+        "Afiş, yanından geçen kişiye birkaç saniyede tek bir şey söyler. O yüzden konu dar olmalıdır. “Çevreyi koruyalım” çok geniştir. “Musluğu kapat” ise herkesin hemen yapabileceği bir iştir.",
+        {
+          "table": {
+            "head": ["Geniş konu", "Afişe uygun, dar konu"],
+            "rows": [
+              ["Çevre", "Tuvaletteki açık musluklar"],
+              ["Sağlıklı yaşam", "Kantinden önce bir bardak su"],
+              ["Dijital güvenlik", "Şifreni arkadaşına bile söyleme"],
+              ["Kültürel miras", "Mahalledeki tarihî çeşmeye yazı yazılması"]
+            ]
+          }
+        },
+        "Sorunu okulda gerçekten gördüysen anlatman kolaylaşır. Koridorda beş dakika gözlem yapmak iyi bir başlangıçtır."
+      ]
+    },
+    {
+      "heading": "Kurguyu kâğıtta kur",
+      "body": [
+        "**Kurgu**, afişte neyin, nerede, neden bulunacağının planıdır. Programı açmadan önce şu beş soruyu cevapla:",
+        {
+          "table": {
+            "head": ["Soru", "Örnek cevap"],
+            "rows": [
+              ["Sorun ne?", "Teneffüsten sonra musluklar açık kalıyor."],
+              ["Kime sesleniyorum? (hedef kitle)", "Okulumuzdaki öğrenciler"],
+              ["Ne yapmasını istiyorum? (mesaj)", "Çıkarken musluğu kapatması"],
+              ["Hangi sahneyi göstereceğim?", "Musluktan akan suyun içinde üzgün bir balık"],
+              ["Başlığım ne?", "“Bir çevir, bir gölü koru”"]
+            ]
+          }
+        },
+        "Sahne küçük bir hikâye anlatmalı: Önce ne oldu, şimdi ne oluyor, bakan kişi ne yapabilir? Balık örneğinde su boşa akıyor, balık evini kaybediyor, sen musluğu kapatıyorsun.",
+        "Son olarak küçük bir **taslak** çiz. Ayrıntıya girme, kutular yeter: başlık burada, resim burada, açıklama burada.",
+        { "note": "Kurguyu sınamak için taslağını bir arkadaşına üç saniye göster ve kapat. Ne anladığını sor. Mesajı söyleyebiliyorsa kurgun çalışıyor." }
+      ]
+    },
+    {
+      "heading": "Göze kolay gelen düzen",
+      "body": [
+        {
+          "list": [
+            "**Büyüklük sırası:** En önemli şey en büyük olsun. Göz önce başlığa ya da resme gider.",
+            "**Karşıtlık:** Açık zemine koyu yazı, koyu zemine açık yazı kullan. Sarı üstüne beyaz okunmaz.",
+            "**Az yazı:** Başlık en çok beş altı kelime, açıklama bir iki cümle olsun.",
+            "**Az çeşit:** En fazla iki yazı tipi ve üç ana renk kullan.",
+            "**Boşluk:** Her köşeyi doldurma. Boş alan, önemli olanı öne çıkarır.",
+            "**Hizalama:** Yazı ve resimleri aynı çizgiye yasla. Dağınık duran ögeler acele yapılmış gibi görünür."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Afişi oluştur",
+      "body": [
+        "GIMP ile çalışabilirsin. Çok yazı ve şekil varsa LibreOffice Draw ya da Inkscape daha rahattır.",
+        {
+          "steps": [
+            "Programda A4 boyutunda, dikey bir sayfa aç.",
+            "Arka planı sade bir renkle doldur.",
+            "Ana görseli ekle. Gerekirse kırp, boyutlandır, döndür.",
+            "Başlığı yaz ve en büyük yazı olacak biçimde ayarla.",
+            "Açıklamayı ve küçük harflerle görselin kaynağını ekle.",
+            "Uzaklaşıp ekrana iki metreden bak. Okunmayan yazıyı büyüt."
+          ]
+        },
+        "İnternetteki her görseli kullanamazsın. Görseli yapan kişinin üzerinde hakkı vardır, buna **telif hakkı** denir. En güvenli yol kendi çizdiğin resmi kullanmaktır. İkinci yol, kullanımına izin verilen bir görsel bulup kaynağını yazmaktır. Yapay zekâ ile üretilmiş görsel kullanırsan bunu da afişin köşesinde belirt.",
+        "Çalışma dosyanı kaydettikten sonra afişi `.png` ya da baskı için `.pdf` olarak dışa aktar. Dosya adında konu ve tarih bulunsun: `afis-musluk-2026-11-10.png`."
+      ]
+    },
+    {
+      "heading": "Afişini değerlendir",
+      "body": [
+        "“Güzel olmuş” demek afişi geliştirmez. Ölçüt kullanırsan neyi düzelteceğini görürsün.",
+        {
+          "table": {
+            "head": ["Ölçüt", "Kontrol sorusu"],
+            "rows": [
+              ["Mesaj", "Üç saniyede ne istediği anlaşılıyor mu?"],
+              ["Kurguya uygunluk", "Taslaktaki sahne ve hedef kitle korunmuş mu?"],
+              ["Okunurluk", "Yazılar uzaktan okunuyor mu?"],
+              ["Düzen", "Hizalı mı, boşluk yeterli mi?"],
+              ["Kaynak", "Görselin izni ve kaynağı belli mi?"],
+              ["Dil", "Yazım yanlışı var mı?"]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Kurgu", "meaning": "Bir görselde neyin, nerede, hangi amaçla bulunacağını gösteren plan." },
+    { "term": "Hedef kitle", "meaning": "Mesajın ulaşmasını istediğin kişiler." },
+    { "term": "Taslak", "meaning": "Asıl çalışmadan önce hızlıca çizilen ön plan." },
+    { "term": "Karşıtlık (kontrast)", "meaning": "Yazı ile zemin gibi iki öge arasındaki açıklık koyuluk farkı." },
+    { "term": "Telif hakkı", "meaning": "Bir eseri yapan kişinin o eser üzerindeki hakkı." }
+  ],
+  "activity": {
+    "title": "Okulumuz için bir afiş",
+    "duration": "45 dakika",
+    "materials": ["kâğıt", "kurşun kalem", "bilgisayar", "GIMP ya da LibreOffice Draw"],
+    "steps": [
+      "İkişerli eş olun. Okulda gördüğünüz üç küçük sorunu yazın ve birini seçin.",
+      "Beş kurgu sorusunu cevaplayın. Süre 8 dakika.",
+      "Kâğıda taslak çizin. Taslağı yan sıraya üç saniye gösterip mesajı sorun, anlaşılmadıysa değiştirin.",
+      "Programda A4 sayfa açıp afişi yapın. Bir kişi 10 dakika uygulasın, öteki taslağı takip etsin. Sonra yer değiştirin.",
+      "Görselleri kendiniz çizin ya da öğretmenin verdiği izinli görsellerden seçin.",
+      "Çalışma dosyasını kaydedin, afişi `.png` olarak dışa aktarın.",
+      "Başka bir ikiliyle afişleri değişin. Altı ölçütten güçlü olan birini, geliştirilecek birini yazın.",
+      "Gelen öneriye göre en az bir düzeltme yapın."
+    ]
+  },
+  "worksheet": [
+    "“Sağlıklı beslenme” konusunu afişe uygun, dar bir konuya çevir.",
+    "Kütüphanede yüksek sesle konuşulması sorunu için beş kurgu sorusunu cevapla.",
+    "Boş bir çerçeve çiz. İçine başlık, görsel, açıklama ve kaynak için yer ayır.",
+    "Sarı zemine beyaz yazı yazılmış bir afiş düşün. Hangi ölçütte zayıftır, nasıl düzeltirsin?",
+    "Afişinde internetten bulduğun bir fotoğrafı kullanmadan önce neyi kontrol etmelisin?"
+  ],
+  "quiz": [
+    { "question": "Hangisi bir afiş için en uygun, dar konudur?", "options": ["Dünyadaki tüm çevre sorunları", "Teknolojinin geçmişi ve geleceği", "Sınıftan çıkarken ışığı kapatmak", "Sağlıklı yaşamın bütün kuralları"], "answer": 2, "why": "Afiş birkaç saniyede okunur. Tek bir davranış isteyen konu hemen anlaşılır." },
+    { "question": "Afişini 1. sınıflar için hazırlıyorsun. Hedef kitlene göre ne yapmalısın?", "options": ["Büyük resim, kısa cümle seçmelisin.", "Uzun paragraflar yazmalısın.", "Yazıyı olabildiğince küçültmelisin.", "Yalnızca tablo ve sayı koymalısın."], "answer": 0, "why": "Okumayı yeni öğrenen öğrenciler mesajı en kolay resimden ve kısa cümleden anlar." },
+    { "question": "Hangi yazı ve zemin eşleşmesi uzaktan en rahat okunur?", "options": ["Beyaz zemine açık sarı yazı", "Lacivert zemine siyah yazı", "Gri zemine gümüş rengi yazı", "Beyaz zemine siyah yazı"], "answer": 3, "why": "Açık ve koyu arasındaki fark büyüdükçe, yani karşıtlık arttıkça yazı daha kolay okunur." },
+    { "question": "Kurgu hazırlamak afişin hangi aşamasında yapılır?", "options": ["Afiş panoya asıldıktan sonra", "Programda çizime başlamadan önce", "Afiş dosyası dışa aktarılırken", "Afiş yazıcıdan çıkarken"], "answer": 1, "why": "Kurgu bir plandır. Neyin nerede olacağı baştan bilinirse bilgisayarda zaman kaybedilmez." },
+    { "question": "Bir öğrenci afişinde on renk ve altı yazı tipi kullandı. En olası sonuç nedir?", "options": ["Dosya otomatik olarak silinir.", "Afiş yalnızca siyah beyaz basılır.", "Dikkat dağılır, mesaj kaybolur.", "Görselin çözünürlüğü yükselir."], "answer": 2, "why": "Çok fazla renk ve yazı tipi birbiriyle yarışır, göz önemli olanı seçemez." },
+    { "question": "Afişinde başkasının çektiği bir fotoğrafı kullanmak istiyorsun. Doğru davranış hangisidir?", "options": ["Kullanım iznine bakıp kaynağını yazmak", "Renklerini değiştirip kendi fotoğrafın saymak", "Küçük basılacağı için kaynağı atlamak", "Fotoğrafı çekenin adını kesip çıkarmak"], "answer": 0, "why": "Fotoğraf, çeken kişinin eseridir. İzin varsa kullanılabilir ve kaynağı belirtilir." }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "summary": "Aynı blokları alt alta dizmek yerine bilgisayara tekrar ettirebilirsin. Üç döngü bloğunu karşılaştırıyor, döngülerle desen çiziyoruz.",
+  "goals": [
+    "Bir iş için hangi döngü bloğunun uygun olduğunu seçersin.",
+    "Döngünün kaç kez çalışacağını ve sonucunu önceden hesaplarsın.",
+    "İç içe döngü kurarak desen oluşturursun."
+  ],
+  "sections": [
+    {
+      "heading": "Üç döngü, üç ayrı ihtiyaç",
+      "body": [
+        "Blokları tekrar tekrar çalıştıran yapıya **döngü** denir. Scratch'te üç döngü bloğu vardır. Hangisini seçeceğin, işin ne zaman biteceğine bağlıdır.",
+        {
+          "table": {
+            "head": ["Döngü", "Ne zaman seçilir?", "Örnek"],
+            "rows": [
+              ["`10 defa tekrarla`", "Tekrar sayısı belliyse", "Merdivenin 10 basamağını çıkmak"],
+              ["`sürekli tekrarla`", "Program açık olduğu sürece sürecekse", "Tuşları denetlemek"],
+              ["`... olana kadar tekrarla`", "Bitiş bir koşula bağlıysa", "Süre sıfırlanana kadar saymak"]
+            ]
+          }
+        },
+        "`sürekli tekrarla` bloğunun altında çıkıntı yoktur. Hiç bitmediği için altına blok takılamaz."
+      ]
+    },
+    {
+      "heading": "Tekrarı bul, kısalt",
+      "body": [
+        "Kare çizmek için bir kenar git, köşede dön, yine git, yine dön... Tekrar eden parça iki bloktur: git ve dön. Onları döngüye alınca sekiz blok yerine üç blok yeter.",
+        "Düzgün bir çokgende dönüş açısı 360 bölü kenar sayısıdır. Bu bilgiyle tek bir kod bütün düzgün çokgenleri çizer. Çizmek için `Eklenti Ekle` düğmesinden **Kalem** eklentisini ekle ve `kenar sayısı` adlı bir değişken oluştur:",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "operator", "text": "tümünü sil"},
+            {"kind": "operator", "text": "kalemi kaldır"},
+            {"kind": "motion", "text": "x: -30 y: 120 konumuna git"},
+            {"kind": "motion", "text": "90 yönüne dön"},
+            {"kind": "sensing", "text": "[Kaç kenar olsun? 3 ile 12 arası yaz.] diye sor ve bekle"},
+            {"kind": "data", "text": "[kenar sayısı] değişkenini (yanıt) yap"},
+            {"kind": "operator", "text": "kalemi bastır"},
+            {"kind": "control", "text": "(kenar sayısı) defa tekrarla"},
+            {"kind": "motion", "text": "60 adım git", "depth": 1},
+            {"kind": "motion", "text": "sağa (360 / kenar sayısı) derece dön", "depth": 1},
+            {"kind": "operator", "text": "kalemi kaldır"}
+          ]
+        },
+        {
+          "table": {
+            "head": ["Kenar sayısı", "Dönüş açısı", "Çizilen şekil"],
+            "rows": [
+              ["3", "120 derece", "Üçgen"],
+              ["4", "90 derece", "Kare"],
+              ["6", "60 derece", "Altıgen"],
+              ["12", "30 derece", "Onikigen, neredeyse daire"]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Döngü içinde döngü",
+      "body": [
+        "Bir sınıfta 3 sıra, her sırada 5 masa olsun. Masaları dizerken önce bir sıranın 5 masasını koyar, sonra alt sıraya geçersin. Bu **iç içe döngüdür**.",
+        {
+          "blocks": [
+            {"kind": "event", "text": "yeşil bayrağa tıklandığında"},
+            {"kind": "operator", "text": "tümünü sil"},
+            {"kind": "looks", "text": "göster"},
+            {"kind": "looks", "text": "boyutu % 30 yap"},
+            {"kind": "motion", "text": "x: -160 y: 100 konumuna git"},
+            {"kind": "control", "text": "3 defa tekrarla"},
+            {"kind": "control", "text": "5 defa tekrarla", "depth": 1},
+            {"kind": "operator", "text": "damgala", "depth": 2},
+            {"kind": "motion", "text": "x konumunu 80 değiştir", "depth": 2},
+            {"kind": "motion", "text": "x konumunu -160 yap", "depth": 1},
+            {"kind": "motion", "text": "y konumunu -80 değiştir", "depth": 1},
+            {"kind": "looks", "text": "gizle"}
+          ]
+        },
+        "`damgala`, Kalem eklentisinin bloğudur ve kuklanın resmini bulunduğu yere basar. İçteki döngü 5 damga basar, dıştaki onu 3 kez çalıştırır. Toplam 3 x 5 = **15 damga** olur.",
+        "Satır sonunda x yeniden -160 yapılmasaydı ikinci satır sahnenin sağından başlar, desen bozulurdu."
+      ]
+    },
+    {
+      "heading": "Bitmeyen döngü tuzağı",
+      "body": [
+        "`olana kadar tekrarla` bloğunda koşulun gerçekten doğru olabileceğinden emin olmalısın. Bu kod süreyi 10'dan başlatıp üçer üçer azaltıyor:",
+        {
+          "blocks": [
+            {"kind": "data", "text": "[süre] değişkenini 10 yap"},
+            {"kind": "control", "text": "(süre = 0) olana kadar tekrarla"},
+            {"kind": "control", "text": "1 saniye bekle", "depth": 1},
+            {"kind": "data", "text": "[süre] i -3 kadar değiştir", "depth": 1}
+          ]
+        },
+        "Süre 10, 7, 4, 1, -2 diye gider. Hiçbir adımda tam 0 olmaz, bu yüzden döngü bitmez. Koşulu `süre < 1` yaparsan döngü süre -2 olunca biter.",
+        {"note": "Azalan bir değeri denetlerken eşittir yerine küçüktür kullanmak daha güvenlidir."}
+      ]
+    }
+  ],
+  "terms": [
+    {"term": "Döngü", "meaning": "İçindeki blokları tekrar tekrar çalıştıran yapı."},
+    {"term": "Tekrar sayısı", "meaning": "Döngünün içindeki blokların kaç kez çalışacağını gösteren sayı."},
+    {"term": "Koşullu döngü", "meaning": "Verilen koşul doğru olana kadar süren döngü."},
+    {"term": "İç içe döngü", "meaning": "Bir döngünün içinde başka bir döngü bulunması."},
+    {"term": "Sonsuz döngü", "meaning": "Bitiş koşulu hiç gerçekleşmeyen ya da bitişi olmayan döngü."}
+  ],
+  "activity": {
+    "title": "Kilim deseni",
+    "duration": "40 dakika",
+    "materials": ["kareli kâğıt", "renkli kalemler", "Scratch 3 kurulu bilgisayar"],
+    "steps": [
+      "Kareli kâğıda 4 satır, 6 sütunluk bir kilim deseni tasarla. Tek bir motif seç.",
+      "Toplam kaç motif olacağını ve motifler arasındaki uzaklığı hesapla. Desen x: -240 ile 240, y: -180 ile 180 arasına sığmalı.",
+      "Scratch'te motifi `Çizim` ile kendin çiz. İç içe döngü ve `damgala` ile deseni oluştur.",
+      "Her damgadan sonra `[renk] etkisini 25 değiştir` bloğunu ekle ve sonucu gözle.",
+      "Yanındaki arkadaşın iki döngüdeki sayıları değiştirsin. Sen çalıştırmadan kaç motif çıkacağını söyle.",
+      "Desenini kaydet. Sınıfça desenleri tahtada yan yana inceleyin."
+    ]
+  },
+  "worksheet": [
+    "Dişini fırçalarken yaptığın bir tekrarı yaz. Hangi döngü bloğuna benziyor, neden?",
+    "`6 defa tekrarla` içinde `4 defa tekrarla`, onun içinde `damgala` var. Kaç damga basılır?",
+    "Bir kukla x: -100 noktasında. `5 defa tekrarla` içinde `x konumunu 30 değiştir` çalışıyor. Son x değeri kaçtır?",
+    "Sekizgen çizmek için kaç kez tekrar gerekir, her köşede kaç derece dönülür?",
+    "Değeri 20'den başlayıp altışar azalan bir sayaç için bitiş koşulu yaz. Neden bu koşulu seçtin?"
+  ],
+  "quiz": [
+    {
+      "question": "Kalemi basılı bir kukla düzgün altıgen çizecek. Her köşede kaç derece dönmelidir?",
+      "options": ["60", "90", "120", "6"],
+      "answer": 0,
+      "why": "Tam tur 360 derecedir. Altı köşeye bölününce her köşeye 60 derece düşer."
+    },
+    {
+      "question": "`4 defa tekrarla` bloğunun içinde `3 defa tekrarla`, onun içinde `damgala` var. Kaç damga basılır?",
+      "options": ["7", "4", "3", "12"],
+      "answer": 3,
+      "why": "İçteki döngü her seferinde 3 damga basar, dıştaki onu 4 kez çalıştırır: 4 x 3 = 12."
+    },
+    {
+      "question": "Bir balık, köpek balığına değene kadar yüzsün istiyorsun. Hangi döngü bloğu en uygundur?",
+      "options": ["10 defa tekrarla", "... olana kadar tekrarla", "sürekli tekrarla", "1 defa tekrarla"],
+      "answer": 1,
+      "why": "Tekrar sayısı belli değildir, bitiş bir koşula bağlıdır."
+    },
+    {
+      "question": "Süre 9'dan başlıyor, her turda 2 azalıyor ve döngü süre = 0 olunca bitecek. Ne olur?",
+      "options": [
+        "Döngü 9 turda biter.",
+        "Döngü hiç başlamadan biter.",
+        "Süre 0'ı atlar, döngü bitmez.",
+        "Süre 0 olunca durur."
+      ],
+      "answer": 2,
+      "why": "Değerler 9, 7, 5, 3, 1, -1 diye gider ve hiçbir zaman tam 0 olmaz."
+    },
+    {
+      "question": "Scratch'te `sürekli tekrarla` bloğunun altına neden başka blok takılamaz?",
+      "options": [
+        "İçine en fazla iki blok sığdığı için.",
+        "Yalnızca sahnede kullanıldığı için.",
+        "Rengi öteki bloklardan farklı olduğu için.",
+        "Hiç bitmediği için alttakine sıra gelmez."
+      ],
+      "answer": 3,
+      "why": "Alttaki blok ancak üstteki bitince çalışır. Bu döngünün ise bir sonu yoktur."
+    },
+    {
+      "question": "Bir kukla x: -50 noktasında. `5 defa tekrarla` içinde `x konumunu 20 değiştir` çalışıyor. Son x değeri kaçtır?",
+      "options": ["50", "100", "-30", "20"],
+      "answer": 0,
+      "why": "Beş turda toplam 5 x 20 = 100 eklenir: -50 + 100 = 50."
+    }
+  ]
+}

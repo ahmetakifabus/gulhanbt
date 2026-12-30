@@ -1,0 +1,128 @@
+{
+  "summary": "Bir fotoğrafı büyütünce neden kare kare görünür? Dijital görsellerin yapısını öğreniyor, GIMP ile kırpma, boyutlandırma ve renk ayarı yapıyoruz.",
+  "goals": [
+    "Piksel, çözünürlük, bitmap ve vektörel kavramlarını örnekle açıklarsın.",
+    "Yapacağın işe uygun görsel düzenleme programını seçersin.",
+    "GIMP'te bir görseli kırpar, boyutlandırır, ışığını ayarlar ve üzerine yazı eklersin."
+  ],
+  "sections": [
+    {
+      "heading": "Kareciklerden oluşan resim",
+      "body": [
+        "Ekrandaki bir fotoğrafı iyice yakınlaştırırsan küçük renkli kareler görürsün. Her birine **piksel** denir. Fotoğraf, mozaik gibi bu karelerin yan yana dizilmesiyle oluşur.",
+        "Bir görselin eninde ve boyunda kaç piksel olduğuna **çözünürlük** denir. `1920 × 1080` çözünürlüklü bir görselde yan yana 1920, üst üste 1080 piksel vardır. Çarparsan yaklaşık 2 milyon piksel eder.",
+        "Boyut ile çözünürlük aynı şey değildir. Boyut, görselin kâğıtta ya da ekranda kapladığı alandır. 200 piksel genişliğindeki küçük bir resmi afiş boyuna uzatırsan piksel sayısı yetmez, görüntü bulanık ya da kare kare olur.",
+        { "note": "Küçük bir resmi büyütmek yeni ayrıntı üretmez. Afiş için baştan yüksek çözünürlüklü bir görsel seç." }
+      ]
+    },
+    {
+      "heading": "Bitmap ve vektörel",
+      "body": [
+        "Dijital görseller iki farklı yolla saklanır:",
+        {
+          "table": {
+            "head": ["Özellik", "Bitmap (raster)", "Vektörel"],
+            "rows": [
+              ["Neyden oluşur?", "Piksellerden", "Çizgi, eğri ve şekil tariflerinden"],
+              ["Büyütünce", "Kareler görünür, bozulur.", "Yeniden çizilir, net kalır."],
+              ["En uygun olduğu iş", "Fotoğraf", "Logo, simge, basit çizim"],
+              ["Ücretsiz program örneği", "GIMP", "Inkscape"],
+              ["Uzantı örneği", "`.png`, `.jpg`, `.bmp`", "`.svg`"]
+            ]
+          }
+        },
+        "Fotoğraf makineyle çekilir, çizim ise elle ya da bilgisayarda oluşturulur. Okul logosu hem kalem ucunda hem bina cephesinde kullanılacağı için vektörel hazırlanması mantıklıdır."
+      ]
+    },
+    {
+      "heading": "Uygun programı seçmek",
+      "body": [
+        "Programı ününe göre değil, işine göre seç. Şu dört ölçüt yardımcı olur:",
+        {
+          "list": [
+            "**İşlev:** İstediğim işi yapıyor mu? Fotoğraf için GIMP, simge çizmek için Inkscape uygundur.",
+            "**Kolaylık:** Menülerini anlayabiliyor muyum? Türkçesi var mı?",
+            "**Güvenlik:** Hesap açmamı, fotoğraf yüklememi istiyor mu?",
+            "**Erişilebilirlik:** Okuldaki bilgisayarda çalışıyor mu, ücretsiz mi?"
+          ]
+        },
+        "Yazdığın cümleden resim üreten **yapay zekâ destekli** araçlar da var. Bunlar hızlıdır, ama çıkan resimde altı parmaklı el ya da okunmayan yazı gibi hatalar olabilir. Yaş sınırları olduğu için öğretmeninle birlikte denenmelidir. Yapay zekâyla ürettiğin görseli kendi çizimin gibi göstermek de doğru değildir.",
+        "Üç boyutlu modeller için ayrı programlar kullanılır. Bir evi her yanından görmek istiyorsan iki boyutlu çizim yetmez."
+      ]
+    },
+    {
+      "heading": "GIMP ile ilk düzenleme",
+      "body": [
+        "GIMP penceresinde üstte **menü**, solda **araç kutusu**, sağda çoğunlukla **katmanlar** bulunur. Katmanları üst üste konmuş saydam kâğıtlar gibi düşün. Yazıyı ayrı katmana koyarsan fotoğrafı bozmadan taşıyabilirsin.",
+        {
+          "table": {
+            "head": ["İşlem", "Nereden?", "Ne işe yarar?"],
+            "rows": [
+              ["Kırpma", "Araç kutusunda Kırp, sonra `Enter`", "Gereksiz kenarları atar."],
+              ["Boyutlandırma", "Görüntü > Görüntüyü Ölçekle", "Piksel sayısını değiştirir."],
+              ["Döndürme", "Araç kutusunda Döndür", "Eğik duran görüntüyü düzeltir."],
+              ["Parlaklık ve karşıtlık", "Renkler > Parlaklık-Karşıtlık", "Karanlık fotoğrafı açar, açık ile koyunun farkını ayarlar."],
+              ["Doygunluk", "Renkler > Renk Tonu-Doygunluk", "Renkleri canlandırır ya da soldurur."],
+              ["Yazı", "Araç kutusunda Metin", "Görselin üzerine yazı ekler."]
+            ]
+          }
+        },
+        "Boyutlandırırken en ile boy arasındaki zincir simgesi kapalı kalsın. Zincir açılırsa oran bozulur, yuvarlak bir top yumurtaya döner. Bir şey ters giderse `Ctrl` + `Z` ile geri al."
+      ]
+    },
+    {
+      "heading": "Kaydetmek ve dışa aktarmak",
+      "body": [
+        "GIMP'te **Kaydet** komutu, katmanları koruyan `.xcf` dosyası oluşturur. Çalışmana sonra devam etmek için bunu sakla. Görseli başkasına göndermek için Dosya menüsündeki **Dışa Farklı Aktar** seçeneğini kullan.",
+        {
+          "table": {
+            "head": ["Uzantı", "Özelliği", "Ne zaman?"],
+            "rows": [
+              ["`.jpg`", "Küçük dosya, biraz kalite kaybı olur, saydamlık yoktur.", "Fotoğraf paylaşırken"],
+              ["`.png`", "Kaliteyi korur, saydam arka plan olabilir.", "Logo, simge, ekran görüntüsü"],
+              ["`.bmp`", "Genellikle sıkıştırılmaz, dosya büyük olur.", "Eski programlarla çalışırken"]
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Piksel", "meaning": "Dijital görüntüyü oluşturan en küçük renkli kare." },
+    { "term": "Çözünürlük", "meaning": "Bir görselin enindeki ve boyundaki piksel sayısı." },
+    { "term": "Bitmap", "meaning": "Piksellerden oluşan ve çok büyütülünce bozulan görsel türü." },
+    { "term": "Vektörel", "meaning": "Çizgi ve şekil tarifleriyle saklanan, büyütülünce net kalan görsel türü." },
+    { "term": "Katman", "meaning": "Görselin parçalarını ayrı ayrı düzenlemeyi sağlayan saydam düzey." },
+    { "term": "Kırpma", "meaning": "Görselin istenmeyen kenarlarını kesip atma." }
+  ],
+  "activity": {
+    "title": "Bir fotoğrafı kurtar",
+    "duration": "40 dakika",
+    "materials": ["bilgisayar", "GIMP", "öğretmenin verdiği, içinde insan olmayan karanlık bir manzara fotoğrafı"],
+    "steps": [
+      "Fotoğrafı GIMP'te aç. Görüntü > Görüntüyü Ölçekle penceresinden çözünürlüğünü oku, defterine yaz, pencereyi kapat.",
+      "Fotoğrafı iyice yakınlaştırıp pikselleri bul, sonra tam görünüme dön.",
+      "Kırp aracıyla kenardaki gereksiz bölümü seç ve `Enter` ile onayla.",
+      "Parlaklık ve karşıtlığı ayarla. Ayrıntılar kaybolursa geri al, daha küçük bir değişiklik yap.",
+      "Metin aracıyla kısa bir başlık ekle. Yazı, arka plandan kolayca ayrılsın.",
+      "Genişliği 800 piksele ölçekle. En ve boy oranını koru.",
+      "Çalışmanı `.xcf` olarak kaydet. Sonra bir `.jpg`, bir de `.png` olarak dışa aktar ve iki dosyanın boyutunu karşılaştır.",
+      "Yanındaki arkadaşınla ilk ve son hâli yan yana aç. Hangi işlemin en çok fark yarattığını konuşun."
+    ]
+  },
+  "worksheet": [
+    "Kareli bir alana 8 × 8 karelik basit bir simge çiz. Kaç piksel kullandın?",
+    "Bitmap ile vektörel görselin iki farkını yaz.",
+    "Okul takımı için logo hazırlayacaksın. Hangi görsel türünü ve hangi programı seçersin? Nedenini yaz.",
+    "Kırpma ile boyutlandırma arasındaki farkı bir çizimle göster.",
+    "Saydam arka planlı bir simge için `.jpg` mi, `.png` mi seçersin? Neden?"
+  ],
+  "quiz": [
+    { "question": "Küçük bir fotoğraf afiş boyuna büyütülünce kare kare göründü. Bunun nedeni nedir?", "options": ["Fotoğrafın adının çok uzun olması", "Piksel sayısının bu boy için yetmemesi", "Fotoğrafın yanlış klasörde durması", "Ekranın parlaklığının düşük olması"], "answer": 1, "why": "Büyütmek yeni piksel ayrıntısı üretmez, var olan pikseller büyür ve görünür hâle gelir." },
+    { "question": "Hem kalemin üstüne hem binanın cephesine basılacak bir logo hangi türde hazırlanmalıdır?", "options": ["Bitmap", "Fotoğraf", "Ekran görüntüsü", "Vektörel"], "answer": 3, "why": "Vektörel görsel, şekil tarifleriyle saklandığı için her boyda net kalır." },
+    { "question": "800 × 600 çözünürlüklü bir görselde 800 sayısı neyi gösterir?", "options": ["Yan yana dizilen piksel sayısını", "Kullanılan renklerin sayısını", "Dosyanın megabayt değerini", "Görseldeki katman sayısını"], "answer": 0, "why": "Çözünürlükte ilk sayı enindeki, ikinci sayı boyundaki piksel sayısıdır." },
+    { "question": "Fotoğrafın sağ kenarında gereksiz bir çöp kutusu görünüyor. En uygun işlem hangisidir?", "options": ["Doygunluğu artırmak", "Fotoğrafı döndürmek", "Kenarı kırpmak", "Parlaklığı azaltmak"], "answer": 2, "why": "Kırpma, istenmeyen kenarı görselden kesip atar." },
+    { "question": "Saydam arka planlı bir simgeyi hangi uzantıyla kaydetmek uygundur?", "options": ["`.jpg`", "`.png`", "`.mp3`", "`.txt`"], "answer": 1, "why": "`.png` saydamlığı destekler. `.jpg` saydam bölgeleri saklayamaz, diğerleri görsel dosyası değildir." },
+    { "question": "GIMP'te çalışmana yarın devam edeceksin ve katmanların kaybolmasın istiyorsun. Ne yapmalısın?", "options": ["Yalnızca `.jpg` olarak dışa aktarmalısın.", "Ekran görüntüsünü almalısın.", "Dosyayı `.xcf` olarak kaydetmelisin.", "Görseli yazıcıdan çıkarmalısın."], "answer": 2, "why": "`.xcf`, GIMP'in kendi çalışma dosyasıdır ve katmanları ayrı ayrı korur." }
+  ]
+}

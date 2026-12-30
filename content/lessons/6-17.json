@@ -1,0 +1,118 @@
+{
+  "summary": "Bilgisayar kullanmadan küçük bir yapay zekâ modeli geliştiriyoruz. Yaprak ölçülerinden bir kural öğreniyor, bunu yaparken eğitim ve test verisinin farkını görüyoruz.",
+  "goals": [
+    "Bir problemi, yapay zekâ modelinin cevaplayabileceği bir soruya çevirirsin.",
+    "Eğitim verisi ile test verisini ayırır, nedenini açıklarsın.",
+    "Etiketli örneklerden bir sınıflandırma kuralı çıkarırsın."
+  ],
+  "sections": [
+    {
+      "heading": "Model ne demek?",
+      "body": [
+        "Bakkala her gün giden biri, vitrindeki ekmeğin taze olup olmadığını görünüşünden tahmin eder. Çok sayıda örnek görmüş ve aklında bir kural oluşmuştur.",
+        "Yapay zekâda **model**, örneklerden öğrenilen ve yeni bir durum için tahmin yapan düzendir. Programcı kuralı tek tek yazmaz. Kural, veriden çıkarılır.",
+        {
+          "table": {
+            "head": ["Gerçek problem", "Modelin sorusu", "Olası cevaplar"],
+            "rows": [
+              ["Geri dönüşüm kutularına yanlış atık atılıyor", "Bu atık hangi türden?", "kâğıt, plastik, metal, cam"],
+              ["Bahçedeki yaprakları ayırmak uzun sürüyor", "Bu yaprak hangi ağaca ait?", "söğüt, ıhlamur"],
+              ["Yemekhanede yemek israf oluyor", "Yarın kaç kişi yemek yiyecek?", "bir sayı"]
+            ]
+          }
+        },
+        "İlk iki örnekte cevap hazır gruplardan biridir. Buna **sınıflandırma** denir."
+      ]
+    },
+    {
+      "heading": "Model geliştirmenin adımları",
+      "body": [
+        {
+          "steps": [
+            "**Problemi seç:** Kimin hangi işini kolaylaştıracak?",
+            "**Veriyi topla ve etiketle:** Örnekler doğru, çeşitli, dengeli ve izinli olsun.",
+            "**Veriyi ayır:** Çoğunu eğitim için kullan, bir bölümünü test için sakla.",
+            "**Eğit:** Model eğitim verisindeki düzeni bulur.",
+            "**Dene:** Modele daha önce görmediği test verisini ver.",
+            "**İyileştir:** Yanlışları incele, veriyi ya da yöntemi düzelt."
+          ]
+        },
+        "Bu hafta ilk dört adımı yapıyoruz. Deneme ve iyileştirme gelecek haftanın işi."
+      ]
+    },
+    {
+      "heading": "Eğitim ve test verisi neden ayrılır?",
+      "body": [
+        "Öğretmen sınavda derste çözdüğü soruların aynısını sorarsa kimin konuyu anladığını, kimin cevabı ezberlediğini ayıramaz. Modelde de durum aynıdır.",
+        {
+          "list": [
+            "**Eğitim verisi**, çalışırken çözülen sorular gibidir. Model bunları cevaplarıyla birlikte görür.",
+            "**Test verisi**, sınavda ilk kez görülen sorular gibidir. Model bunları eğitimde görmez."
+          ]
+        },
+        "Model eğitim verisini ezberlemiş ama yeni örneklerde yanılıyorsa buna **aşırı öğrenme** denir. Test verisi bu durumu ortaya çıkarır.",
+        { "note": "Test kartlarına eğitim sırasında bakmak, sınav sorularını önceden görmek gibidir. Sonuç yüksek çıkar ama modelin gerçek başarısını göstermez." }
+      ]
+    },
+    {
+      "heading": "Yaprak verisi",
+      "body": [
+        "Söğüt yaprağı uzun ve incedir. Ihlamur yaprağı yüreğe benzer, eni ile boyu birbirine yakındır. Aşağıdaki ölçüler bu etkinlik için hazırlanmış örneklerdir.",
+        {
+          "table": {
+            "head": ["Eğitim kartı", "Uzunluk (cm)", "Genişlik (cm)", "Etiket"],
+            "rows": [
+              ["1", "9", "1", "söğüt"],
+              ["2", "7", "6", "ıhlamur"],
+              ["3", "12", "2", "söğüt"],
+              ["4", "9", "8", "ıhlamur"],
+              ["5", "7", "1", "söğüt"],
+              ["6", "10", "9", "ıhlamur"],
+              ["7", "10", "2", "söğüt"],
+              ["8", "8", "7", "ıhlamur"]
+            ]
+          }
+        },
+        "Modelin bakacağı bilgilere **özellik** denir. Burada iki özellik var: uzunluk ve genişlik. Kural şu kalıpta yazılır: “Eğer … ise söğüt, değilse ıhlamur.”",
+        "Önce yalnız uzunluğu dene. 7, 9 ve 10 santimetrelik yaprakların hem söğüt hem ıhlamur olanı var. Demek ki uzunluk tek başına iki ağacı ayırmıyor. İşe yaramayan özelliği fark etmek de öğrenmenin parçasıdır. Şimdi öteki sütuna bak."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Model", "meaning": "Örneklerden öğrenilen ve yeni durumlar için tahmin yapan düzen." },
+    { "term": "Eğitim verisi", "meaning": "Modelin kuralı çıkarmak için kullandığı etiketli örnekler." },
+    { "term": "Test verisi", "meaning": "Modelin eğitimde görmediği, başarısını ölçmeye yarayan örnekler." },
+    { "term": "Özellik", "meaning": "Modelin karar verirken baktığı bilgi, örneğin genişlik." },
+    { "term": "Sınıflandırma", "meaning": "Bir örneği belirli gruplardan birine yerleştirme." },
+    { "term": "Aşırı öğrenme", "meaning": "Modelin eğitim örneklerini ezberleyip yeni örneklerde başarısız olması." }
+  ],
+  "activity": {
+    "title": "Kâğıttan yaprak modeli",
+    "duration": "45 dakika",
+    "materials": ["küçük kartlar ya da kesilmiş kâğıt", "kalem", "cetvel", "makas"],
+    "steps": [
+      "Üç ya da dört kişilik gruplar kurun. Derste verilen sekiz eğitim yaprağını kartlara çizin: bir yüzüne uzunluk ve genişliği, arkasına etiketi yazın.",
+      "Kartları karıştırıp ölçüler görünecek biçimde masaya dizin. Etiketlere bakarak kartları iki kümeye ayırın.",
+      "Defterinize bir çizgi çizip genişlikleri küçükten büyüğe işaretleyin. Söğütlerin yanına S, ıhlamurların yanına I yazın.",
+      "İki grubu ayıran yeri bulun ve kuralınızı yazın: “Genişlik … cm'den azsa söğüt, değilse ıhlamur.”",
+      "Kuralı sekiz karta tek tek uygulayın. Yanlış varsa sınırı değiştirip yeniden deneyin. Bu adım modelin eğitilmesidir.",
+      "Kuralı bir zarfa ya da defterin arkasına yazıp kapatın. Gelecek hafta test kartları gelince kuralı değiştirmeden deneyeceksiniz.",
+      "Kendi okulunuzdan bir problem seçin. Şu beş soruyu cevaplayın: Problem ne? Modelin sorusu ne? Hangi veri gerekir? Veri izinli ve güvenli mi? Sonuç kimin işine yarar?"
+    ]
+  },
+  "worksheet": [
+    "Eğitim verisi ile test verisi arasındaki farkı sınav örneğiyle açıkla.",
+    "Yaprak kartlarında uzunluk neden tek başına yeterli bir özellik değildir? İki kart göstererek anlat.",
+    "Elma ile limonu ayıracak bir model için üç özellik yaz. Hangisi en çok işe yarar?",
+    "Okulundan bir problem seç, modelin sorusunu ve olası cevaplarını yaz.",
+    "Bu problem için veri toplarken gizliliği korumak üzere neye dikkat edersin?"
+  ],
+  "quiz": [
+    { "question": "Test verisinin eğitimde kullanılmaması neden önemlidir?", "options": ["Bilgisayarda daha az yer kaplaması için", "Modelin yeni örneklerdeki başarısını görmek için", "Etiketlerin renkli yazılması için", "Verilerin alfabetik sıralanması için"], "answer": 1, "why": "Model daha önce gördüğü örneği ezberden bilebilir, gerçek başarı yeni örnekte ortaya çıkar." },
+    { "question": "Bir atığın kâğıt, plastik, metal ya da cam olduğunu söyleyen model hangi işi yapar?", "options": ["Sınıflandırma", "Dışa aktarma", "Sıkıştırma", "Şifreleme"], "answer": 0, "why": "Model her atığı belirli gruplardan birine yerleştirir, bu sınıflandırmadır." },
+    { "question": "Yapay zekâ modelini sıradan bir programdan ayıran nedir?", "options": ["Hiç hata yapmaması", "Elektriksiz çalışması", "Yalnızca İngilizce anlaması", "Kuralı örneklerden çıkarması"], "answer": 3, "why": "Sıradan programda kuralları insan yazar, model ise kuralı eğitim verisindeki düzenden öğrenir." },
+    { "question": "Bir model eğitim örneklerinin hepsini doğru biliyor ama yeni örneklerin çoğunda yanılıyor. Bu duruma ne ad verilir?", "options": ["Etiketleme", "Veri toplama", "Aşırı öğrenme", "Yedekleme"], "answer": 2, "why": "Model genel düzeni öğrenmek yerine eğitim örneklerini ezberlemiştir." },
+    { "question": "Kedi ile köpeği ayıracak model hazırlanırken hangisi en az işe yarayan özelliktir?", "options": ["Fotoğrafın çekildiği gün", "Kulakların biçimi", "Burnun uzunluğu", "Bıyıkların görünüşü"], "answer": 0, "why": "Çekildiği gün hayvanın türü hakkında bilgi vermez, öteki özellikler görünüşle ilgilidir." },
+    { "question": "Elinde 100 etiketli fotoğraf olan bir grup için en uygun yol hangisidir?", "options": ["100'üyle eğitip aynı 100'üyle denemek", "Tamamını etiketsiz bırakıp saklamak", "80'iyle eğitip ayrılan 20'siyle denemek", "Yalnız 1'iyle eğitip gerisini silmek"], "answer": 2, "why": "Verinin çoğu öğrenmeye ayrılır, görülmemiş küçük bölümü ise başarıyı ölçmek için saklanır." }
+  ]
+}

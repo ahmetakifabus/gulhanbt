@@ -1,0 +1,145 @@
+{
+  "summary": "İletişimin parçalarını tanıyor, araçları eş zamanlı ve farklı zamanlı diye ayırıyoruz. Sonra amacına uygun, kibar ve eksiksiz bir e-posta yazıyoruz.",
+  "goals": [
+    "İletişimin altı bileşenini bir örnek üzerinde gösterirsin.",
+    "İletişim araçlarını eş zamanlı ve farklı zamanlı olarak gruplarsın.",
+    "Konusu, hitabı ve kapanışı doğru bir e-posta hazırlarsın."
+  ],
+  "sections": [
+    {
+      "heading": "Bir mesajın altı parçası",
+      "body": [
+        "Ece, arkadaşı Kerem'i telefonla arayıp “Yarın kitabını getirir misin?” diyor. Bu kısa konuşmada iletişimin bütün parçaları vardır.",
+        {
+          "table": {
+            "head": ["Bileşen", "Anlamı", "Bu örnekte"],
+            "rows": [
+              ["Gönderen", "Mesajı ileten", "Ece"],
+              ["Alıcı", "Mesajı alan", "Kerem"],
+              ["Mesaj", "İletilen bilgi, istek ya da duygu", "Kitabını getir"],
+              ["Kanal", "Mesajın geçtiği yol", "Telefon görüşmesi"],
+              ["Geri bildirim", "Alıcının verdiği karşılık", "“Tamam, getiririm”"],
+              ["Gürültü", "Mesajın anlaşılmasını bozan her şey", "Hattın cızırdaması"]
+            ]
+          }
+        },
+        "Gürültü yalnız ses değildir. Yazılı mesajda bulanık bir fotoğraf, yazım yanlışı ya da iki anlama gelen bir cümle de gürültüdür."
+      ]
+    },
+    {
+      "heading": "Aynı anda mı, farklı zamanda mı?",
+      "body": [
+        "**Eş zamanlı iletişimde** iki taraf aynı anda iletişimdedir, karşılık hemen gelir. **Farklı zamanlı iletişimde** mesaj bekler, alıcı uygun olunca bakar.",
+        {
+          "table": {
+            "head": ["Eş zamanlı", "Farklı zamanlı"],
+            "rows": [
+              ["Yüz yüze konuşma", "E-posta"],
+              ["Telefon görüşmesi", "Mektup"],
+              ["Görüntülü görüşme", "Forum yazısı"],
+              ["Canlı ders", "Kaydedilmiş ders videosu, podcast"]
+            ]
+          }
+        },
+        "Anlık mesajlaşma ikisinin arasında durur. İki kişi de o anda yazışıyorsa eş zamanlıdır. Mesaj akşam okunursa farklı zamanlı olur. Aracın adına değil, nasıl kullanıldığına bak.",
+        "Araçlar başka yönden de ayrılır. Telefon görüşmesi **kişiseldir**, birkaç kişi arasında geçer. Televizyon, radyo ve gazete ise aynı mesajı çok sayıda insana ulaştırır, bunlara **kitle iletişim aracı** denir."
+      ]
+    },
+    {
+      "heading": "Duruma uygun aracı seçme",
+      "body": [
+        "Aynı mesaj her araçla gönderilmez. Üç soru sor: Ne kadar acil? Ne kadar resmî? Yazılı olarak saklanması gerekiyor mu?",
+        {
+          "table": {
+            "head": ["Durum", "Uygun araç", "Neden?"],
+            "rows": [
+              ["Servis kaçtı, aileye haber verilecek", "Telefon görüşmesi", "Acildir, cevap hemen gerekir"],
+              ["Öğretmene proje dosyası gönderilecek", "E-posta ya da EBA", "Dosya eklenir, yazılı kalır"],
+              ["Başka şehirdeki dedeyle hasret giderilecek", "Görüntülü görüşme", "Yüzünü görmek önemlidir"],
+              ["Bütün okula etkinlik duyurulacak", "Okulun sitesi ve pano", "Çok kişiye aynı mesaj ulaşır"]
+            ]
+          }
+        },
+        { "note": "Yangın, kaza ya da sağlık sorunu gibi acil durumlarda e-posta ya da mesaj yazıp bekleme. 112 Acil Çağrı Merkezi'ni ara ve yakınındaki bir yetişkine haber ver." }
+      ]
+    },
+    {
+      "heading": "E-postanın bölümleri",
+      "body": [
+        "E-posta adresinin ortasında `@` işareti vardır: `kullaniciadi@alanadi`. İşaretin solu kişiyi, sağı e-posta hizmetinin alan adını gösterir. Adreste boşluk olmaz.",
+        {
+          "table": {
+            "head": ["Bölüm", "Görevi"],
+            "rows": [
+              ["Kime", "Asıl alıcının adresi"],
+              ["Bilgi (Cc)", "Haberi olması istenen kişiler, herkes bu adresleri görür"],
+              ["Gizli (Bcc)", "Diğer alıcıların göremediği adresler"],
+              ["Konu", "Mesajı birkaç sözcükle anlatan başlık"],
+              ["Metin", "Hitap, asıl mesaj, kapanış ve imza"],
+              ["Ek", "Mesajla giden belge, resim gibi dosyalar"]
+            ]
+          }
+        },
+        "İyi bir e-posta kısa ve düzenlidir. Örnek:",
+        {
+          "list": [
+            "**Konu:** 6-B Fen projesi, su döngüsü sunumu",
+            "**Hitap:** Merhaba öğretmenim,",
+            "**Mesaj:** Su döngüsü sunumumuzu ekte gönderiyorum. Dördüncü slayttaki çizim için önerinizi almak isteriz.",
+            "**Kapanış:** Saygılarımla, 6-B Fen Grubu 2"
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Göndermeden önce ve gelen kutusunda",
+      "body": [
+        {
+          "steps": [
+            "Adresi harf harf kontrol et. Bir harf yanlışsa mesaj başkasına gidebilir.",
+            "Konu satırını boş bırakma.",
+            "“Ekte gönderiyorum” yazdıysan dosyayı gerçekten ekle.",
+            "Bütün metni büyük harfle yazma, okuyana bağırıyormuşsun gibi gelir.",
+            "Çok kişiye giden mesajda “Tümünü yanıtla” yerine çoğu zaman “Yanıtla” yeterlidir."
+          ]
+        },
+        "Tanımadığın birinden gelen eki açma, bağlantıya tıklama. Ödül kazandığını söyleyen ya da şifre isteyen iletiyi bir yetişkine göster. E-posta hizmetlerinin yaş sınırları vardır. Hesap gerekiyorsa bunu ailenle birlikte konuş."
+      ]
+    }
+  ],
+  "terms": [
+    { "term": "Kanal", "meaning": "Mesajın göndericiden alıcıya ulaştığı yol ya da araç." },
+    { "term": "Geri bildirim", "meaning": "Alıcının mesaja verdiği karşılık." },
+    { "term": "Eş zamanlı iletişim", "meaning": "Tarafların aynı anda iletişim kurması." },
+    { "term": "Farklı zamanlı iletişim", "meaning": "Mesajın gönderildiği andan sonra, uygun bir zamanda alınması." },
+    { "term": "E-posta", "meaning": "İnternet üzerinden adresler arasında gönderilen yazılı mesaj." }
+  ],
+  "activity": {
+    "title": "Kâğıttan gelen kutusu",
+    "duration": "40 dakika",
+    "materials": ["kâğıt", "kalem", "isteğe bağlı olarak LibreOffice Writer", "bir kutu"],
+    "steps": [
+      "Tahtaya şu araçları yazın: telefon, e-posta, mektup, görüntülü görüşme, radyo, podcast, anlık mesajlaşma, gazete, canlı ders. Defterine iki kez grupla: önce eş zamanlı ve farklı zamanlı, sonra kişisel ve kitle iletişimi.",
+      "Öğretmen her öğrenciye bir durum versin: Bilim Şenliği'ne davet, müdürden salon için izin isteme, arkadaşa doğum günü kutlaması, gruba görev paylaşımı.",
+      "Kâğıda ya da Writer'a Kime, Bilgi, Konu, Metin ve Ek bölümleri olan bir e-posta taslağı hazırla. Adres yerine rol yaz: “okul müdürü” gibi. Gerçek adres ve soyadı kullanma.",
+      "Taslakları kutuya at, herkes bir tane çeksin.",
+      "Çektiğin mesajı denetle: Konu açık mı? Hitap ve kapanış duruma uygun mu? İstenen iş belli mi? Eksik bilgi var mı?",
+      "Altına kibar bir yanıt yaz ve geri ver. Yanıtın geri bildirim olduğunu fark et.",
+      "Öğretmen e-posta gönderme adımlarını kendi ekranında ya da EBA üzerinde göstersin."
+    ]
+  },
+  "worksheet": [
+    "Öğretmenin sınıfta ödev vermesini düşün. Gönderen, alıcı, mesaj, kanal, geri bildirim ve olası bir gürültüyü yaz.",
+    "Eş zamanlı ve farklı zamanlı iletişim için derste geçmeyen birer örnek bul.",
+    "Gezi izni istemek için öğretmenine yazacağın e-postanın konu, hitap, mesaj ve kapanışını yaz.",
+    "Otuz veliye aynı mesaj gidecek ve adreslerin birbirine görünmemesi isteniyor. Hangi bölüm kullanılmalı, neden?"
+  ],
+  "quiz": [
+    { "question": "Görüntülü görüşmede ses sürekli kesiliyor ve söylenenler anlaşılmıyor. Bu hangi iletişim bileşenidir?", "options": ["Gönderen", "Gürültü", "Geri bildirim", "Alıcı"], "answer": 1, "why": "Mesajın doğru anlaşılmasını bozan her şey gürültüdür." },
+    { "question": "Aşağıdakilerden hangisi eş zamanlı iletişimdir?", "options": ["Mektup göndermek", "Podcast dinlemek", "Telefonla konuşmak", "Kayıtlı ders izlemek"], "answer": 2, "why": "Telefonda iki taraf aynı anda konuşur ve karşılık hemen gelir." },
+    { "question": "Bir kulüp e-postası 40 kişiye gidecek ve alıcıların birbirinin adresini görmesi istenmiyor. Adresler nereye yazılmalıdır?", "options": ["Gizli (Bcc)", "Bilgi (Cc)", "Konu", "Metin"], "answer": 0, "why": "Bcc bölümündeki adresler diğer alıcılara görünmez, Cc bölümündekiler görünür." },
+    { "question": "Öğretmene sunum gönderen bir öğrenci için en uygun konu satırı hangisidir?", "options": ["Acil, hemen bakın lütfen", "Merhaba öğretmenim", "Dosya gönderiyorum", "6-A Sosyal Bilgiler sunumu"], "answer": 3, "why": "İyi bir konu satırı, iletinin ne hakkında olduğunu açılmadan anlatır." },
+    { "question": "Kerem, arkadaşının “Saat kaçta buluşuyoruz?” mesajına “Üçte” diye cevap veriyor. Kerem'in cevabı ne sayılır?", "options": ["Kanal", "Gürültü", "Geri bildirim", "Ek dosya"], "answer": 2, "why": "Alıcının mesaja verdiği karşılık geri bildirimdir." },
+    { "question": "Okulda birinin yaralandığını gören öğrenci hangi yolu seçmelidir?", "options": ["Hemen yakındaki bir yetişkine seslenmek", "Müdüre ayrıntılı bir e-posta yazmak", "Olayı okul sitesinde duyurmak", "Akşam evde mektup yazmak"], "answer": 0, "why": "Acil durumda karşılığın hemen geldiği eş zamanlı iletişim gerekir." }
+  ]
+}
